@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<meta name="theme-color" content="#2a1638">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: https: data:; font-src 'self' file:; connect-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1b1b1d">
 <title>كلمات مسهمة شعرية</title>
 <meta name="claude:search" content="لعبة كلمات مسهمة عربية يومية، تعريفاتها أبيات مشهورة من الشعر العربي نقصت من كل بيت كلمة واحدة. شبكة كبيرة فيها خانات تعريف بأسماء الشعراء وبطاقات لهم، ولوحة مفاتيح عربية، ومجموعات من الشبكات، وسجل لما لعبته. تشبه الكلمات المتقاطعة والأسهم (arrowword، mots fléchés).">
 <link rel="stylesheet" href="style.css">
@@ -14,10 +16,10 @@
  <header class="top"><h1>كلمات مسهمة شعرية</h1><div id="hello" class="sub"></div></header>
  <div class="pad">
   <article id="todayCard" class="hero"></article>
-  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.2)</span></a>
+  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.3)</span></a>
   <div id="stats" class="statrow"></div>
   <div id="continue"></div>
-  <h2>الأيام السابقة</h2>
+  <h2>الشبكات السابقة</h2>
   <div id="pastDays" class="chips"></div>
   <h2>المجموعات</h2>
   <div id="homeGroups" class="cards"></div>
@@ -49,15 +51,6 @@
   <h2>إحصاءاتي</h2><div id="meStats" class="statrow"></div>
   <h2>الأوسمة</h2><div id="badges" class="badges"></div>
   <div id="boardWrap" hidden><h2>لوحة الصدارة</h2><ol id="board" class="list"></ol></div>
-  <h2>الإعدادات</h2>
-  <div class="panel">
-   <label class="row" id="rowNotify" hidden><span>تذكير يومي بشبكة اليوم</span><input type="checkbox" id="sNotify"></label>
-   <label class="row" id="rowHour" hidden><span>ساعة التذكير</span><select id="sHour"></select></label>
-   <label class="row"><span>اهتزاز خفيف عند الكتابة</span><input type="checkbox" id="sVib"></label>
-   <label class="row"><span>الانتقال تلقائياً إلى الكلمة التالية</span><input type="checkbox" id="sAuto"></label>
-   <label class="row"><span>المظهر</span><select id="sTheme"><option value="">حسب الجهاز</option><option value="light">فاتح</option><option value="dark">داكن</option></select></label>
-   <p class="note" id="sNote"></p>
-  </div>
   <h2>عن اللعبة</h2>
   <div class="panel note">
    <p>كل تعريف بيت من الشعر العربي نقصت منه كلمة. الأبيات مراجعة في مصادرها، ومصدر كل بيت يظهر في «أبيات الشبكة». ما اختُلف في نسبته يظهر بصيغة «يُنسب إلى».</p>
@@ -65,6 +58,38 @@
    <p>الخطوط: Amiri و Noto Naskh Arabic و Reem Kufi (رخصة SIL OFL).</p>
    <p id="ver"></p>
   </div>
+ </div>
+</section>
+
+<section id="sSettings" class="screen" hidden>
+ <header class="top"><h1>الإعدادات</h1><div class="sub">تُحفظ في هذا الجهاز وتبقى بعد غلق التطبيق</div></header>
+ <div class="pad">
+  <h2>التصميم</h2>
+  <div class="themes" id="sThemes" role="radiogroup" aria-label="التصميم">
+   <button data-t="light" role="radio"><i class="sw light"></i><b>الضحى</b><span>مشرق</span></button>
+   <button data-t="dark" role="radio"><i class="sw dark"></i><b>السَّمَر</b><span>داكن</span></button>
+   <button data-t="" role="radio"><i class="sw auto"></i><b>على هوى الجهاز</b><span>يتبع إعداد هاتفك</span></button>
+   <button data-t="saver" role="radio"><i class="sw saver"></i><b>القنديل</b><span>أسود خالص يوفّر البطارية</span></button>
+  </div>
+  <p class="note" id="sThemeNote"></p>
+  <h2>اللعب</h2>
+  <div class="panel">
+   <label class="row"><span>الصوت</span><input type="checkbox" id="sSound"></label>
+   <label class="row"><span>الاهتزاز</span><input type="checkbox" id="sVib"></label>
+   <label class="row"><span>لوحة مفاتيح الجهاز بدل لوحة اللعبة</span><input type="checkbox" id="sSys"></label>
+   <label class="row"><span>القفل: يبقى المؤشر في الخانة حتى تكتب الحرف الصحيح</span><input type="checkbox" id="sLock"></label>
+   <label class="row"><span>الانتقال تلقائياً إلى الكلمة التالية</span><input type="checkbox" id="sAuto"></label>
+  </div>
+  <div id="notifWrap" hidden>
+   <h2>التذكير</h2>
+   <div class="panel">
+    <label class="row" id="rowNotify"><span>تذكير يومي بشبكة اليوم</span><input type="checkbox" id="sNotify"></label>
+    <label class="row" id="rowHour"><span>ساعة التذكير</span><select id="sHour"></select></label>
+    <p class="note" id="sNote"></p>
+   </div>
+  </div>
+  <h2>النقاط</h2>
+  <div class="panel note" id="ptsInfo"></div>
  </div>
 </section>
 
@@ -76,11 +101,14 @@
   <span id="timer" class="timer">00:00</span>
  </header>
  <div id="clue" class="clue" aria-live="polite"></div>
+ <input id="sysIn" class="sysin" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" dir="rtl" aria-label="الكتابة بلوحة مفاتيح الجهاز">
  <div id="gridWrap" class="gridwrap"><div id="grid" role="grid" aria-label="الشبكة"></div></div>
  <div class="tools">
+  <span class="pts" id="pts" title="نقاطك"></span>
   <button id="tCheck">تحقق</button>
-  <button id="tLetter">اكشف حرفاً</button>
-  <button id="tWord">اكشف الكلمة</button>
+  <button id="tLetter">اكشف حرفاً <small id="cLetter"></small></button>
+  <button id="tWord">اكشف الكلمة <small id="cWord"></small></button>
+  <button id="tLock" class="sq" aria-pressed="false" aria-label="القفل"></button>
   <button id="tClear">امسح الكلمة</button>
   <button id="tOut" class="sq" aria-label="تصغير">−</button>
   <button id="tIn" class="sq" aria-label="تكبير">+</button>
@@ -94,6 +122,7 @@
  <button data-tab="sGroups"><span class="ic">▦</span>المجموعات</button>
  <button data-tab="sHistory"><span class="ic">↺</span>سجلّي</button>
  <button data-tab="sMe"><span class="ic">◉</span>حسابي</button>
+ <button data-tab="sSettings"><span class="ic">⚙</span>الإعدادات</button>
 </nav>
 
 <dialog id="dDone">

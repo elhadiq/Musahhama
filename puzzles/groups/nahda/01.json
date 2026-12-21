@@ -6,192 +6,268 @@
  "words": [
   {
    "n": 1,
-   "dir": "A",
-   "row": 0,
-   "col": 4,
-   "answer": "نجم",
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "بعد",
    "verse": {
-    "id": "abumadi_najm",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "كل نجم إلى الأفول ولكن * آفة النجم أن يخاف الأفولا",
-    "word_index": 1,
+    "id": "gibran_nay",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "أعطني الناي وغن فالغنا سر الخلود * وأنين الناي يبقى بعد أن يفنى الوجود",
+    "word_index": 10,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
    }
   },
   {
-   "n": 1,
-   "dir": "D",
-   "row": 1,
-   "col": 3,
-   "answer": "يعش",
+   "n": 2,
+   "dir": "A",
+   "row": 0,
+   "col": 2,
+   "answer": "أبد",
    "verse": {
     "id": "shabbi_jibal",
     "poet": "أبو القاسم الشابي",
     "poet_short": "الشابي",
     "text": "ومن لا يحب صعود الجبال * يعش أبد الدهر بين الحفر",
-    "word_index": 6,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
-   }
-  },
-  {
-   "n": 2,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "ترى",
-   "verse": {
-    "id": "abumadi_shawk",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "وترى الشوك في الورود وتعمى * أن ترى فوقها الندى إكليلا",
     "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html",
+    "text_v": "ومن لا يحبُّ صُعودَ الجبالِ * يَعِشْ أبَدَ الدَّهرِ بَيْنَ الحُفَرْ"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 2,
-   "col": 0,
-   "answer": "يرى",
-   "verse": {
-    "id": "abumadi_jamal",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "والذي نفسه بغير جمال * لا يرى في الوجود شيئا جميلا",
-    "word_index": 6,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
-   }
-  },
-  {
-   "n": 3,
-   "dir": "D",
-   "row": 3,
-   "col": 4,
-   "answer": "عليلا",
-   "verse": {
-    "id": "abumadi_shaki",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "أيهذا الشاكي وما بك داء * كيف تغدو إذا غدوت عليلا",
-    "word_index": 10,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem62667.html"
-   }
-  },
-  {
-   "n": 4,
-   "dir": "D",
-   "row": 3,
-   "col": 6,
-   "answer": "الهوجاء",
+   "row": 1,
+   "col": 1,
+   "answer": "شاك",
    "verse": {
     "id": "mutran_bahr",
     "poet": "خليل مطران",
     "poet_short": "مطران",
     "text": "شاك إلى البحر اضطراب خواطري * فيجيبني برياحه الهوجاء",
-    "word_index": 8,
+    "word_index": 0,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem631.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem631.html",
+    "text_v": "شَاكٍ إِلَى البَحْرِ اضْطِرَابَ خَوَاطِرِي * فَيُجيبُني برِيَاحِهِ الهَوْجَاءِ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "بعفوك",
+   "verse": {
+    "id": "shawqi_afw",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وإذا عفوت فقادرا ومقدرا * لا يستهين بعفوك الجهلاء",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi",
+    "text_v": "وَإِذا عَفَوتَ فَقادِراً وَمُقَدَّراً * لا يَستَهينُ بِعَفوِكَ الجُهَلاءُ"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "الأخلاق",
+   "verse": {
+    "id": "rusafi_akhlaq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "هي الأخلاق تنبت كالنبات * إذا سقيت بماء المكرمات",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
    }
   },
   {
    "n": 5,
    "dir": "A",
-   "row": 3,
+   "row": 1,
    "col": 3,
-   "answer": "شعبا",
+   "answer": "قلب",
    "verse": {
-    "id": "hafiz_umm",
-    "poet": "حافظ إبراهيم",
-    "poet_short": "حافظ",
-    "text": "الأم مدرسة إذا أعددتها * أعددت شعبا طيب الأعراق",
-    "word_index": 6,
+    "id": "shawqi_dhikr",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "دقات قلب المرء قائلة له * إن الحياة دقائق وثوان",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10915.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote306.html"
    }
   },
   {
    "n": 5,
    "dir": "D",
-   "row": 4,
+   "row": 2,
    "col": 2,
-   "answer": "الخلان",
-   "verse": {
-    "id": "barudi_wahid",
-    "poet": "محمود سامي البارودي",
-    "poet_short": "البارودي",
-    "text": "وحيد من الخلان في أرض غربة * ألا كل من يبغي الوفاء وحيد",
-    "word_index": 2,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
-   }
-  },
-  {
-   "n": 6,
-   "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "الحياة",
+   "answer": "يستجيب",
    "verse": {
     "id": "shabbi_shaab",
     "poet": "أبو القاسم الشابي",
     "poet_short": "الشابي",
     "text": "إذا الشعب يوما أراد الحياة * فلا بد أن يستجيب القدر",
-    "word_index": 4,
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html",
+    "text_v": "إِذا الشَّعْبُ يوماً أرادَ الحياةَ * فلا بُدَّ أنْ يَسْتَجيبَ القدرْ"
    }
   },
   {
    "n": 6,
    "dir": "D",
-   "row": 6,
-   "col": 0,
-   "answer": "ذهبت",
+   "row": 3,
+   "col": 3,
+   "answer": "رزقت",
    "verse": {
-    "id": "shawqi_akhlaq",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "وإنما الأمم الأخلاق ما بقيت * فإن همو ذهبت أخلاقهم ذهبوا",
-    "word_index": 8,
+    "id": "hafiz_khaliqa",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "فإذا رزقت خليقة محمودة * فقد اصطفاك مقسم الأرزاق",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem7890.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hafez-ibrahim",
+    "text_v": "فَإِذا رُزِقتَ خَليقَةً مَحمودَةً * فَقَدِ اِصطَفاكَ مُقَسِّمُ الأَرزاقِ"
    }
   },
   {
    "n": 7,
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "إكليلا",
+   "verse": {
+    "id": "abumadi_shawk",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "وترى الشوك في الورود وتعمى * أن ترى فوقها الندى إكليلا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi",
+    "text_v": "وَتَرَى الشَّوْكَ فِي الْوُرُودِ وَتَعْمَى * أَنْ تَرَى فَوْقَهَا النَّدَى إِكْلِيلَا"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 4,
+   "col": 2,
+   "answer": "تزكو",
+   "verse": {
+    "id": "barudi_sadiq",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "ليس الصديق الذي تعلو مناسبه * بل الصديق الذي تزكو شمائله",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi",
+    "text_v": "لَيْسَ الصَّدِيقُ الَّذِي تَعْلُو مَنَاسِبُهُ * بَلِ الصَّدِيقُ الَّذِي تَزْكُو شَمَائِلُهُ"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 6,
+   "col": 1,
+   "answer": "جئت",
+   "verse": {
+    "id": "abumadi_jiit",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "جئت لا أعلم من أين ولكني أتيت * ولقد أبصرت قدامي طريقا فمشيت",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem8766.html",
+    "text_v": "جِئتُ لا أَعلَمُ مِن أَين وَلَكِنّي أَتَيتُ * وَلَقَد أَبصَرتُ قُدّامي طَريقاً فَمَشَيتُ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "يكن",
+   "verse": {
+    "id": "shawqi_shir",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "والشعر ما لم يكن ذكرى وعاطفة * أو حكمة فهو تقطيع وأوزان",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi",
+    "text_v": "وَالشِعرُ ما لَم يَكُن ذِكرى وَعاطِفَةً * أَو حِكمَةً فَهوَ تَقطيعٌ وَأَوزانُ"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "عبء",
+   "verse": {
+    "id": "abumadi_ib",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi",
+    "text_v": "هُوَ عِبْءٌ عَلَى الْحَيَاةِ ثَقِيلٌ * مَنْ يَظُنُّ الْحَيَاةَ عِبْئًا ثَقِيلَا"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "الشاكي",
+   "verse": {
+    "id": "abumadi_shaki",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "أيهذا الشاكي وما بك داء * كيف تغدو إذا غدوت عليلا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem62667.html"
+   }
+  },
+  {
+   "n": 13,
    "dir": "A",
    "row": 9,
-   "col": 2,
-   "answer": "نيل",
+   "col": 1,
+   "answer": "التمني",
    "verse": {
     "id": "shawqi_ghilab",
     "poet": "أحمد شوقي",
     "poet_short": "شوقي",
     "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html"
+    "word_index": 3,
+    "prefix": "ب",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html",
+    "text_v": "وَما نَيلُ المَطالِبِ بِالتَمَنّي * وَلَكِن تُؤخَذُ الدُنيا غِلابا"
    }
   }
  ],
  "images": [
   {
-   "row": 1,
-   "col": 5,
+   "row": 4,
+   "col": 0,
    "h": 2,
    "w": 2,
-   "n": 4,
-   "dir": "D",
-   "poet_short": "مطران"
+   "n": 8,
+   "dir": "A",
+   "poet_short": "البارودي"
   }
  ],
+ "dense": true,
  "group": "nahda",
  "number": 1,
  "title": "شعراء النهضة · 1"

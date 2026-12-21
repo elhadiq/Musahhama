@@ -6,41 +6,76 @@
  "words": [
   {
    "n": 1,
-   "dir": "A",
-   "row": 0,
-   "col": 4,
-   "answer": "عبء",
-   "verse": {
-    "id": "abumadi_ib",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
-   }
-  },
-  {
-   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 3,
-   "answer": "بغير",
+   "col": 0,
+   "answer": "الهوجاء",
    "verse": {
-    "id": "abumadi_jamal",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "والذي نفسه بغير جمال * لا يرى في الوجود شيئا جميلا",
-    "word_index": 2,
+    "id": "mutran_bahr",
+    "poet": "خليل مطران",
+    "poet_short": "مطران",
+    "text": "شاك إلى البحر اضطراب خواطري * فيجيبني برياحه الهوجاء",
+    "word_index": 8,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem631.html",
+    "text_v": "شَاكٍ إِلَى البَحْرِ اضْطِرَابَ خَوَاطِرِي * فَيُجيبُني برِيَاحِهِ الهَوْجَاءِ"
    }
   },
   {
    "n": 2,
    "dir": "A",
+   "row": 0,
+   "col": 2,
+   "answer": "الشعب",
+   "verse": {
+    "id": "shabbi_shaab",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "إذا الشعب يوما أراد الحياة * فلا بد أن يستجيب القدر",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html",
+    "text_v": "إِذا الشَّعْبُ يوماً أرادَ الحياةَ * فلا بُدَّ أنْ يَسْتَجيبَ القدرْ"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
    "row": 1,
    "col": 1,
+   "answer": "دقات",
+   "verse": {
+    "id": "shawqi_dhikr",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "دقات قلب المرء قائلة له * إن الحياة دقائق وثوان",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote306.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 3,
+   "answer": "عفوت",
+   "verse": {
+    "id": "shawqi_afw",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وإذا عفوت فقادرا ومقدرا * لا يستهين بعفوك الجهلاء",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi",
+    "text_v": "وَإِذا عَفَوتَ فَقادِراً وَمُقَدَّراً * لا يَستَهينُ بِعَفوِكَ الجُهَلاءُ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 2,
    "answer": "يحب",
    "verse": {
     "id": "shabbi_jibal",
@@ -49,30 +84,115 @@
     "text": "ومن لا يحب صعود الجبال * يعش أبد الدهر بين الحفر",
     "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html",
+    "text_v": "ومن لا يحبُّ صُعودَ الجبالِ * يَعِشْ أبَدَ الدَّهرِ بَيْنَ الحُفَرْ"
    }
   },
   {
-   "n": 2,
-   "dir": "D",
-   "row": 2,
-   "col": 0,
-   "answer": "الجهلاء",
-   "verse": {
-    "id": "shawqi_afw",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "وإذا عفوت فقادرا ومقدرا * لا يستهين بعفوك الجهلاء",
-    "word_index": 8,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
-   }
-  },
-  {
-   "n": 3,
+   "n": 4,
    "dir": "A",
    "row": 2,
+   "col": 4,
+   "answer": "بعد",
+   "verse": {
+    "id": "gibran_nay",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "أعطني الناي وغن فالغنا سر الخلود * وأنين الناي يبقى بعد أن يفنى الوجود",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
    "col": 3,
+   "answer": "ذكرى",
+   "verse": {
+    "id": "shawqi_shir",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "والشعر ما لم يكن ذكرى وعاطفة * أو حكمة فهو تقطيع وأوزان",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi",
+    "text_v": "وَالشِعرُ ما لَم يَكُن ذِكرى وَعاطِفَةً * أَو حِكمَةً فَهوَ تَقطيعٌ وَأَوزانُ"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 4,
+   "answer": "تزكو",
+   "verse": {
+    "id": "barudi_sadiq",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "ليس الصديق الذي تعلو مناسبه * بل الصديق الذي تزكو شمائله",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi",
+    "text_v": "لَيْسَ الصَّدِيقُ الَّذِي تَعْلُو مَنَاسِبُهُ * بَلِ الصَّدِيقُ الَّذِي تَزْكُو شَمَائِلُهُ"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 4,
+   "col": 5,
+   "answer": "سقيت",
+   "verse": {
+    "id": "rusafi_akhlaq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "هي الأخلاق تنبت كالنبات * إذا سقيت بماء المكرمات",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 4,
+   "col": 6,
+   "answer": "أتيت",
+   "verse": {
+    "id": "abumadi_jiit",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "جئت لا أعلم من أين ولكني أتيت * ولقد أبصرت قدامي طريقا فمشيت",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem8766.html",
+    "text_v": "جِئتُ لا أَعلَمُ مِن أَين وَلَكِنّي أَتَيتُ * وَلَقَد أَبصَرتُ قُدّامي طَريقاً فَمَشَيتُ"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 3,
+   "answer": "رزقت",
+   "verse": {
+    "id": "hafiz_khaliqa",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "فإذا رزقت خليقة محمودة * فقد اصطفاك مقسم الأرزاق",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hafez-ibrahim",
+    "text_v": "فَإِذا رُزِقتَ خَليقَةً مَحمودَةً * فَقَدِ اِصطَفاكَ مُقَسِّمُ الأَرزاقِ"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
    "answer": "غدوت",
    "verse": {
     "id": "abumadi_shaki",
@@ -85,87 +205,24 @@
    }
   },
   {
-   "n": 4,
-   "dir": "D",
-   "row": 4,
-   "col": 2,
-   "answer": "الأفول",
-   "verse": {
-    "id": "abumadi_najm",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "كل نجم إلى الأفول ولكن * آفة النجم أن يخاف الأفولا",
-    "word_index": 3,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
-   }
-  },
-  {
-   "n": 5,
-   "dir": "D",
-   "row": 4,
-   "col": 4,
-   "answer": "الخلان",
-   "verse": {
-    "id": "barudi_wahid",
-    "poet": "محمود سامي البارودي",
-    "poet_short": "البارودي",
-    "text": "وحيد من الخلان في أرض غربة * ألا كل من يبغي الوفاء وحيد",
-    "word_index": 2,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
-   }
-  },
-  {
-   "n": 6,
+   "n": 10,
    "dir": "A",
-   "row": 4,
-   "col": 2,
-   "answer": "أراد",
+   "row": 8,
+   "col": 1,
+   "answer": "المعلم",
    "verse": {
-    "id": "shabbi_shaab",
-    "poet": "أبو القاسم الشابي",
-    "poet_short": "الشابي",
-    "text": "إذا الشعب يوما أراد الحياة * فلا بد أن يستجيب القدر",
-    "word_index": 3,
+    "id": "shawqi_muallim",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "قم للمعلم وفه التبجيلا * كاد المعلم أن يكون رسولا",
+    "word_index": 6,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/qm-llmalm-wfh-altbjyla-jmwj9lc6",
+    "text_v": "قُم لِلمُعَلِّمِ وَفِّهِ التَبجيلا * كادَ المُعَلِّمُ أَن يَكونَ رَسولا"
    }
   },
   {
-   "n": 7,
-   "dir": "D",
-   "row": 5,
-   "col": 6,
-   "answer": "طريقا",
-   "verse": {
-    "id": "abumadi_jiit",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "جئت لا أعلم من أين ولكني أتيت * ولقد أبصرت قدامي طريقا فمشيت",
-    "word_index": 11,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem8766.html"
-   }
-  },
-  {
-   "n": 8,
-   "dir": "A",
-   "row": 6,
-   "col": 2,
-   "answer": "الخير",
-   "verse": {
-    "id": "gibran_khayr",
-    "poet": "جبران خليل جبران",
-    "poet_short": "جبران",
-    "text": "الخير في الناس مصنوع إذا جبروا * والشر في الناس لا يفنى وإن قبروا",
-    "word_index": 0,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
-   }
-  },
-  {
-   "n": 9,
+   "n": 11,
    "dir": "A",
    "row": 9,
    "col": 1,
@@ -177,11 +234,23 @@
     "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
     "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html",
+    "text_v": "وَما نَيلُ المَطالِبِ بِالتَمَنّي * وَلَكِن تُؤخَذُ الدُنيا غِلابا"
    }
   }
  ],
- "images": [],
+ "images": [
+  {
+   "row": 5,
+   "col": 1,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "حافظ"
+  }
+ ],
+ "dense": true,
  "group": "nahda",
  "number": 3,
  "title": "شعراء النهضة · 3"

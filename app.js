@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -9,12 +9,13 @@ const pad2 = n => String(n).padStart(2, '0');
 const isoLocal = d => d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
 const TODAY = isoLocal(new Date());
 const fmtTime = s => { s = s | 0; const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return (h ? h + ':' + pad2(m) : pad2(m)) + ':' + pad2(s % 60); };
-const arDate = (iso, o) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('ar-MA', o || { weekday: 'long', day: 'numeric', month: 'long' }); };
 const LETTERS = 'ءآأؤإئابةتثجحخدذرزسشصضطظعغفقكلمنهوىي';
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
 };
+// صورة شاعر لم تُحمَّل تُزال وتبقى البطاقة المكتوبة (دون شيفرة داخل الصفحة، لتسمح بها سياسة الأمان)
+document.addEventListener('error', e => { if (e.target && e.target.tagName === 'IMG') e.target.remove(); }, true);
 let toastT;
 function toast(t) { const e = $('toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => e.classList.remove('on'), 2600); }
 
@@ -29,19 +30,61 @@ const Host = native ? {
   settings: () => call('getSettings'),
   saveSettings: s => call('setSettings', s),
 } : {
-  async get(path) { try { const r = await fetch(path, { cache: 'no-store' }); if (!r.ok) return null; return { data: await r.json(), origin: 'remote' }; } catch (e) { return null; } },
+  settings: async () => ({}),
+  async get(path) { try { const r = await fetch(path, { cache: 'no-store', redirect: 'error' }); if (!r.ok) return null; return { data: await r.json(), origin: 'remote' }; } catch (e) { return null; } },
   async http(o) { try { const r = await fetch(o.url, { method: o.method, headers: o.headers, body: o.body }); return { status: r.status, text: await r.text() }; } catch (e) { return { status: 0, text: '' }; } },
 };
 let IMG_BASE = '', POETS = {}, CFG = {};
 
 // ---------------- التخزين المحلي ----------------
-const prefs = Object.assign({ zoom: 1, vib: true, auto: true, theme: '' }, store.get('mh-p', {}));
+const prefs = Object.assign({ zoom: 1, vib: true, auto: true, theme: '', sound: true, syskb: false, lock: false }, store.get('mh-p', {}));
+if (!['', 'light', 'dark', 'saver'].includes(prefs.theme)) prefs.theme = '';
+prefs.zoom = Math.min(2.2, Math.max(0.7, +prefs.zoom || 1));
 const savePrefs = () => store.set('mh-p', prefs);
 const hist = () => store.get('mh-h', {});
 function putHist(e) { const h = hist(); h[e.pid] = Object.assign(h[e.pid] || {}, e); store.set('mh-h', h); }
 const stKey = pid => 'mh-s-' + pid;
-function applyTheme() { if (prefs.theme) document.documentElement.dataset.theme = prefs.theme; else delete document.documentElement.dataset.theme; }
+// التصاميم: الضحى (مشرق)، السَّمَر (داكن)، على هوى الجهاز، القنديل (أسود خالص لتوفير البطارية).
+// «على هوى الجهاز» يصير القنديل تلقائياً إن كان الهاتف في وضع توفير البطارية.
+let powerSave = false;
+function applyTheme() {
+  const t = prefs.theme || (powerSave ? 'saver' : '');
+  if (t) document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
+  const dark = t === 'dark' || t === 'saver' || (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+  const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = t === 'saver' ? '#000000' : dark ? '#1b1b1d' : '#3b1f4f';
+}
 applyTheme();
+
+// ---------------- النقاط ----------------
+// تكسب نقاطاً بحل الشبكات، وتصرفها على كشف حرف أو كلمة.
+const PTS = { start: 30, solve: 50, clean: 20, letter: 5, word: 15 };
+const wallet = () => store.get('mh-pts', { bal: PTS.start, earned: 0, spent: 0 });
+function addPts(n) { const w = wallet(); w.bal += n; if (n > 0) w.earned += n; else w.spent -= n; store.set('mh-pts', w); showPts(); return w.bal; }
+function showPts() { const b = wallet().bal; if ($('pts')) $('pts').textContent = b; }
+function pay(cost, what) {
+  const b = wallet().bal;
+  if (b < cost) { toast(`${what} يحتاج ${cost} نقاط، ورصيدك ${b}. حلّ شبكة لتكسب ${PTS.solve} نقطة.`); sound('bad'); return false; }
+  addPts(-cost); return true;
+}
+
+// ---------------- الصوت ----------------
+let AC = null;
+function tone(f, d, v, at) {
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const t0 = AC.currentTime + (at || 0), o = AC.createOscillator(), g = AC.createGain();
+    o.type = 'sine'; o.frequency.value = f; g.gain.setValueAtTime(v || 0.05, t0); g.gain.exponentialRampToValueAtTime(0.0001, t0 + d);
+    o.connect(g); g.connect(AC.destination); o.start(t0); o.stop(t0 + d + 0.02);
+  } catch (e) {}
+}
+function sound(k) {
+  if (!prefs.sound) return;
+  if (k === 'key') tone(620, 0.05, 0.035);
+  else if (k === 'bad') tone(180, 0.16, 0.06);
+  else if (k === 'word') { tone(660, 0.12, 0.05); tone(990, 0.18, 0.05, 0.09); }
+  else if (k === 'done') [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.3, 0.05, i * 0.12));
+}
+function buzz(ms) { if (prefs.vib && navigator.vibrate) try { navigator.vibrate(ms); } catch (x) {} }
 
 function stats() {
   const h = Object.values(hist()), done = h.filter(e => e.done);
@@ -54,32 +97,57 @@ function stats() {
 }
 
 // ---------------- الشبكات ----------------
+// كل شبكة تأتي من الموقع تُفحص قبل عرضها: أبعاد معقولة، وأجوبة عربية، وكلمات داخل الشبكة.
+const AR = /^[\u0621-\u064A]{2,12}$/, INT = Number.isInteger;
+function valid(p) {
+  if (!p || typeof p !== 'object' || !Array.isArray(p.words) || !p.words.length || p.words.length > 120) return false;
+  const Wd = p.width || p.size, Ht = p.height || p.size;
+  if (!INT(Wd) || !INT(Ht) || Wd < 3 || Ht < 3 || Wd > 20 || Ht > 20) return false;
+  for (const w of p.words) {
+    if (!w || (w.dir !== 'A' && w.dir !== 'D') || !INT(w.n) || !INT(w.row) || !INT(w.col) || typeof w.answer !== 'string' || !AR.test(w.answer)) return false;
+    if (!w.verse || typeof w.verse.text !== 'string' || !INT(w.verse.word_index) || (w.verse.text_v != null && typeof w.verse.text_v !== 'string')) return false;
+    const L = w.answer.length, er = w.dir === 'D' ? w.row + L - 1 : w.row, ec = w.dir === 'A' ? w.col + L - 1 : w.col;
+    if (w.row < 0 || w.col < 0 || er >= Ht || ec >= Wd || (w.dir === 'A' ? w.col < 1 : w.row < 1)) return false;
+  }
+  if (p.images != null && !Array.isArray(p.images)) return false;
+  for (const im of p.images || []) if (!im || ![im.row, im.col, im.h, im.w].every(INT) || im.row < 0 || im.col < 0 || im.h < 1 || im.w < 1 || im.row + im.h > Ht || im.col + im.w > Wd) return false;
+  return true;
+}
 function upgrade(p) {
   if (p.format === 1) { p = Object.assign({}, p, { format: 2, width: p.size, height: p.size, images: [] }); }
   p.images = p.images || [];
   p.words.forEach(w => { w.verse.poet_short = w.verse.poet_short || w.verse.poet; });
   return p;
 }
+// الشبكات تُطلب من الموقع في كل مرة (لا تُحفظ في الجهاز)، وتُفحص قبل عرضها.
+async function getPuzzle(path) { const r = await Host.get(path, 'remote'); return r && valid(r.data) ? r : null; }
 async function loadDaily(date) {
-  let r = await Host.get('puzzles/' + date + '.json', 'cache');
+  if (listsReady) await listsReady;
+  let r = await getPuzzle('puzzles/' + date + '.json');
   if (r) return { p: upgrade(r.data), origin: r.origin, kind: 'daily', date };
-  const idx = await Host.get('puzzles/index.json', 'remote');
-  const all = idx ? idx.data.puzzles.map(x => x.date).sort() : [];
+  const all = INDEX;
   const past = all.filter(d => d <= date);
   let pick = past[past.length - 1];
   if (!pick && all.length) pick = all[Math.floor(Date.now() / 864e5) % all.length];
   if (!pick) return null;
-  r = await Host.get('puzzles/' + pick + '.json', 'cache');
+  r = await getPuzzle('puzzles/' + pick + '.json');
   return r ? { p: upgrade(r.data), origin: 'latest', kind: 'daily', date: pick } : null;
 }
 async function loadGroupPuzzle(gid, n) {
-  const r = await Host.get('puzzles/groups/' + gid + '/' + pad2(n) + '.json', 'cache');
+  if (listsReady) await listsReady;
+  if (!/^[a-z0-9_-]+$/.test(gid) || !INT(n)) return null;
+  const r = await getPuzzle('puzzles/groups/' + gid + '/' + pad2(n) + '.json');
   return r ? { p: upgrade(r.data), origin: r.origin, kind: 'group', group: gid, number: n } : null;
 }
 let GROUPS = [], INDEX = [];
 async function loadLists() {
   const [g, i, pj] = await Promise.all([Host.get('puzzles/groups.json', 'remote'), Host.get('puzzles/index.json', 'remote'), Host.get('poets/poets.json', 'remote')]);
-  GROUPS = g ? g.data.groups : []; INDEX = i ? i.data.puzzles.map(x => x.date).sort() : []; POETS = pj ? pj.data : {};
+  const okG = x => x && typeof x.id === 'string' && /^[a-z0-9_-]+$/.test(x.id) && typeof x.title === 'string' && INT(x.count) && x.count > 0 && x.count < 100;
+  const okD = x => x && typeof x.date === 'string' && /^\d{4}-\d\d-\d\d$/.test(x.date);
+  GROUPS = g && g.data && Array.isArray(g.data.groups) ? g.data.groups.filter(okG) : [];
+  const items = i && i.data && Array.isArray(i.data.puzzles) ? i.data.puzzles.filter(okD) : [];
+  INDEX = items.map(x => x.date).sort();
+  POETS = pj && pj.data && typeof pj.data === 'object' ? pj.data : {};
 }
 
 // ---------------- بطاقة الشاعر ----------------
@@ -87,12 +155,12 @@ const PAL = [['#5b2f7a', '#3b1f4f'], ['#8a2a3f', '#4f1426'], ['#7a5a1c', '#4a360
 function poetCard(name) {
   let h = 0; for (const ch of name) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   const [a, b] = PAL[h % PAL.length], im = POETS[name];
-  const img = im && im.src ? `<img alt="" src="${esc(IMG_BASE + im.src)}" onerror="this.remove()">` : '';
+  const img = im && typeof im.src === 'string' && /^[\w\-\/]+\.(jpe?g|png|webp)$/i.test(im.src) && !im.src.includes('..') ? `<img alt="" src="${esc(IMG_BASE + im.src)}">` : '';
   return `<div class="poetcard" style="--pc1:${a};--pc2:${b}">${esc(name)}${img}</div>`;
 }
 
 // ---------------- التنقل ----------------
-const SCREENS = ['sHome', 'sGroups', 'sGroup', 'sHistory', 'sMe', 'sGame'];
+const SCREENS = ['sHome', 'sGroups', 'sGroup', 'sHistory', 'sMe', 'sSettings', 'sGame'];
 let current = 'sHome';
 function show(id, push) {
   if (current === 'sGame' && id !== 'sGame') leaveGame();
@@ -102,7 +170,7 @@ function show(id, push) {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === id || (id === 'sGroup' && b.dataset.tab === 'sGroups')));
   if (push) history.pushState({ s: id }, ''); else history.replaceState({ s: id }, '');
   window.scrollTo(0, 0);
-  if (id === 'sHome') renderHome(); else if (id === 'sGroups') renderGroups(); else if (id === 'sHistory') renderHistory(); else if (id === 'sMe') renderMe();
+  if (id === 'sHome') renderHome(); else if (id === 'sGroups') renderGroups(); else if (id === 'sHistory') renderHistory(); else if (id === 'sMe') renderMe(); else if (id === 'sSettings') renderSettings();
 }
 window.addEventListener('popstate', e => {
   const s = e.state && e.state.s;
@@ -116,24 +184,26 @@ let lastScreen = 'sHome';
 
 // ---------------- الشاشة الرئيسية ----------------
 async function renderHome() {
-  $('hello').textContent = arDate(TODAY, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  $('hello').textContent = 'رصيدك ' + wallet().bal + ' نقطة';
   const st = stats();
   $('stats').innerHTML = [[st.streak, 'أيام متتالية'], [st.done, 'شبكة محلولة'], [st.clean, 'دون مساعدة']].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
   const h = hist(), todayH = Object.values(h).find(e => e.kind === 'daily' && e.date === TODAY);
   const mini = '<div class="mini" aria-hidden="true">' + Array.from({ length: 25 }, (_, i) => `<i class="${[0, 6, 7, 12, 18, 13, 14].includes(i) ? 'f' : i === 3 ? 'r' : ''}"></i>`).join('') + '</div>';
   const btn = todayH && todayH.done ? `حُلّت في ${fmtTime(todayH.t)} ✓ · راجعها` : todayH ? `أكمل (${todayH.pct || 0}٪)` : 'العب شبكة اليوم';
-  $('todayCard').innerHTML = `<div><div class="k">${esc(arDate(TODAY))}</div><div class="t">شبكة اليوم</div><div class="v">أبيات جديدة تنتظر كلماتها الناقصة</div></div>${mini}<button id="playToday">${btn}</button>`;
+  $('todayCard').innerHTML = `<div><div class="k">شبكة جديدة كل يوم</div><div class="t">شبكة اليوم</div><div class="v">أبيات جديدة تنتظر كلماتها الناقصة</div></div>${mini}<button id="playToday">${btn}</button>`;
   $('playToday').onclick = () => openDaily(TODAY);
   const open = Object.values(h).filter(e => !e.done && !(e.kind === 'daily' && e.date === TODAY)).sort((a, b) => b.last - a.last).slice(0, 2);
   $('continue').innerHTML = open.length ? '<h2>تابع اللعب</h2><ol class="list">' + open.map(histItem).join('') + '</ol>' : '';
   bindHist($('continue'));
   await listsReady;
   const past = INDEX.filter(d => d < TODAY).slice(-10).reverse();
-  $('pastDays').innerHTML = past.length ? past.map(d => { const e = Object.values(h).find(x => x.kind === 'daily' && x.date === d); return `<button class="chip ${e && e.done ? 'done' : ''}" data-d="${d}"><b>${esc(arDate(d, { day: 'numeric' }))}</b><span>${esc(arDate(d, { month: 'short' }))}${e && e.done ? ' ✓' : ''}</span></button>`; }).join('') : '<p class="note">لا أيام سابقة بعد.</p>';
+  $('pastDays').innerHTML = past.length ? past.map(d => { const e = Object.values(h).find(x => x.kind === 'daily' && x.date === d); return `<button class="chip ${e && e.done ? 'done' : ''}" data-d="${d}"><b>${dailyNo(d)}</b><span>${e && e.done ? 'محلولة ✓' : 'شبكة'}</span></button>`; }).join('') : '<p class="note">لا شبكات سابقة بعد.</p>';
   $('pastDays').querySelectorAll('[data-d]').forEach(b => b.onclick = () => openDaily(b.dataset.d));
   $('homeGroups').innerHTML = GROUPS.slice(0, 4).map(groupCard).join('') || '<p class="note">لا مجموعات بعد.</p>';
   bindGroups($('homeGroups'));
 }
+const dailyNo = d => { const i = INDEX.indexOf(d); return i < 0 ? '' : i + 1; };
+const dailyName = d => d === TODAY ? 'شبكة اليوم' : 'الشبكة اليومية ' + dailyNo(d);
 function groupDone(gid) { return Object.values(hist()).filter(e => e.group === gid && e.done).length; }
 function groupCard(g) {
   const d = groupDone(g.id);
@@ -161,9 +231,9 @@ function renderGroup() {
 // ---------------- السجل ----------------
 let hFilter = 'all';
 function histItem(e) {
-  const where = e.kind === 'daily' ? 'شبكة يوم ' + arDate(e.date) : (e.title || e.pid);
+  const where = e.kind === 'daily' ? dailyName(e.date) : (e.title || e.pid);
   const sub = e.done ? `<span class="ok">✓ ${fmtTime(e.t)}${e.hints ? ' · ' + e.hints + ' مساعدة' : ''}</span>` : `<span class="s">${e.pct || 0}٪ · ${fmtTime(e.t)}</span>`;
-  return `<li data-pid="${esc(e.pid)}"><div><b>${esc(where)}</b><div class="s">آخر لعب: ${esc(new Date(e.last).toLocaleString('ar-MA', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }))}</div></div>${sub}<div class="bar"><i style="width:${e.done ? 100 : e.pct || 0}%"></i></div></li>`;
+  return `<li data-pid="${esc(e.pid)}"><div><b>${esc(where)}</b><div class="s">${e.kind === 'daily' ? 'شبكة يومية' : 'من المجموعات'}</div></div>${sub}<div class="bar"><i style="width:${e.done ? 100 : e.pct || 0}%"></i></div></li>`;
 }
 function bindHist(el) {
   el.querySelectorAll('li[data-pid]').forEach(li => li.onclick = () => {
@@ -180,26 +250,35 @@ $('hFilter').onclick = e => { const b = e.target.closest('button'); if (!b) retu
 
 // ---------------- حسابي ----------------
 const BADGES = [
-  ['١', 'أول شبكة', s => s.done >= 1], ['١٠', 'عشر شبكات', s => s.done >= 10], ['٥٠', 'خمسون شبكة', s => s.done >= 50],
-  ['✦', 'حلّ دون مساعدة', s => s.clean >= 1], ['٣', 'ثلاثة أيام متتالية', s => s.streak >= 3], ['٧', 'أسبوع كامل', s => s.streak >= 7],
+  ['1', 'أول شبكة', s => s.done >= 1], ['10', 'عشر شبكات', s => s.done >= 10], ['50', 'خمسون شبكة', s => s.done >= 50],
+  ['✦', 'حلّ دون مساعدة', s => s.clean >= 1], ['3', 'ثلاثة أيام متتالية', s => s.streak >= 3], ['7', 'أسبوع كامل', s => s.streak >= 7],
   ['⏱', 'أقل من 5 دقائق', s => s.best && s.best < 300], ['▦', 'مجموعة كاملة', () => GROUPS.some(g => groupDone(g.id) >= g.count)],
 ];
 function renderMe() {
   const s = stats();
   $('meStats').innerHTML = [[s.done, 'محلولة'], [s.streak, 'أيام متتالية'], [s.best ? fmtTime(s.best) : '—', 'أفضل وقت']].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
   $('badges').innerHTML = BADGES.map(([ic, t, f]) => `<div class="badge ${f(s) ? 'on' : ''}"><b>${ic}</b>${t}</div>`).join('');
-  $('sVib').checked = prefs.vib; $('sAuto').checked = prefs.auto; $('sTheme').value = prefs.theme;
   $('ver').textContent = 'الإصدار ' + VERSION + (native ? ' · تطبيق أندرويد' : ' · نسخة المتصفح');
   renderAccount();
+}
+function renderSettings() {
+  $('sSound').checked = prefs.sound; $('sVib').checked = prefs.vib; $('sSys').checked = prefs.syskb; $('sLock').checked = prefs.lock; $('sAuto').checked = prefs.auto;
+  $('sThemes').querySelectorAll('[data-t]').forEach(b => { const on = b.dataset.t === prefs.theme; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
+  $('sThemeNote').textContent = !prefs.theme && powerSave ? 'هاتفك في وضع توفير البطارية، فاللعبة الآن على القنديل.' : '';
+  const w = wallet();
+  $('ptsInfo').innerHTML = `<p>رصيدك <b>${w.bal}</b> نقطة. جمعت ${w.earned} وصرفت ${w.spent}.</p><p>حل الشبكة: +${PTS.solve}، وإن حللتها دون أي مساعدة: +${PTS.clean} أخرى.<br>كشف حرف: ${PTS.letter} نقاط. كشف كلمة كاملة: ${PTS.word} نقطة.</p>`;
   if (native) {
-    $('rowNotify').hidden = false; $('rowHour').hidden = false;
+    $('notifWrap').hidden = false;
     $('sHour').innerHTML = Array.from({ length: 17 }, (_, i) => i + 6).map(h => `<option value="${h}">${pad2(h)}:00</option>`).join('');
     Host.settings().then(st => { $('sNotify').checked = !!st.notify; $('sHour').value = st.hour; $('sNote').textContent = st.note || ''; });
   }
 }
-$('sVib').onchange = () => { prefs.vib = $('sVib').checked; savePrefs(); };
+$('sThemes').onclick = e => { const b = e.target.closest('[data-t]'); if (!b) return; prefs.theme = b.dataset.t; savePrefs(); applyTheme(); renderSettings(); };
+$('sSound').onchange = () => { prefs.sound = $('sSound').checked; savePrefs(); sound('key'); };
+$('sVib').onchange = () => { prefs.vib = $('sVib').checked; savePrefs(); buzz(20); };
+$('sSys').onchange = () => { prefs.syskb = $('sSys').checked; savePrefs(); applyKb(); };
+$('sLock').onchange = () => { prefs.lock = $('sLock').checked; savePrefs(); showLock(); };
 $('sAuto').onchange = () => { prefs.auto = $('sAuto').checked; savePrefs(); };
-$('sTheme').onchange = () => { prefs.theme = $('sTheme').value; savePrefs(); applyTheme(); };
 const saveNative = () => Host.saveSettings({ notify: $('sNotify').checked, hour: +$('sHour').value }).then(st => { $('sNote').textContent = st.note || ''; });
 $('sNotify').onchange = saveNative; $('sHour').onchange = saveNative;
 
@@ -324,17 +403,23 @@ function startGame(r) {
   // إن تغيّرت الشبكة نفسها (أعيد نشرها) نبدأ من جديد بدل حروف لا تناسبها
   S = Object.assign({ v: {}, shown: {}, sel: 0, pos: 0, t: 0, hints: 0, done: false, sig }, old.sig === sig ? old : {});
   if (S.sel >= W.length) S.sel = 0;
-  $('pTitle').textContent = r.kind === 'daily' ? 'شبكة ' + arDate(r.date) : P.title || P.id;
+  $('pTitle').textContent = r.kind === 'daily' ? dailyName(r.date) : P.title || P.id;
   $('pInfo').textContent = W.length + ' بيتاً' + (r.kind === 'group' ? ' · ' + (GROUPS.find(g => g.id === r.group) || {}).title : '');
-  buildGrid();
+  buildGrid(); showPts(); showLock(); applyKb();
   show('sGame', true);
-  layout(); paint(); focusCur();
+  layout(); paint(); focusCur(); focusSys();
   touchHist();
-  clearInterval(tick);
-  tick = setInterval(() => { if (current === 'sGame' && !S.done && !document.hidden) { S.t++; $('timer').textContent = fmtTime(S.t); if (S.t % 5 === 0) save(); } }, 1000);
   $('timer').textContent = fmtTime(S.t);
+  startTick();
 }
-function leaveGame() { clearInterval(tick); if (P) { save(); touchHist(); Auth.on() && Auth.sess() && Auth.sync(); } hidePop(); }
+// المؤقت لا يعمل إلا والشبكة ظاهرة على الشاشة وغير محلولة، ويتوقف حين يُخفى التطبيق.
+function stopTick() { clearInterval(tick); tick = null; }
+function startTick() {
+  stopTick();
+  if (current === 'sGame' && P && !S.done && !document.hidden)
+    tick = setInterval(() => { S.t++; $('timer').textContent = fmtTime(S.t); if (S.t % 10 === 0) save(); }, 1000);
+}
+function leaveGame() { stopTick(); if (P) { save(); touchHist(); Auth.on() && Auth.sess() && Auth.sync(); } hidePop(); }
 
 function buildGrid() {
   const g = $('grid'), Wd = P.width, Ht = P.height, imgAt = {}, imgCover = {};
@@ -355,32 +440,75 @@ function buildGrid() {
     } else h += `<div class="c X" style="${pos}" aria-hidden="true"></div>`;
   }
   g.innerHTML = h;
+  CE = {}; g.querySelectorAll('.c.L').forEach(e => { CE[e.dataset.k] = e; });
 }
 function layout() {
   const wrap = $('gridWrap'), avail = wrap.clientWidth - 16 - 2 * (P.width + 1);
   const base = Math.max(34, Math.min(64, Math.floor(avail / P.width)));
   document.documentElement.style.setProperty('--cs', Math.round(base * prefs.zoom) + 'px');
 }
-window.addEventListener('resize', () => { if (current === 'sGame') layout(); });
+let rzT = null;
+window.addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(() => { if (current === 'sGame' && P) layout(); }, 150); });
 
-function verseHTML(w, fill) {
-  const v = w.verse, t = v.text.split(' ');
-  const out = t.map((x, i) => i === v.word_index ? esc(v.prefix || '') + `<span class="blank">${fill ? esc(w.answer) : '…'}</span>` : esc(x)).join(' ');
+// يُعرض البيت مشكولاً إن وُجد له نص مشكول (text_v)، والكلمة الناقصة خانات تمتلئ بما يكتبه اللاعب.
+const HARAKA = /[\u064B-\u0652\u0670]/;
+function splitVowelled(tok, pre) {
+  let i = 0, n = 0;
+  while (i < tok.length && n < pre.length) { if (!HARAKA.test(tok[i])) n++; i++; }
+  while (i < tok.length && HARAKA.test(tok[i])) i++;
+  return [tok.slice(0, i), tok.slice(i)];
+}
+function slotsHTML(w) {
+  return '<span class="blank slots">' + w.cells.map(([r, c], k) => { const v = S.v[key(r, c)] || ''; return `<i class="${v ? 'f' : ''}${w === W[S.sel] && k === S.pos ? ' cur' : ''}">${esc(v)}</i>`; }).join('') + '</span>';
+}
+function verseHTML(w, fill, live) {
+  const v = w.verse, t = (v.text_v || v.text).split(' ');
+  const out = t.map((x, i) => {
+    if (i !== v.word_index) return esc(x);
+    const [pre, ans] = v.text_v ? splitVowelled(x, v.prefix || '') : [v.prefix || '', w.answer];
+    return esc(pre) + (fill ? `<span class="blank">${esc(ans)}</span>` : live ? slotsHTML(w) : '<span class="blank">…</span>');
+  }).join(' ');
   const parts = out.split(' * ');
   return `<span class="h">${parts[0]}</span><span class="h">${parts[1] || ''}</span>`;
 }
 const solved = w => w.cells.every(([r, c], k) => norm(S.v[key(r, c)]) === norm(w.answer[k]));
-function paint() {
-  const w = W[S.sel], mine = new Set(w.cells.map(x => key(...x)));
-  const okCells = new Set(); W.forEach(x => { if (solved(x)) x.cells.forEach(c => okCells.add(key(...c))); });
-  document.querySelectorAll('#grid .c.L').forEach(e => {
-    const k = e.dataset.k; e.textContent = S.v[k] || '';
-    e.classList.toggle('on', mine.has(k)); e.classList.remove('cur');
-    e.classList.toggle('shown', !!S.shown[k]); e.classList.toggle('ok', okCells.has(k) && !S.shown[k]);
-  });
-  const cur = $('c' + key(...w.cells[S.pos])); if (cur) cur.classList.add('cur');
-  document.querySelectorAll('#grid [data-w]').forEach(e => e.classList.toggle('on', +e.dataset.w === S.sel));
-  $('clue').innerHTML = `<div class="pcard">${poetCard(w.verse.poet_short)}</div><div><div class="lab">${w.n} ${w.dir === 'A' ? 'أفقياً ←' : 'عمودياً ↓'} · ${w.answer.length} أحرف</div><div class="verse">${verseHTML(w, solved(w))}</div><div class="poet">${esc(w.verse.poet)}</div></div>`;
+// الرسم جزئي: مع كل حرف تُحدَّث الخانة التي تغيّرت وكلماتها فقط، لا الشبكة كلها.
+let CE = {}, WS = [], painted = { sel: -1, cur: null }, clueSig = '';
+const cellOk = k => (wordsAt[k] || []).some(([i]) => WS[i]);
+function drawCell(k) {
+  const e = CE[k]; if (!e) return;
+  const v = S.v[k] || ''; if (e.textContent !== v) e.textContent = v;
+  e.classList.toggle('shown', !!S.shown[k]); e.classList.toggle('ok', cellOk(k) && !S.shown[k]);
+}
+function paint(keys) {
+  if (!keys) {
+    WS = W.map(solved); painted = { sel: -1, cur: null }; clueSig = '';
+    for (const k in CE) { CE[k].classList.remove('on', 'cur'); drawCell(k); }
+    document.querySelectorAll('#grid [data-w].on').forEach(e => e.classList.remove('on'));
+  } else if (keys.length) {
+    const touch = new Set(keys);
+    keys.forEach(k => (wordsAt[k] || []).forEach(([i]) => { const s2 = solved(W[i]); if (s2 !== WS[i]) { WS[i] = s2; W[i].cells.forEach(c => touch.add(key(...c))); } }));
+    touch.forEach(drawCell);
+  }
+  if (painted.sel !== S.sel) {
+    if (painted.sel >= 0 && W[painted.sel]) {
+      W[painted.sel].cells.forEach(c => CE[key(...c)].classList.remove('on'));
+      document.querySelectorAll(`#grid [data-w="${painted.sel}"]`).forEach(e => e.classList.remove('on'));
+    }
+    W[S.sel].cells.forEach(c => CE[key(...c)].classList.add('on'));
+    document.querySelectorAll(`#grid [data-w="${S.sel}"]`).forEach(e => e.classList.add('on'));
+    painted.sel = S.sel;
+  }
+  const ck = key(...W[S.sel].cells[S.pos]);
+  if (painted.cur !== ck) { if (painted.cur && CE[painted.cur]) CE[painted.cur].classList.remove('cur'); CE[ck].classList.add('cur'); painted.cur = ck; }
+  drawClue();
+}
+function drawClue() {
+  const w = W[S.sel], sig = S.sel + ':' + !!WS[S.sel];
+  const sl = sig === clueSig && $('clue').querySelector('.slots');
+  if (sl) { sl.outerHTML = slotsHTML(w); return; }
+  clueSig = sig;
+  $('clue').innerHTML = `<div class="pcard">${poetCard(w.verse.poet_short)}</div><div><div class="lab">${w.n} ${w.dir === 'A' ? 'أفقياً ←' : 'عمودياً ↓'} · ${w.answer.length} أحرف</div><div class="verse">${verseHTML(w, !!WS[S.sel], true)}</div><div class="poet">${esc(w.verse.poet)}</div></div>`;
 }
 function save() { if (P) store.set(stKey(META.pid), S); }
 function pct() { const ks = Object.keys(letterAt); return Math.round(100 * ks.filter(k => norm(S.v[k]) === norm(letterAt[k])).length / ks.length); }
@@ -389,40 +517,50 @@ function touchHist() {
     title: META.kind === 'daily' ? 'شبكة اليوم' : P.title, last: Date.now(), pct: pct(), done: S.done, t: S.t, hints: S.hints });
 }
 function focusCur() { const e = $('c' + key(...W[S.sel].cells[S.pos])); if (e) e.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
-function select(i, p) { S.sel = i; S.pos = p || 0; paint(); focusCur(); }
+function select(i, p) { S.sel = i; S.pos = p || 0; paint([]); focusCur(); }
 function nextOpen(from) {
   for (let s = 1; s <= W.length; s++) { const i = (from + s) % W.length; if (!solved(W[i])) { const p = W[i].cells.findIndex(([r, c], k) => norm(S.v[key(r, c)]) !== norm(W[i].answer[k])); return [i, Math.max(0, p)]; } }
   return null;
 }
-function afterChange() {
-  const w = W[S.sel];
-  if (W.every(solved)) { finish(); return; }
-  if (solved(w) && prefs.auto) { const n = nextOpen(S.sel); if (n) { select(n[0], n[1]); save(); return; } }
-  paint(); focusCur(); save();
+function afterChange(keys) {
+  paint(keys || []);
+  if (WS.every(Boolean)) { finish(); return; }
+  if (WS[S.sel] && prefs.auto) { const n = nextOpen(S.sel); if (n) { select(n[0], n[1]); save(); return; } }
+  focusCur(); save();
 }
 function type(ch) {
   if (S.done) { toast('الشبكة محلولة. ارجع لتختار غيرها.'); return; }
   const w = W[S.sel], k = key(...w.cells[S.pos]);
+  const e = $('c' + k);
+  if (prefs.lock && norm(ch) !== norm(w.answer[S.pos])) {
+    // القفل: يبقى المؤشر هنا حتى يُكتب الحرف الصحيح
+    S.v[k] = ch; delete S.shown[k]; paint([k]); const e2 = $('c' + k); e2 && e2.classList.add('bad'); sound('bad'); buzz(40); save(); return;
+  }
+  const was = solved(w);
   S.v[k] = ch; delete S.shown[k];
-  const e = $('c' + k); e && e.classList.remove('bad', 'good');
-  if (prefs.vib && navigator.vibrate) try { navigator.vibrate(8); } catch (x) {}
+  e && e.classList.remove('bad', 'good');
+  buzz(8);
+  if (!was && solved(w) && !W.every(solved)) sound('word'); else sound('key');
   if (S.pos < w.cells.length - 1) S.pos++;
-  afterChange();
+  afterChange([k]);
 }
 function back() {
   if (S.done) return;
   const w = W[S.sel]; let k = key(...w.cells[S.pos]);
   if (!S.v[k] && S.pos > 0) { S.pos--; k = key(...w.cells[S.pos]); }
-  delete S.v[k]; delete S.shown[k]; paint(); save();
+  delete S.v[k]; delete S.shown[k]; paint([k]); save();
 }
 function toggleDir() {
   const here = key(...W[S.sel].cells[S.pos]), other = (wordsAt[here] || []).find(([i]) => i !== S.sel);
   if (other) select(other[0], other[1]);
 }
 function finish() {
-  S.done = true; S.doneAt = Date.now(); save(); touchHist(); paint();
+  S.done = true; S.doneAt = Date.now(); stopTick();
+  let won = 0;
+  if (!S.paid) { won = PTS.solve + (S.hints ? 0 : PTS.clean); S.paid = won; addPts(won); }
+  save(); touchHist(); paint(); sound('done'); buzz([30, 60, 30]);
   if (Auth.on() && Auth.sess()) Auth.sync();
-  $('doneTxt').textContent = `حللت ${W.length} بيتاً في ${fmtTime(S.t)}` + (S.hints ? ` مستعيناً ${S.hints} مرة.` : ' دون أي مساعدة.');
+  $('doneTxt').textContent = `حللت ${W.length} بيتاً في ${fmtTime(S.t)}` + (S.hints ? ` مستعيناً ${S.hints} مرة.` : ' دون أي مساعدة.') + (won ? ` ربحت ${won} نقطة، ورصيدك الآن ${wallet().bal}.` : '');
   $('dNext').textContent = META.kind === 'group' ? 'الشبكة التالية' : 'الرئيسية';
   $('dDone').showModal();
 }
@@ -447,6 +585,8 @@ $('grid').addEventListener('click', e => {
   if (cur === k && ws.length > 1) { toggleDir(); return; }
   const ch = ws.find(([i]) => i === S.sel) || ws[0]; select(ch[0], ch[1]);
 });
+$('grid').addEventListener('click', focusSys);
+$('clue').addEventListener('click', focusSys);
 $('tCheck').onclick = () => {
   let bad = 0, empty = 0;
   document.querySelectorAll('#grid .c.L').forEach(e => {
@@ -460,16 +600,33 @@ $('tLetter').onclick = () => {
   if (S.done) return;
   const w = W[S.sel]; let p = S.pos;
   if (norm(S.v[key(...w.cells[p])]) === norm(w.answer[p])) { const q = w.cells.findIndex(([r, c], k) => norm(S.v[key(r, c)]) !== norm(w.answer[k])); if (q < 0) return; p = q; }
+  if (!pay(PTS.letter, 'كشف الحرف')) return;
   const k = key(...w.cells[p]); S.v[k] = w.answer[p]; S.shown[k] = 1; S.hints++; S.pos = Math.min(p + 1, w.cells.length - 1);
-  afterChange();
+  afterChange([k]);
 };
 $('tWord').onclick = () => {
   if (S.done) return;
   const w = W[S.sel]; let n = 0;
-  w.cells.forEach(([r, c], k) => { const kk = key(r, c); if (norm(S.v[kk]) !== norm(w.answer[k])) { S.v[kk] = w.answer[k]; S.shown[kk] = 1; n++; } });
-  if (n) S.hints++; afterChange();
+  if (solved(w)) return;
+  if (!pay(PTS.word, 'كشف الكلمة')) return;
+  const ch = [];
+  w.cells.forEach(([r, c], k) => { const kk = key(r, c); if (norm(S.v[kk]) !== norm(w.answer[k])) { S.v[kk] = w.answer[k]; S.shown[kk] = 1; n++; ch.push(kk); } });
+  if (n) S.hints++; afterChange(ch);
 };
-$('tClear').onclick = () => { if (S.done) return; W[S.sel].cells.forEach(([r, c]) => { const k = key(r, c); if (!S.shown[k]) delete S.v[k]; }); S.pos = 0; paint(); save(); };
+$('tClear').onclick = () => { if (S.done) return; const ks = W[S.sel].cells.map(([r, c]) => key(r, c)); ks.forEach(k => { if (!S.shown[k]) delete S.v[k]; CE[k] && CE[k].classList.remove('bad', 'good'); }); S.pos = 0; paint(ks); save(); };
+const LOCK_SVG = on => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="currentColor"/><path d="${on ? 'M8 10.5V7.5a4 4 0 0 1 8 0v3' : 'M8 10.5V7.5a4 4 0 0 1 7.6-1.7'}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+function showLock() { const b = $('tLock'); b.innerHTML = LOCK_SVG(prefs.lock); b.setAttribute('aria-pressed', prefs.lock); b.classList.toggle('on', prefs.lock); b.title = prefs.lock ? 'القفل مفعّل' : 'القفل معطّل'; }
+$('tLock').onclick = () => { prefs.lock = !prefs.lock; savePrefs(); showLock(); toast(prefs.lock ? 'القفل مفعّل: لا يتقدّم المؤشر حتى تكتب الحرف الصحيح.' : 'القفل معطّل.'); };
+$('cLetter').textContent = PTS.letter; $('cWord').textContent = PTS.word;
+const sysIn = $('sysIn'), ZW = '\u200b';
+function applyKb() { $('kb').hidden = !!prefs.syskb; document.body.classList.toggle('syskb', !!prefs.syskb); }
+function focusSys() { if (!prefs.syskb || current !== 'sGame') return; sysIn.value = ZW; try { sysIn.focus({ preventScroll: true }); } catch (e) { sysIn.focus(); } }
+sysIn.addEventListener('input', () => {
+  const v = sysIn.value;
+  if (!v.includes(ZW) && !v.replace(/\s/g, '')) back();
+  else for (const ch of v.replace(ZW, '')) if (LETTERS.includes(ch)) type(ch);
+  sysIn.value = ZW;
+});
 $('tIn').onclick = () => { prefs.zoom = Math.min(2.2, +(prefs.zoom + 0.15).toFixed(2)); savePrefs(); layout(); focusCur(); };
 $('tOut').onclick = () => { prefs.zoom = Math.max(0.7, +(prefs.zoom - 0.15).toFixed(2)); savePrefs(); layout(); focusCur(); };
 
@@ -502,21 +659,25 @@ $('pop').addEventListener('click', e => { const b = e.target.closest('[data-a]')
 document.addEventListener('pointerdown', e => { if (!$('pop').hidden && !e.target.closest('#pop') && !e.target.closest('#kb')) hidePop(); });
 $('kb').addEventListener('contextmenu', e => e.preventDefault());
 document.addEventListener('keydown', e => {
-  if (current !== 'sGame' || !P || document.querySelector('dialog[open]')) return;
+  if (current !== 'sGame' || !P || document.querySelector('dialog[open]') || e.target === sysIn) return;
   if (e.key === 'Backspace') { e.preventDefault(); back(); }
   else if (e.key === 'Tab') { e.preventDefault(); select((S.sel + (e.shiftKey ? W.length - 1 : 1)) % W.length); }
   else if (e.key === ' ') { e.preventDefault(); toggleDir(); }
   else if (e.key.length === 1 && LETTERS.includes(e.key)) { e.preventDefault(); type(e.key); }
 });
-document.addEventListener('visibilitychange', () => { if (document.hidden && current === 'sGame') { save(); touchHist(); } });
+document.addEventListener('visibilitychange', () => {
+  if (current !== 'sGame' || !P) return;
+  if (document.hidden) { stopTick(); save(); touchHist(); } else startTick();
+});
 
 // ---------------- البدء ----------------
 let listsReady;
 (async function boot() {
-  if (native) { try { const st = await Host.settings(); IMG_BASE = st.base || ''; } catch (e) {} }
+  if (native) { try { const st = await Host.settings(); IMG_BASE = st.base || ''; powerSave = !!st.powerSave; applyTheme(); } catch (e) {} }
   else $('dlApp').hidden = false;  // زر تنزيل التطبيق في نسخة المتصفح فقط
   const c = await Host.get('config.json', 'remote'); CFG = c ? c.data : {};
   listsReady = loadLists();
+  if (window.matchMedia) try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyTheme); } catch (e) {}
   const q = new URLSearchParams(location.search);
   show('sHome', false);
   if (q.get('d') && /^\d{4}-\d\d-\d\d$/.test(q.get('d'))) openDaily(q.get('d'));

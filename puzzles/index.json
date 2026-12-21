@@ -1,62 +1,76 @@
 {
  "format": 2,
- "updated": "2026-12-21T22:46:57+00:00",
+ "updated": "2026-12-21T23:20:16+00:00",
  "puzzles": [
   {
    "date": "2026-12-21",
-   "words": 12
+   "words": 14,
+   "h": "d1ee445a5a"
   },
   {
    "date": "2026-12-22",
-   "words": 12
+   "words": 15,
+   "h": "f7bec53963"
   },
   {
    "date": "2026-12-23",
-   "words": 11
+   "words": 15,
+   "h": "93c75b5ba2"
   },
   {
    "date": "2026-12-24",
-   "words": 12
+   "words": 15,
+   "h": "2e552d4c55"
   },
   {
    "date": "2026-12-25",
-   "words": 12
+   "words": 16,
+   "h": "089cb26a87"
   },
   {
    "date": "2026-12-26",
-   "words": 11
+   "words": 15,
+   "h": "b2cdd63c83"
   },
   {
    "date": "2026-12-27",
-   "words": 12
+   "words": 14,
+   "h": "e5310ceaad"
   },
   {
    "date": "2026-12-28",
-   "words": 10
+   "words": 15,
+   "h": "eaa75e5a61"
   },
   {
    "date": "2026-12-29",
-   "words": 11
+   "words": 15,
+   "h": "4a48954b0e"
   },
   {
    "date": "2026-12-30",
-   "words": 12
+   "words": 15,
+   "h": "ac1e99194b"
   },
   {
    "date": "2026-12-31",
-   "words": 12
+   "words": 15,
+   "h": "f54a2f99dd"
   },
   {
    "date": "2027-01-01",
-   "words": 14
+   "words": 17,
+   "h": "471ca88ead"
   },
   {
    "date": "2027-01-02",
-   "words": 12
+   "words": 15,
+   "h": "6d4beb06ad"
   },
   {
    "date": "2027-01-03",
-   "words": 12
+   "words": 16,
+   "h": "c607411dc9"
   }
  ]
 }

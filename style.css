@@ -1,25 +1,31 @@
 @font-face{font-family:"Amiri";src:url(fonts/amiri-arabic-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Amiri";src:url(fonts/amiri-arabic-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Noto Naskh Arabic";src:url(fonts/noto-naskh-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Noto Naskh Arabic";src:url(fonts/noto-naskh-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Reem Kufi";src:url(fonts/reem-kufi-arabic-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 
-/* الهوية: بنفسجي عميق مع قرمزي وذهبي عتيق، فاتح وداكن */
+/* التصاميم: الضحى (مشرق)، السَّمَر (داكن: أسود فحمي، خانات رمادية، الكلمة الحالية خضراء، الخانة الحالية بإطار أزرق)،
+   على هوى الجهاز (يتبع النظام)، القنديل (أسود خالص بلا ظلال ولا حركة، لتوفير البطارية) */
 :root{color-scheme:light;
  --bg:#f6f1ea;--card:#fffdf9;--ink:#20142a;--mute:#6a5c70;--line:#d9cfdd;
  --brand:#3b1f4f;--brand2:#5b2f7a;--acc:#c8102e;--gold:#b8862b;--ok:#0b7a3b;--h2:#5b2f7a;
- --cell:#fffdf9;--cellInk:#20142a;--clue:#efe5f3;--clueInk:#3b1f4f;--void:#e8dfe9;--hatch:#d6c8db;
- --sel:#ffe0e6;--cur:#c8102e;--gridLine:#3b1f4f;--key:#ffffff;--keyInk:#20142a;--kbBg:#e6dee8}
+ --cell:#fffdf9;--cellInk:#20142a;--clue:#efe5f3;--clueInk:#3b1f4f;--arrow:#c8102e;--void:#e8dfe9;--hatch:#d6c8db;
+ --sel:#ffe0e6;--cur:#c8102e;--gridLine:#3b1f4f;--key:#ffffff;--keyInk:#20142a;--kbBg:#e6dee8;--topSub:#e6d6ef}
 :root[data-theme=dark]{color-scheme:dark;
- --bg:#141016;--card:#1e1823;--ink:#f3edf5;--mute:#b4a7ba;--line:#3a2f42;
- --brand:#2a1638;--brand2:#5b2f7a;--acc:#ff4d6a;--gold:#e0b25a;--ok:#4fd18b;--h2:#d9b8ee;
- --cell:#231b29;--cellInk:#f3edf5;--clue:#3a2450;--clueInk:#efe1f7;--void:#1a141e;--hatch:#2e2535;
- --sel:#4a1a2f;--cur:#ff4d6a;--gridLine:#5a4566;--key:#3a3040;--keyInk:#f3edf5;--kbBg:#221b27}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
- --bg:#141016;--card:#1e1823;--ink:#f3edf5;--mute:#b4a7ba;--line:#3a2f42;
- --brand:#2a1638;--brand2:#5b2f7a;--acc:#ff4d6a;--gold:#e0b25a;--ok:#4fd18b;--h2:#d9b8ee;
- --cell:#231b29;--cellInk:#f3edf5;--clue:#3a2450;--clueInk:#efe1f7;--void:#1a141e;--hatch:#2e2535;
- --sel:#4a1a2f;--cur:#ff4d6a;--gridLine:#5a4566;--key:#3a3040;--keyInk:#f3edf5;--kbBg:#221b27}}
+ --bg:#1b1b1d;--card:#252527;--ink:#f2f2f2;--mute:#a3a3a8;--line:#38383b;
+ --brand:#202022;--brand2:#4d6f5a;--acc:#e5484d;--gold:#d9b25c;--ok:#8fd19e;--h2:#cfd8d2;
+ --cell:#1e1e1f;--cellInk:#ffffff;--clue:#5b5c60;--clueInk:#ffffff;--arrow:#ffffff;--void:#1e1e1f;--hatch:#2a2a2c;
+ --sel:#6e9a7e;--cur:#2f80ed;--gridLine:#3a3a3c;--key:#3c3c3f;--keyInk:#ffffff;--kbBg:#1d1d1f;--topSub:#b9b9be}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;
+ --bg:#1b1b1d;--card:#252527;--ink:#f2f2f2;--mute:#a3a3a8;--line:#38383b;
+ --brand:#202022;--brand2:#4d6f5a;--acc:#e5484d;--gold:#d9b25c;--ok:#8fd19e;--h2:#cfd8d2;
+ --cell:#1e1e1f;--cellInk:#ffffff;--clue:#5b5c60;--clueInk:#ffffff;--arrow:#ffffff;--void:#1e1e1f;--hatch:#2a2a2c;
+ --sel:#6e9a7e;--cur:#2f80ed;--gridLine:#3a3a3c;--key:#3c3c3f;--keyInk:#ffffff;--kbBg:#1d1d1f;--topSub:#b9b9be}}
+:root[data-theme=saver]{color-scheme:dark;
+ --bg:#000;--card:#000;--ink:#e9e2cf;--mute:#9a917c;--line:#262626;
+ --brand:#000;--brand2:#3a2a0e;--acc:#ffb347;--gold:#ffb347;--ok:#c9b56a;--h2:#ffcf87;
+ --cell:#000;--cellInk:#f1e7cc;--clue:#1c1c1c;--clueInk:#e9e2cf;--arrow:#ffb347;--void:#000;--hatch:#141414;
+ --sel:#2b2008;--cur:#ffb347;--gridLine:#2e2e2e;--key:#121212;--keyInk:#f1e7cc;--kbBg:#000;--topSub:#9a917c}
+:root[data-theme=saver] *{animation:none!important;transition:none!important;box-shadow:none!important}
 
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
@@ -32,7 +38,7 @@ h2{font:600 19px/1.3 "Reem Kufi","Noto Naskh Arabic",serif;margin:22px 0 10px;co
 .note{font-size:14px;color:var(--mute)}
 .screen{min-height:100%;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 .top{background:var(--brand);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 16px;position:relative}
-.top .sub{color:#e6d6ef;font-size:14px;margin-top:2px}
+.top .sub{color:var(--topSub);font-size:14px;margin-top:2px}
 .top .back{float:inline-start;margin-inline-end:10px;background:transparent;color:#fff;border-color:#ffffff55;min-height:38px;padding:0 12px}
 .pad{max-width:640px;margin:0 auto;padding:14px}
 
@@ -76,8 +82,8 @@ select,input[type=email],input[type=password],input[type=text]{font:inherit;padd
 .badge{border:1px dashed var(--line);border-radius:12px;padding:10px;font-size:14px;color:var(--mute)}
 .badge.on{border:1.5px solid var(--gold);color:var(--ink);background:var(--card)}.badge b{display:block;font-size:22px}
 
-#tabs{position:fixed;inset:auto 0 0 0;z-index:20;display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-#tabs button{border:0;border-radius:0;background:transparent;min-height:60px;display:flex;flex-direction:column;align-items:center;gap:0;font-size:13px;color:var(--mute)}
+#tabs{position:fixed;inset:auto 0 0 0;z-index:20;display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+#tabs button{border:0;border-radius:0;background:transparent;min-height:60px;display:flex;flex-direction:column;align-items:center;gap:0;font-size:12px;padding:4px 2px;color:var(--mute)}
 #tabs .ic{font-size:20px;line-height:1.2}
 #tabs button.on{color:var(--acc)}
 body.playing #tabs{display:none}
@@ -86,7 +92,7 @@ body.playing #tabs{display:none}
 .game[hidden]{display:none}
 .gtop{display:flex;align-items:center;gap:8px;background:var(--brand);color:#fff;padding:calc(6px + env(safe-area-inset-top)) 10px 6px}
 .gtop button{background:transparent;color:#fff;border-color:#ffffff55;min-height:36px;padding:0 10px;font-size:14px}
-.gt{flex:1;display:flex;flex-direction:column;line-height:1.3}.gt b{font:600 16px "Reem Kufi",serif}.gt span{font-size:12px;color:#e6d6ef}
+.gt{flex:1;display:flex;flex-direction:column;line-height:1.3}.gt b{font:600 16px "Reem Kufi",serif}.gt span{font-size:12px;color:var(--topSub)}
 .timer{font:700 15px "Noto Naskh Arabic";font-variant-numeric:tabular-nums;direction:ltr;min-width:3.2em;text-align:center}
 .clue{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;padding:6px 12px;background:var(--card);border-bottom:2px solid var(--gridLine);min-height:84px}
 .clue .lab{font-size:12px;color:var(--mute)}
@@ -106,7 +112,7 @@ body.playing #tabs{display:none}
 .c.C .q.on{background:var(--sel)}
 .c.C .t{display:block;max-height:100%}
 .c.C.two .t{font-size:calc(var(--cs) * .17)}
-.c.C .ar{position:absolute;color:var(--acc);line-height:1;font-size:calc(var(--cs) * .16)}
+.c.C .ar{position:absolute;color:var(--arrow);line-height:1;font-size:calc(var(--cs) * .16)}
 .c.C .q.A .ar{inset-inline-end:1px;top:50%;transform:translateY(-50%)}
 .c.C .q.D .ar{bottom:0;left:50%;transform:translateX(-50%)}
 .c.I{width:auto;height:auto;padding:0;overflow:hidden;--pc:calc(var(--cs) * 2)}
@@ -120,6 +126,7 @@ body.playing #tabs{display:none}
 .poetcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tools{display:flex;gap:6px;padding:6px 8px;background:var(--card);border-top:1px solid var(--line);overflow-x:auto}
 .tools button{min-height:38px;padding:2px 10px;font-size:14px;flex:none}.tools .sq{width:40px;padding:0;font-size:20px}
+#kb[hidden]{display:none}
 #kb{background:var(--kbBg);padding:6px 3px calc(6px + env(safe-area-inset-bottom));display:grid;gap:7px;user-select:none;-webkit-user-select:none}
 #kb .r{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px}
 #kb button{min-height:50px;padding:0;border:0;border-radius:8px;background:var(--key);color:var(--keyInk);font:400 25px/1 "Noto Naskh Arabic",serif;box-shadow:0 1px 0 #0003;position:relative;touch-action:manipulation}
@@ -140,3 +147,33 @@ dialog::backdrop{background:#0009}
 
 .dl{display:block;margin-top:12px;text-align:center;background:var(--card);border:1.5px dashed var(--brand2);border-radius:14px;padding:12px;color:var(--brand2);font-weight:700;text-decoration:none}
 .dl span{font-weight:400;font-size:13px;color:var(--mute)}
+
+/* شريط البيت: الكلمة الناقصة خانات تمتلئ بالحروف أثناء الكتابة، والخانة الحالية بخط أحمر */
+.blank.slots{display:inline-flex;gap:3px;min-width:0;border:0;vertical-align:baseline;direction:rtl}
+.blank.slots i{font-style:normal;display:inline-block;min-width:.95em;text-align:center;border-bottom:3px solid var(--mute);line-height:1.25;color:var(--ink)}
+.blank.slots i.f{border-bottom-color:var(--ink)}
+.blank.slots i.cur{border-bottom-color:var(--acc)}
+:root[data-theme=dark] .clue,:root[data-theme=saver] .clue{background:var(--bg)}
+:root[data-theme=dark] .clue .verse{font-size:19px;color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) .clue{background:var(--bg)}:root:not([data-theme]) .clue .verse{font-size:19px;color:#fff}}
+.c.L.on{color:#fff}
+:root:not([data-theme=dark]):not([data-theme=saver]) .c.L.on{color:var(--cellInk)}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) .c.L.on{color:#fff}}
+/* النقاط والقفل في شريط الأدوات */
+.pts{flex:none;display:flex;align-items:center;gap:5px;font:700 16px "Noto Naskh Arabic";padding:0 6px;color:var(--ink);font-variant-numeric:tabular-nums}
+.pts::before{content:"";width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe9a8,#d9a72c 60%,#a87a12);box-shadow:inset 0 0 0 2px #00000022}
+.tools small{font-size:11px;color:var(--gold);font-weight:700}
+#tLock{display:flex;align-items:center;justify-content:center}
+#tLock.on{background:var(--sel);border-color:var(--cur);color:var(--cur)}
+/* لوحة مفاتيح الجهاز: حقل مخفي يستقبل الكتابة */
+.sysin{position:fixed;bottom:0;left:0;width:1px;height:1px;opacity:0;border:0;padding:0;font-size:16px}
+/* شاشة الإعدادات: بطاقات التصاميم */
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.themes button{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;gap:0 10px;text-align:start;align-items:center;padding:10px;min-height:64px}
+.themes .sw{grid-row:1/3;width:36px;height:36px;border-radius:50%;border:2px solid var(--line)}
+.themes .sw.light{background:linear-gradient(135deg,#fffdf9 50%,#5b2f7a 50%)}
+.themes .sw.dark{background:linear-gradient(135deg,#1b1b1d 50%,#6e9a7e 50%)}
+.themes .sw.auto{background:linear-gradient(90deg,#fffdf9 50%,#1b1b1d 50%)}
+.themes .sw.saver{background:radial-gradient(circle,#ffb347 0 22%,#000 24%)}
+.themes b{font:600 16px "Reem Kufi","Noto Naskh Arabic",serif}.themes span{font-size:12px;color:var(--mute);font-weight:400}
+.themes button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
