@@ -6,121 +6,169 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "حزن",
+   "verse": {
+    "id": "shafii_huzn",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ولا حزن يدوم ولا سرور * ولا بؤس عليك ولا رخاء",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 1,
-   "answer": "المعالي",
+   "col": 3,
+   "answer": "باك",
    "verse": {
-    "id": "tughrai_salama",
-    "poet": "الطغرائي",
-    "poet_short": "الطغرائي",
-    "text": "حب السلامة يثني هم صاحبه * عن المعالي ويغري المرء بالكسل",
+    "id": "maarri_mujdin",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "غير مجد في ملتي واعتقادي * نوح باك ولا ترنم شاد",
     "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "عيب",
+   "verse": {
+    "id": "shafii_zaman",
+    "poet": "ينسب للإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "نعيب زماننا والعيب فينا * وما لزماننا عيب سوانا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24628.html"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 5,
-   "answer": "نسب",
+   "row": 2,
+   "col": 0,
+   "answer": "تعبت",
    "verse": {
-    "id": "abunuwas_halik",
-    "poet": "أبو نواس",
-    "poet_short": "أبو نواس",
-    "text": "أرى كل حي هالكا وابن هالك * وذا نسب في الهالكين عريق",
-    "word_index": 8,
+    "id": "mutanabbi_nufus",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا كانت النفوس كبارا * تعبت في مرادها الأجسام",
+    "word_index": 5,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10141.html"
    }
   },
   {
    "n": 3,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "أحيانا",
+   "dir": "D",
+   "row": 2,
+   "col": 6,
+   "answer": "الفتى",
    "verse": {
-    "id": "bashar_udhun",
-    "poet": "بشار بن برد",
-    "poet_short": "بشار",
-    "text": "يا قوم أذني لبعض الحي عاشقة * والأذن تعشق قبل العين أحيانا",
-    "word_index": 11,
+    "id": "abutammam_manzil",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "كم منزل في الأرض يألفه الفتى * وحنينه أبدا لأول منزل",
+    "word_index": 5,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
    }
   },
   {
    "n": 4,
    "dir": "D",
    "row": 3,
-   "col": 3,
-   "answer": "العزائم",
+   "col": 4,
+   "answer": "البيداء",
    "verse": {
-    "id": "mutanabbi_azm",
+    "id": "mutanabbi_khayl",
     "poet": "المتنبي",
     "poet_short": "المتنبي",
-    "text": "على قدر أهل العزم تأتي العزائم * وتأتي على قدر الكرام المكارم",
-    "word_index": 5,
+    "text": "الخيل والليل والبيداء تعرفني * والسيف والرمح والقرطاس والقلم",
+    "word_index": 2,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "كامل",
+   "verse": {
+    "id": "mutanabbi_kamil",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا أتتك مذمتي من ناقص * فهي الشهادة لي بأني كامل",
+    "word_index": 10,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1033.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote84.html"
    }
   },
   {
    "n": 5,
    "dir": "D",
-   "row": 3,
-   "col": 6,
-   "answer": "الناس",
+   "row": 4,
+   "col": 2,
+   "answer": "اللئيم",
    "verse": {
-    "id": "maarri_tajahul",
-    "poet": "أبو العلاء المعري",
-    "poet_short": "المعري",
-    "text": "ولما رأيت الجهل في الناس فاشيا * تجاهلت حتى ظن أني جاهل",
-    "word_index": 4,
+    "id": "mutanabbi_karim",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "إذا أنت أكرمت الكريم ملكته * وإن أنت أكرمت اللئيم تمردا",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-almaarri"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem9529.html"
    }
   },
   {
    "n": 6,
    "dir": "A",
-   "row": 3,
+   "row": 6,
    "col": 1,
-   "answer": "معاتبا",
+   "answer": "قلائدي",
    "verse": {
-    "id": "bashar_itab",
-    "poet": "بشار بن برد",
-    "poet_short": "بشار",
-    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
+    "id": "mutanabbi_dahr",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وما الدهر إلا من رواة قلائدي * إذا قلت شعرا أصبح الدهر منشدا",
     "word_index": 5,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem9529.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 7,
+   "col": 0,
+   "answer": "سرج",
+   "verse": {
+    "id": "mutanabbi_kitab",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أعز مكان في الدنى سرج سابح * وخير جليس في الزمان كتاب",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem9509.html"
    }
   },
   {
    "n": 7,
    "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "العيون",
-   "verse": {
-    "id": "jarir_uyun",
-    "poet": "جرير",
-    "poet_short": "جرير",
-    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html"
-   }
-  },
-  {
-   "n": 8,
-   "dir": "D",
-   "row": 7,
-   "col": 5,
+   "row": 8,
+   "col": 4,
    "answer": "أرى",
    "verse": {
     "id": "akhtal_hayat",
@@ -133,39 +181,33 @@
    }
   },
   {
-   "n": 9,
-   "dir": "A",
-   "row": 7,
-   "col": 3,
-   "answer": "أناس",
-   "verse": {
-    "id": "abufiras_sadr",
-    "poet": "أبو فراس الحمداني",
-    "poet_short": "أبو فراس",
-    "text": "ونحن أناس لا توسط بيننا * لنا الصدر دون العالمين أو القبر",
-    "word_index": 1,
-    "prefix": "",
-    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
-   }
-  },
-  {
-   "n": 10,
+   "n": 8,
    "dir": "A",
    "row": 9,
-   "col": 1,
-   "answer": "المشيب",
+   "col": 2,
+   "answer": "ملء",
    "verse": {
-    "id": "abuatahiya_shabab",
-    "poet": "أبو العتاهية",
-    "poet_short": "أبو العتاهية",
-    "text": "فيا ليت الشباب يعود يوما * فأخبره بما صنع المشيب",
-    "word_index": 9,
+    "id": "mutanabbi_jufun",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنام ملء جفوني عن شواردها * ويسهر الخلق جراها ويختصم",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10339.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote272.html"
    }
   }
  ],
- "images": [],
+ "images": [
+  {
+   "row": 1,
+   "col": 4,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "D",
+   "poet_short": "المتنبي"
+  }
+ ],
  "group": "abbasi",
  "number": 4,
  "title": "الأمويون والعباسيون · 4"

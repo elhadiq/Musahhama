@@ -319,7 +319,10 @@ function startGame(r) {
     w.cells.forEach(([a, b], k) => { const kk = key(a, b); letterAt[kk] = w.answer[k]; (wordsAt[kk] = wordsAt[kk] || []).push([i, k]); });
     const ck = key(...clueCell(w)); (clueOf[ck] = clueOf[ck] || []).push(i);
   });
-  S = Object.assign({ v: {}, shown: {}, sel: 0, pos: 0, t: 0, hints: 0, done: false }, store.get(stKey(pid), {}));
+  const sig = W.map(w => w.n + w.dir + w.row + '_' + w.col + w.answer).join('|');
+  const old = store.get(stKey(pid), {});
+  // إن تغيّرت الشبكة نفسها (أعيد نشرها) نبدأ من جديد بدل حروف لا تناسبها
+  S = Object.assign({ v: {}, shown: {}, sel: 0, pos: 0, t: 0, hints: 0, done: false, sig }, old.sig === sig ? old : {});
   if (S.sel >= W.length) S.sel = 0;
   $('pTitle').textContent = r.kind === 'daily' ? 'شبكة ' + arDate(r.date) : P.title || P.id;
   $('pInfo').textContent = W.length + ' بيتاً' + (r.kind === 'group' ? ' · ' + (GROUPS.find(g => g.id === r.group) || {}).title : '');
@@ -344,11 +347,11 @@ function buildGrid() {
     if (k in imgCover) {
       if (!(k in imgAt)) continue;
       const im = P.images[imgAt[k]], wi = W.findIndex(w => w.n === im.n && w.dir === im.dir);
-      h += `<div class="c I" style="grid-row:${r + 1}/span ${im.h};grid-column:${c + 1}/span ${im.w}" data-w="${wi}">${poetCard(im.poet_short)}<span class="ar">${im.dir === 'A' ? '←' : '↓'}</span></div>`;
+      h += `<div class="c I" style="grid-row:${r + 1}/span ${im.h};grid-column:${c + 1}/span ${im.w}" data-w="${wi}">${poetCard(im.poet_short)}<span class="ar">${im.dir === 'A' ? '◀' : '▼'}</span></div>`;
     } else if (letterAt[k]) h += `<div class="c L" id="c${k}" data-k="${k}" style="${pos}"></div>`;
     else if (clueOf[k]) {
       const ws = clueOf[k].slice().sort((a, b) => (W[a].dir > W[b].dir ? 1 : -1));
-      h += `<div class="c C" style="${pos}">${ws.map(i => `<div class="q" data-w="${i}">${esc(W[i].verse.poet_short)}<span class="ar">${W[i].dir === 'A' ? '←' : '↓'}</span></div>`).join('')}</div>`;
+      h += `<div class="c C${ws.length > 1 ? ' two' : ''}" style="${pos}">${ws.map(i => `<div class="q ${W[i].dir}" data-w="${i}"><span class="t">${esc(W[i].verse.poet_short)}</span><span class="ar" aria-hidden="true">${W[i].dir === 'A' ? '◀' : '▼'}</span></div>`).join('')}</div>`;
     } else h += `<div class="c X" style="${pos}" aria-hidden="true"></div>`;
   }
   g.innerHTML = h;

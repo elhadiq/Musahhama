@@ -6,190 +6,190 @@
  "words": [
   {
    "n": 1,
-   "dir": "D",
-   "row": 1,
-   "col": 2,
-   "answer": "جعل",
-   "verse": {
-    "id": "akhtal_kalam",
-    "poet": "ينسب إلى الأخطل",
-    "poet_short": "الأخطل",
-    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
-    "word_index": 6,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
-   }
-  },
-  {
-   "n": 2,
-   "dir": "D",
-   "row": 1,
-   "col": 4,
-   "answer": "عيب",
-   "verse": {
-    "id": "abuatahiya_ayb",
-    "poet": "أبو العتاهية",
-    "poet_short": "أبو العتاهية",
-    "text": "أتطلب صاحبا لا عيب فيه * وأي الناس ليس له عيوب",
-    "word_index": 3,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
-   }
-  },
-  {
-   "n": 3,
-   "dir": "D",
-   "row": 1,
-   "col": 6,
-   "answer": "حرب",
-   "verse": {
-    "id": "abutammam_sayl",
-    "poet": "أبو تمام",
-    "poet_short": "أبو تمام",
-    "text": "لا تنكري عطل الكريم من الغنى * فالسيل حرب للمكان العالي",
-    "word_index": 8,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30376.html"
-   }
-  },
-  {
-   "n": 4,
    "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "يجمع",
+   "row": 0,
+   "col": 4,
+   "answer": "عدو",
    "verse": {
-    "id": "majnun_shatitayn",
-    "poet": "قيس بن الملوح",
-    "poet_short": "مجنون ليلى",
-    "text": "وقد يجمع الله الشتيتين بعد ما * يظنان كل الظن ألا تلاقيا",
-    "word_index": 1,
+    "id": "radi_nafs",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "النفس أدنى عدو أنت حاذره * والقلب أعظم ما يبلى به الرجل",
+    "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote89.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
    }
   },
   {
-   "n": 5,
+   "n": 1,
    "dir": "D",
-   "row": 3,
-   "col": 1,
-   "answer": "أراك",
+   "row": 1,
+   "col": 3,
+   "answer": "نهي",
    "verse": {
     "id": "abufiras_asi",
     "poet": "أبو فراس الحمداني",
     "poet_short": "أبو فراس",
     "text": "أراك عصي الدمع شيمتك الصبر * أما للهوى نهي عليك ولا أمر",
-    "word_index": 0,
+    "word_index": 8,
     "prefix": "",
     "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
    }
   },
   {
-   "n": 6,
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "دون",
+   "verse": {
+    "id": "abufiras_sadr",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "ونحن أناس لا توسط بيننا * لنا الصدر دون العالمين أو القبر",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 0,
+   "answer": "مما",
+   "verse": {
+    "id": "umar_hind",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "ليت هندا أنجزتنا ما تعد * وشفت أنفسنا مما تجد",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html"
+   }
+  },
+  {
+   "n": 3,
    "dir": "D",
    "row": 3,
    "col": 5,
-   "answer": "الأوائل",
+   "answer": "المطايا",
    "verse": {
-    "id": "maarri",
-    "poet": "أبو العلاء المعري",
-    "poet_short": "المعري",
-    "text": "وإني وإن كنت الأخير زمانه * لآت بما لم تستطعه الأوائل",
-    "word_index": 10,
+    "id": "jarir_mataya",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "ألستم خير من ركب المطايا * وأندى العالمين بطون راح",
+    "word_index": 4,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem101679.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
    }
   },
   {
-   "n": 7,
+   "n": 4,
    "dir": "A",
    "row": 3,
-   "col": 1,
-   "answer": "الشباب",
+   "col": 3,
+   "answer": "ينال",
    "verse": {
-    "id": "abuatahiya_shabab",
-    "poet": "أبو العتاهية",
-    "poet_short": "أبو العتاهية",
-    "text": "فيا ليت الشباب يعود يوما * فأخبره بما صنع المشيب",
-    "word_index": 2,
+    "id": "buhturi_afaq",
+    "poet": "البحتري",
+    "poet_short": "البحتري",
+    "text": "وأحب آفاق البلاد إلى الفتى * أرض ينال بها كريم المطلب",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10339.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote172.html"
    }
   },
   {
-   "n": 8,
+   "n": 4,
    "dir": "D",
+   "row": 4,
+   "col": 2,
+   "answer": "الدنيا",
+   "verse": {
+    "id": "abunuwas_sadiq",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "إذا امتحن الدنيا لبيب تكشفت * له عن عدو في ثياب صديق",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
    "row": 5,
-   "col": 3,
-   "answer": "الليل",
+   "col": 1,
+   "answer": "القلم",
    "verse": {
     "id": "mutanabbi_khayl",
     "poet": "المتنبي",
     "poet_short": "المتنبي",
     "text": "الخيل والليل والبيداء تعرفني * والسيف والرمح والقرطاس والقلم",
-    "word_index": 1,
+    "word_index": 8,
     "prefix": "و",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
    }
   },
   {
-   "n": 9,
-   "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "الأيام",
+   "n": 5,
+   "dir": "D",
+   "row": 6,
+   "col": 0,
+   "answer": "تفرج",
    "verse": {
-    "id": "mutanabbi_masaib",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "بذا قضت الأيام ما بين أهلها * مصائب قوم عند قوم فوائد",
-    "word_index": 2,
+    "id": "shafii_halaqat",
+    "poet": "ينسب إلى الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ضاقت فلما استحكمت حلقاتها * فرجت وكنت أظنها لا تفرج",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote85.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote80.html"
    }
   },
   {
-   "n": 10,
+   "n": 6,
    "dir": "A",
    "row": 7,
    "col": 2,
-   "answer": "الناس",
+   "answer": "نفسا",
    "verse": {
-    "id": "maarri_tajahul",
-    "poet": "أبو العلاء المعري",
-    "poet_short": "المعري",
-    "text": "ولما رأيت الجهل في الناس فاشيا * تجاهلت حتى ظن أني جاهل",
-    "word_index": 4,
+    "id": "shafii",
+    "poet": "ينسب للإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "دع الأيام تفعل ما تشاء * وطب نفسا إذا حكم القضاء",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-almaarri"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24737.html"
    }
   },
   {
-   "n": 11,
+   "n": 7,
    "dir": "A",
    "row": 9,
    "col": 2,
-   "answer": "الخلق",
+   "answer": "الناس",
    "verse": {
-    "id": "mutanabbi_jufun",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "أنام ملء جفوني عن شواردها * ويسهر الخلق جراها ويختصم",
-    "word_index": 7,
+    "id": "tughrai_aduw",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "أعدى عدوك أدنى من وثقت به * فحاذر الناس واصحبهم على دخل",
+    "word_index": 8,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote272.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
    }
   }
  ],
  "images": [
   {
-   "row": 7,
-   "col": 0,
+   "row": 1,
+   "col": 5,
    "h": 2,
    "w": 2,
-   "n": 10,
-   "dir": "A",
-   "poet_short": "المعري"
+   "n": 3,
+   "dir": "D",
+   "poet_short": "جرير"
   }
  ],
  "group": "abbasi",

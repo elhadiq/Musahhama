@@ -6,57 +6,41 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 2,
+   "answer": "ينكسر",
+   "verse": {
+    "id": "shabbi_layl",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "ولا بد لليل أن ينجلي * ولا بد للقيد أن ينكسر",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
    "col": 1,
-   "answer": "الخلان",
+   "answer": "شاك",
    "verse": {
-    "id": "barudi_wahid",
-    "poet": "محمود سامي البارودي",
-    "poet_short": "البارودي",
-    "text": "وحيد من الخلان في أرض غربة * ألا كل من يبغي الوفاء وحيد",
-    "word_index": 2,
+    "id": "mutran_bahr",
+    "poet": "خليل مطران",
+    "poet_short": "مطران",
+    "text": "شاك إلى البحر اضطراب خواطري * فيجيبني برياحه الهوجاء",
+    "word_index": 0,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem631.html"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 6,
-   "answer": "ثقيلا",
-   "verse": {
-    "id": "abumadi_ib",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
-    "word_index": 10,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
-   }
-  },
-  {
-   "n": 3,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "أشرف",
-   "verse": {
-    "id": "shawqi_yabni",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "أعلمت أشرف أو أجل من الذي * يبني وينشئ أنفسا وعقولا",
-    "word_index": 1,
-    "prefix": "",
-    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/qm-llmalm-wfh-altbjyla-jmwj9lc6"
-   }
-  },
-  {
-   "n": 4,
-   "dir": "D",
    "row": 3,
-   "col": 3,
+   "col": 2,
    "answer": "أخلاقهم",
    "verse": {
     "id": "shawqi_akhlaq",
@@ -69,95 +53,120 @@
    }
   },
   {
+   "n": 3,
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "نازعتني",
+   "verse": {
+    "id": "shawqi_watan",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وطني لو شغلت بالخلد عنه * نازعتني إليه في الخلد نفسي",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63713.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "الفضيلة",
+   "verse": {
+    "id": "rusafi_saq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "تقوم إذا تعهدها المربي * على ساق الفضيلة مثمرات",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
    "n": 5,
    "dir": "A",
    "row": 3,
    "col": 1,
-   "answer": "خواطري",
+   "answer": "كامن",
    "verse": {
-    "id": "mutran_bahr",
-    "poet": "خليل مطران",
-    "poet_short": "مطران",
-    "text": "شاك إلى البحر اضطراب خواطري * فيجيبني برياحه الهوجاء",
-    "word_index": 4,
+    "id": "hafiz_bahr",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "أنا البحر في أحشائه الدر كامن * فهل سألوا الغواص عن صدفاتي",
+    "word_index": 5,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem631.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10924.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 0,
+   "answer": "خليقة",
+   "verse": {
+    "id": "hafiz_khaliqa",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "فإذا رزقت خليقة محمودة * فقد اصطفاك مقسم الأرزاق",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hafez-ibrahim"
    }
   },
   {
    "n": 6,
    "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "إكليلا",
+   "row": 7,
+   "col": 4,
+   "answer": "ترى",
    "verse": {
     "id": "abumadi_shawk",
     "poet": "إيليا أبو ماضي",
     "poet_short": "أبو ماضي",
     "text": "وترى الشوك في الورود وتعمى * أن ترى فوقها الندى إكليلا",
-    "word_index": 10,
+    "word_index": 7,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
    }
   },
   {
    "n": 7,
-   "dir": "D",
-   "row": 7,
-   "col": 5,
-   "answer": "يحب",
-   "verse": {
-    "id": "shabbi_jibal",
-    "poet": "أبو القاسم الشابي",
-    "poet_short": "الشابي",
-    "text": "ومن لا يحب صعود الجبال * يعش أبد الدهر بين الحفر",
-    "word_index": 2,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
-   }
-  },
-  {
-   "n": 8,
-   "dir": "A",
-   "row": 7,
-   "col": 2,
-   "answer": "تقطيع",
-   "verse": {
-    "id": "shawqi_shir",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "والشعر ما لم يكن ذكرى وعاطفة * أو حكمة فهو تقطيع وأوزان",
-    "word_index": 10,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
-   }
-  },
-  {
-   "n": 9,
    "dir": "A",
    "row": 9,
    "col": 1,
-   "answer": "المربي",
+   "answer": "شمائله",
    "verse": {
-    "id": "rusafi_saq",
-    "poet": "معروف الرصافي",
-    "poet_short": "الرصافي",
-    "text": "تقوم إذا تعهدها المربي * على ساق الفضيلة مثمرات",
-    "word_index": 3,
+    "id": "barudi_sadiq",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "ليس الصديق الذي تعلو مناسبه * بل الصديق الذي تزكو شمائله",
+    "word_index": 10,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
    }
   }
  ],
  "images": [
   {
-   "row": 7,
-   "col": 0,
+   "row": 1,
+   "col": 2,
    "h": 2,
    "w": 2,
-   "n": 8,
-   "dir": "A",
+   "n": 2,
+   "dir": "D",
    "poet_short": "شوقي"
+  },
+  {
+   "row": 1,
+   "col": 5,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "D",
+   "poet_short": "الرصافي"
   }
  ],
  "group": "nahda",

@@ -6,190 +6,206 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "بؤس",
+   "verse": {
+    "id": "shafii_huzn",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ولا حزن يدوم ولا سرور * ولا بؤس عليك ولا رخاء",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 1,
-   "answer": "تشاء",
+   "col": 3,
+   "answer": "بعض",
    "verse": {
-    "id": "abutammam_tastahi",
-    "poet": "أبو تمام",
-    "poet_short": "أبو تمام",
-    "text": "إذا لم تخش عاقبة الليالي * ولم تستح فافعل ما تشاء",
-    "word_index": 10,
+    "id": "qatami_mutaanni",
+    "poet": "القطامي التغلبي",
+    "poet_short": "القطامي",
+    "text": "قد يدرك المتأني بعض حاجته * وقد يكون مع المستعجل الزلل",
+    "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-tammam"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem87546.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "نسب",
+   "verse": {
+    "id": "abunuwas_halik",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "أرى كل حي هالكا وابن هالك * وذا نسب في الهالكين عريق",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 3,
-   "answer": "أظنها",
+   "row": 2,
+   "col": 0,
+   "answer": "دخل",
    "verse": {
-    "id": "shafii_halaqat",
-    "poet": "ينسب إلى الإمام الشافعي",
-    "poet_short": "الشافعي",
-    "text": "ضاقت فلما استحكمت حلقاتها * فرجت وكنت أظنها لا تفرج",
-    "word_index": 7,
+    "id": "tughrai_aduw",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "أعدى عدوك أدنى من وثقت به * فحاذر الناس واصحبهم على دخل",
+    "word_index": 11,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote80.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
    }
   },
   {
    "n": 3,
    "dir": "D",
-   "row": 1,
-   "col": 5,
-   "answer": "بطون",
+   "row": 2,
+   "col": 6,
+   "answer": "قتلننا",
    "verse": {
-    "id": "jarir_mataya",
+    "id": "jarir_uyun",
     "poet": "جرير",
     "poet_short": "جرير",
-    "text": "ألستم خير من ركب المطايا * وأندى العالمين بطون راح",
-    "word_index": 8,
+    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html"
    }
   },
   {
    "n": 4,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "تعاتبه",
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "السلامة",
    "verse": {
-    "id": "bashar_itab",
-    "poet": "بشار بن برد",
-    "poet_short": "بشار",
-    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
-    "word_index": 12,
+    "id": "tughrai_salama",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "حب السلامة يثني هم صاحبه * عن المعالي ويغري المرء بالكسل",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
    }
   },
   {
    "n": 5,
    "dir": "A",
    "row": 3,
-   "col": 1,
-   "answer": "النفوس",
+   "col": 3,
+   "answer": "ضاقت",
    "verse": {
-    "id": "mutanabbi_nufus",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "وإذا كانت النفوس كبارا * تعبت في مرادها الأجسام",
-    "word_index": 2,
+    "id": "shafii_halaqat",
+    "poet": "ينسب إلى الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ضاقت فلما استحكمت حلقاتها * فرجت وكنت أظنها لا تفرج",
+    "word_index": 0,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10141.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote80.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 2,
+   "answer": "للمكان",
+   "verse": {
+    "id": "abutammam_sayl",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "لا تنكري عطل الكريم من الغنى * فالسيل حرب للمكان العالي",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30376.html"
    }
   },
   {
    "n": 6,
-   "dir": "D",
-   "row": 5,
-   "col": 2,
-   "answer": "محفوف",
-   "verse": {
-    "id": "bashar_murr",
-    "poet": "بشار بن برد",
-    "poet_short": "بشار",
-    "text": "فاحمل النفس على مكروهها * إن حلو العيش محفوف بمر",
-    "word_index": 8,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
-   }
-  },
-  {
-   "n": 7,
-   "dir": "D",
-   "row": 5,
-   "col": 4,
-   "answer": "تلق",
-   "verse": {
-    "id": "mutanabbi_muktarith",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "لا تلق دهرك إلا غير مكترث * ما دام يصحب فيه روحك البدن",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1081.html"
-   }
-  },
-  {
-   "n": 8,
-   "dir": "D",
-   "row": 5,
-   "col": 6,
-   "answer": "تأتي",
-   "verse": {
-    "id": "mutanabbi_azm",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "على قدر أهل العزم تأتي العزائم * وتأتي على قدر الكرام المكارم",
-    "word_index": 4,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1033.html"
-   }
-  },
-  {
-   "n": 9,
    "dir": "A",
    "row": 5,
-   "col": 2,
-   "answer": "مات",
-   "verse": {
-    "id": "abuatahiya_muna",
-    "poet": "أبو العتاهية",
-    "poet_short": "أبو العتاهية",
-    "text": "من تمنى المنى فأغرق فيها * مات من قبل أن ينال مناه",
-    "word_index": 6,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
-   "row": 7,
    "col": 1,
-   "answer": "افتقرت",
+   "answer": "اللسان",
    "verse": {
-    "id": "akhtal_dhakhair",
-    "poet": "الأخطل",
+    "id": "akhtal_kalam",
+    "poet": "ينسب إلى الأخطل",
     "poet_short": "الأخطل",
-    "text": "وإذا افتقرت إلى الذخائر لم تجد * ذخرا يكون كصالح الأعمال",
-    "word_index": 1,
+    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
+    "word_index": 7,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
    }
   },
   {
-   "n": 11,
-   "dir": "A",
-   "row": 9,
-   "col": 1,
-   "answer": "جفوني",
+   "n": 6,
+   "dir": "D",
+   "row": 6,
+   "col": 0,
+   "answer": "جديد",
    "verse": {
-    "id": "mutanabbi_jufun",
+    "id": "jamil_rayan",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "ألا ليت ريعان الشباب جديد * ودهرا تولى يا بثين يعود",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem79432.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "كبارا",
+   "verse": {
+    "id": "mutanabbi_nufus",
     "poet": "المتنبي",
     "poet_short": "المتنبي",
-    "text": "أنام ملء جفوني عن شواردها * ويسهر الخلق جراها ويختصم",
-    "word_index": 2,
+    "text": "وإذا كانت النفوس كبارا * تعبت في مرادها الأجسام",
+    "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote272.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10141.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 9,
+   "col": 4,
+   "answer": "هذه",
+   "verse": {
+    "id": "maarri_wat",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "خفف الوطء ما أظن أديم الـ * أرض إلا من هذه الأجساد",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
    }
   }
  ],
  "images": [
   {
-   "row": 5,
-   "col": 0,
+   "row": 1,
+   "col": 4,
    "h": 2,
    "w": 2,
-   "n": 9,
-   "dir": "A",
-   "poet_short": "أبو العتاهية"
+   "n": 4,
+   "dir": "D",
+   "poet_short": "الطغرائي"
   }
  ],
  "group": "abbasi",

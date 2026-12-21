@@ -8,16 +8,16 @@
    "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 2,
-   "answer": "نظر",
+   "col": 3,
+   "answer": "نسب",
    "verse": {
-    "id": "mutanabbi_ama",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "أنا الذي نظر الأعمى إلى أدبي * وأسمعت كلماتي من به صمم",
-    "word_index": 2,
+    "id": "abunuwas_halik",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "أرى كل حي هالكا وابن هالك * وذا نسب في الهالكين عريق",
+    "word_index": 8,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
    }
   },
   {
@@ -25,13 +25,13 @@
    "dir": "D",
    "row": 1,
    "col": 5,
-   "answer": "آلة",
+   "answer": "ابن",
    "verse": {
     "id": "kaab_hadba",
     "poet": "كعب بن زهير",
     "poet_short": "كعب",
     "text": "كل ابن أنثى وإن طالت سلامته * يوما على آلة حدباء محمول",
-    "word_index": 9,
+    "word_index": 1,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
    }
@@ -40,158 +40,164 @@
    "n": 3,
    "dir": "A",
    "row": 1,
-   "col": 2,
-   "answer": "نفسا",
+   "col": 1,
+   "answer": "النجاة",
    "verse": {
-    "id": "ibnhani_amani",
-    "poet": "ابن هانئ الأندلسي",
-    "poet_short": "ابن هانئ",
-    "text": "وما غر نفسا سوى نفسها * وعمر الفتى من أماني الفتى",
-    "word_index": 2,
+    "id": "abuatahiya_safina",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "ترجو النجاة ولم تسلك مسالكها * إن السفينة لا تجري على اليبس",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem69106.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote197.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 0,
+   "answer": "حقا",
+   "verse": {
+    "id": "ibnzurayq_adhl",
+    "poet": "ابن زريق البغدادي",
+    "poet_short": "ابن زريق",
+    "text": "لا تعذليه فإن العذل يولعه * قد قلت حقا ولكن ليس يسمعه",
+    "word_index": 8,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D8%B4%D8%B9%D8%B1-%D8%A7%D8%A8%D9%86-%D8%B2%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B0%D9%84%D9%8A%D9%87/"
    }
   },
   {
    "n": 4,
    "dir": "D",
    "row": 3,
-   "col": 1,
-   "answer": "المختلس",
+   "col": 4,
+   "answer": "السلامة",
    "verse": {
-    "id": "ibnkhatib_hulm",
-    "poet": "لسان الدين بن الخطيب",
-    "poet_short": "ابن الخطيب",
-    "text": "لم يكن وصلك إلا حلما * في الكرى أو خلسة المختلس",
-    "word_index": 10,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem35702.html"
-   }
-  },
-  {
-   "n": 5,
-   "dir": "D",
-   "row": 3,
-   "col": 3,
-   "answer": "قرينه",
-   "verse": {
-    "id": "tarafa_qarin",
-    "poet": "ينسب إلى طرفة بن العبد",
-    "poet_short": "طرفة",
-    "text": "عن المرء لا تسأل وسل عن قرينه * فكل قرين بالمقارن يقتدي",
-    "word_index": 6,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2105.html"
-   }
-  },
-  {
-   "n": 6,
-   "dir": "D",
-   "row": 3,
-   "col": 6,
-   "answer": "الأفاعي",
-   "verse": {
-    "id": "antara_afai",
-    "poet": "عنترة بن شداد",
-    "poet_short": "عنترة",
-    "text": "إن الأفاعي وإن لانت ملامسها * عند التقلب في أنيابها العطب",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
-   }
-  },
-  {
-   "n": 7,
-   "dir": "A",
-   "row": 3,
-   "col": 1,
-   "answer": "أرقبها",
-   "verse": {
-    "id": "tughrai_amal",
+    "id": "tughrai_salama",
     "poet": "الطغرائي",
     "poet_short": "الطغرائي",
-    "text": "أعلل النفس بالآمال أرقبها * ما أضيق العيش لولا فسحة الأمل",
-    "word_index": 3,
+    "text": "حب السلامة يثني هم صاحبه * عن المعالي ويغري المرء بالكسل",
+    "word_index": 1,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
    }
   },
   {
-   "n": 8,
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "بأن",
+   "verse": {
+    "id": "abunuwas_afw",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "يا رب إن عظمت ذنوبي كثرة * فلقد علمت بأن عفوك أعظم",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote611.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 2,
+   "answer": "الدخول",
+   "verse": {
+    "id": "imru_qifa",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "قفا نبك من ذكرى حبيب ومنزل * بسقط اللوى بين الدخول فحومل",
+    "word_index": 10,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 4,
+   "col": 6,
+   "answer": "المشيب",
+   "verse": {
+    "id": "abuatahiya_shabab",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "فيا ليت الشباب يعود يوما * فأخبره بما صنع المشيب",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10339.html"
+   }
+  },
+  {
+   "n": 7,
    "dir": "A",
    "row": 5,
-   "col": 3,
-   "answer": "يوما",
+   "col": 1,
+   "answer": "الرسول",
    "verse": {
-    "id": "labid_wadia",
+    "id": "kaab_sayf",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "إن الرسول لسيف يستضاء به * مهند من سيوف الله مسلول",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 0,
+   "answer": "أول",
+   "verse": {
+    "id": "imru_harb",
+    "poet": "ينسب إلى امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "الحرب أول ما تكون فتية * تسعى بزينتها لكل جهول",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "خلا",
+   "verse": {
+    "id": "labid",
     "poet": "لبيد بن ربيعة",
     "poet_short": "لبيد",
-    "text": "وما المال والأهلون إلا وديعة * ولا بد يوما أن ترد الودائع",
-    "word_index": 8,
+    "text": "ألا كل شيء ما خلا الله باطل * وكل نعيم لا محالة زائل",
+    "word_index": 4,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21189.html"
    }
   },
   {
    "n": 9,
-   "dir": "D",
-   "row": 7,
-   "col": 4,
-   "answer": "دام",
-   "verse": {
-    "id": "mutanabbi_muktarith",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "لا تلق دهرك إلا غير مكترث * ما دام يصحب فيه روحك البدن",
-    "word_index": 8,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1081.html"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
-   "row": 7,
-   "col": 1,
-   "answer": "تعهدها",
-   "verse": {
-    "id": "rusafi_saq",
-    "poet": "معروف الرصافي",
-    "poet_short": "الرصافي",
-    "text": "تقوم إذا تعهدها المربي * على ساق الفضيلة مثمرات",
-    "word_index": 2,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
-   }
-  },
-  {
-   "n": 11,
    "dir": "A",
    "row": 9,
-   "col": 3,
-   "answer": "تمنى",
+   "col": 1,
+   "answer": "المهذب",
    "verse": {
-    "id": "abuatahiya_muna",
-    "poet": "أبو العتاهية",
-    "poet_short": "أبو العتاهية",
-    "text": "من تمنى المنى فأغرق فيها * مات من قبل أن ينال مناه",
-    "word_index": 1,
+    "id": "nabigha_muhadhdhab",
+    "poet": "النابغة الذبياني",
+    "poet_short": "النابغة",
+    "text": "ولست بمستبق أخا لا تلمه * على شعث أي الرجال المهذب",
+    "word_index": 10,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem2015.html"
    }
   }
  ],
- "images": [
-  {
-   "row": 0,
-   "col": 0,
-   "h": 2,
-   "w": 2,
-   "n": 3,
-   "dir": "A",
-   "poet_short": "ابن هانئ"
-  }
- ],
+ "images": [],
  "date": "2027-01-02",
  "title": "شبكة اليوم"
 }

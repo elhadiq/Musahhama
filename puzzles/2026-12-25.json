@@ -6,208 +6,198 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "قضت",
+   "verse": {
+    "id": "mutanabbi_masaib",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "بذا قضت الأيام ما بين أهلها * مصائب قوم عند قوم فوائد",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote85.html"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 1,
-   "answer": "للمكان",
+   "col": 3,
+   "answer": "قلت",
    "verse": {
-    "id": "abutammam_sayl",
-    "poet": "أبو تمام",
-    "poet_short": "أبو تمام",
-    "text": "لا تنكري عطل الكريم من الغنى * فالسيل حرب للمكان العالي",
+    "id": "mutanabbi_dahr",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وما الدهر إلا من رواة قلائدي * إذا قلت شعرا أصبح الدهر منشدا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem9529.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "تلق",
+   "verse": {
+    "id": "bashar_itab",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
     "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30376.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 4,
-   "answer": "ترس",
+   "row": 2,
+   "col": 0,
+   "answer": "قبل",
    "verse": {
-    "id": "afwah_bayt",
-    "poet": "الأفوه الأودي",
-    "poet_short": "الأفوه",
-    "text": "والبيت لا يبتنى إلا له عمد * ولا عماد إذا لم ترس أوتاد",
-    "word_index": 11,
+    "id": "bashar_udhun",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "يا قوم أذني لبعض الحي عاشقة * والأذن تعشق قبل العين أحيانا",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alavoh-audi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
    }
   },
   {
    "n": 3,
    "dir": "D",
-   "row": 1,
-   "col": 6,
-   "answer": "لله",
+   "row": 2,
+   "col": 5,
+   "answer": "الليلة",
    "verse": {
-    "id": "khafaja_andalus",
-    "poet": "ابن خفاجة",
-    "poet_short": "ابن خفاجة",
-    "text": "يا أهل أندلس لله دركم * ماء وظل وأنهار وأشجار",
-    "word_index": 3,
+    "id": "abufiras",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "سيذكرني قومي إذا جد جدهم * وفي الليلة الظلماء يفتقد البدر",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem12943.html"
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
    }
   },
   {
    "n": 4,
    "dir": "A",
-   "row": 1,
+   "row": 3,
    "col": 3,
-   "answer": "قتال",
+   "answer": "تولى",
    "verse": {
-    "id": "antara_jabbar",
-    "poet": "ينسب إلى عنترة بن شداد",
-    "poet_short": "عنترة",
-    "text": "أقاتل كل جبار عنيد * ويقتلني الفراق بلا قتال",
-    "word_index": 8,
+    "id": "jamil_rayan",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "ألا ليت ريعان الشباب جديد * ودهرا تولى يا بثين يعود",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem79432.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 4,
+   "col": 2,
+   "answer": "الصبرا",
+   "verse": {
+    "id": "hawt_majd",
+    "poet": "ينسب لأبي المحوش الأسدي",
+    "poet_short": "حوط الأسدي",
+    "text": "لا تحسب المجد تمرا أنت آكله * لن تبلغ المجد حتى تلعق الصبرا",
+    "word_index": 12,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%84%D9%86-%D8%AA%D8%A8%D9%84%D8%BA%D9%8E-%D8%A7%D9%84%D9%85%D8%AC%D8%AF%D9%8E-%D8%AD%D8%AA%D9%89-%D8%AA%D9%84%D8%B9%D9%8E%D9%82-%D8%A7%D9%84%D8%B5%D8%A8%D9%90%D9%90%D8%B1%D8%A7.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "الربيع",
+   "verse": {
+    "id": "buhturi",
+    "poet": "البحتري",
+    "poet_short": "البحتري",
+    "text": "أتاك الربيع الطلق يختال ضاحكا * من الحسن حتى كاد أن يتكلما",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem66638.html"
    }
   },
   {
    "n": 5,
    "dir": "D",
-   "row": 3,
-   "col": 3,
-   "answer": "الناس",
+   "row": 6,
+   "col": 0,
+   "answer": "تخفى",
    "verse": {
-    "id": "afwah_fawda",
-    "poet": "الأفوه الأودي",
-    "poet_short": "الأفوه",
-    "text": "لا يصلح الناس فوضى لا سراة لهم * ولا سراة إذا جهالهم سادوا",
-    "word_index": 2,
+    "id": "zuhayr_khaliqa",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "ومهما تكن عند امرئ من خليقة * وإن خالها تخفى على الناس تعلم",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alavoh-audi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
    }
   },
   {
    "n": 6,
    "dir": "D",
-   "row": 3,
-   "col": 5,
-   "answer": "بؤس",
+   "row": 7,
+   "col": 6,
+   "answer": "أهل",
    "verse": {
-    "id": "shafii_huzn",
-    "poet": "الإمام الشافعي",
-    "poet_short": "الشافعي",
-    "text": "ولا حزن يدوم ولا سرور * ولا بؤس عليك ولا رخاء",
-    "word_index": 7,
+    "id": "mutanabbi_azm",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "على قدر أهل العزم تأتي العزائم * وتأتي على قدر الكرام المكارم",
+    "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1033.html"
    }
   },
   {
    "n": 7,
    "dir": "A",
-   "row": 3,
-   "col": 1,
-   "answer": "مناسبه",
+   "row": 7,
+   "col": 2,
+   "answer": "بعضها",
    "verse": {
-    "id": "barudi_sadiq",
-    "poet": "محمود سامي البارودي",
-    "poet_short": "البارودي",
-    "text": "ليس الصديق الذي تعلو مناسبه * بل الصديق الذي تزكو شمائله",
-    "word_index": 4,
+    "id": "ibnmutazz_nar",
+    "poet": "ابن المعتز",
+    "poet_short": "ابن المعتز",
+    "text": "فالنار تأكل بعضها * إن لم تجد ما تأكله",
+    "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem26711.html"
    }
   },
   {
    "n": 8,
    "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "النفس",
-   "verse": {
-    "id": "radi_nafs",
-    "poet": "الشريف الرضي",
-    "poet_short": "الشريف الرضي",
-    "text": "النفس أدنى عدو أنت حاذره * والقلب أعظم ما يبلى به الرجل",
-    "word_index": 0,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
-   }
-  },
-  {
-   "n": 9,
-   "dir": "D",
-   "row": 6,
-   "col": 6,
-   "answer": "غدوت",
-   "verse": {
-    "id": "abumadi_shaki",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "أيهذا الشاكي وما بك داء * كيف تغدو إذا غدوت عليلا",
-    "word_index": 9,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem62667.html"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "D",
-   "row": 7,
-   "col": 4,
-   "answer": "تخش",
-   "verse": {
-    "id": "abutammam_tastahi",
-    "poet": "أبو تمام",
-    "poet_short": "أبو تمام",
-    "text": "إذا لم تخش عاقبة الليالي * ولم تستح فافعل ما تشاء",
-    "word_index": 2,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-tammam"
-   }
-  },
-  {
-   "n": 11,
-   "dir": "A",
-   "row": 7,
-   "col": 2,
-   "answer": "يستبد",
-   "verse": {
-    "id": "umar_ajiz",
-    "poet": "عمر بن أبي ربيعة",
-    "poet_short": "ابن أبي ربيعة",
-    "text": "واستبدت مرة واحدة * إنما العاجز من لا يستبد",
-    "word_index": 8,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html"
-   }
-  },
-  {
-   "n": 12,
-   "dir": "A",
    "row": 9,
    "col": 2,
-   "answer": "تكشفت",
+   "answer": "السيل",
    "verse": {
-    "id": "abunuwas_sadiq",
-    "poet": "أبو نواس",
-    "poet_short": "أبو نواس",
-    "text": "إذا امتحن الدنيا لبيب تكشفت * له عن عدو في ثياب صديق",
-    "word_index": 4,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+    "id": "abutammam_sayl",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "لا تنكري عطل الكريم من الغنى * فالسيل حرب للمكان العالي",
+    "word_index": 7,
+    "prefix": "ف",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30376.html"
    }
   }
  ],
- "images": [
-  {
-   "row": 8,
-   "col": 0,
-   "h": 2,
-   "w": 2,
-   "n": 12,
-   "dir": "A",
-   "poet_short": "أبو نواس"
-  }
- ],
+ "images": [],
  "date": "2026-12-25",
  "title": "شبكة اليوم"
 }

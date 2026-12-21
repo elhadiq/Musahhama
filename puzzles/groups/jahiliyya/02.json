@@ -6,41 +6,73 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 3,
+   "answer": "قرين",
+   "verse": {
+    "id": "tarafa_qarin",
+    "poet": "ينسب إلى طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "عن المرء لا تسأل وسل عن قرينه * فكل قرين بالمقارن يقتدي",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2105.html"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 1,
-   "answer": "لتأتم",
+   "col": 2,
+   "answer": "أنيابها",
    "verse": {
-    "id": "khansa_alam",
-    "poet": "الخنساء",
-    "poet_short": "الخنساء",
-    "text": "وإن صخرا لتأتم الهداة به * كأنه علم في رأسه نار",
-    "word_index": 2,
+    "id": "antara_afai",
+    "poet": "عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "إن الأفاعي وإن لانت ملامسها * عند التقلب في أنيابها العطب",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21079.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 4,
-   "answer": "أجارتنا",
+   "row": 2,
+   "col": 6,
+   "answer": "كجلمود",
    "verse": {
-    "id": "imru_jaratana",
+    "id": "imru_mikarr",
     "poet": "امرؤ القيس",
     "poet_short": "امرؤ القيس",
-    "text": "أجارتنا إن الخطوب تنوب * وإني مقيم ما أقام عسيب",
-    "word_index": 0,
+    "text": "مكر مفر مقبل مدبر معا * كجلمود صخر حطه السيل من عل",
+    "word_index": 6,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 1,
+   "answer": "أني",
+   "verse": {
+    "id": "abudhuayb_tajallud",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "وتجلدي للشامتين أريهم * أني لريب الدهر لا أتضعضع",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
    }
   },
   {
    "n": 3,
    "dir": "D",
-   "row": 1,
-   "col": 6,
+   "row": 3,
+   "col": 0,
    "answer": "السعادة",
    "verse": {
     "id": "hutayaa_saada",
@@ -54,32 +86,32 @@
   },
   {
    "n": 4,
-   "dir": "A",
-   "row": 1,
+   "dir": "D",
+   "row": 3,
    "col": 4,
-   "answer": "أبا",
+   "answer": "المنتأى",
    "verse": {
-    "id": "zuhayr",
-    "poet": "زهير بن أبي سلمى",
-    "poet_short": "زهير",
-    "text": "سئمت تكاليف الحياة ومن يعش * ثمانين حولا لا أبا لك يسأم",
+    "id": "nabigha_layl",
+    "poet": "النابغة الذبياني",
+    "poet_short": "النابغة",
+    "text": "فإنك كالليل الذي هو مدركي * وإن خلت أن المنتأى عنك واسع",
     "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25065.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1983.html"
    }
   },
   {
    "n": 5,
    "dir": "A",
-   "row": 3,
-   "col": 1,
-   "answer": "أيها",
+   "row": 4,
+   "col": 2,
+   "answer": "الليل",
    "verse": {
     "id": "imru_injali",
     "poet": "امرؤ القيس",
     "poet_short": "امرؤ القيس",
     "text": "ألا أيها الليل الطويل ألا انجلي * بصبح وما الإصباح منك بأمثل",
-    "word_index": 1,
+    "word_index": 2,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
    }
@@ -87,93 +119,45 @@
   {
    "n": 6,
    "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "مشيتها",
+   "row": 7,
+   "col": 2,
+   "answer": "أوتاد",
    "verse": {
-    "id": "asha_mashy",
-    "poet": "الأعشى",
-    "poet_short": "الأعشى",
-    "text": "كأن مشيتها من بيت جارتها * مر السحابة لا ريث ولا عجل",
-    "word_index": 1,
+    "id": "afwah_bayt",
+    "poet": "الأفوه الأودي",
+    "poet_short": "الأفوه",
+    "text": "والبيت لا يبتنى إلا له عمد * ولا عماد إذا لم ترس أوتاد",
+    "word_index": 12,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21969.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alavoh-audi"
    }
   },
   {
    "n": 7,
-   "dir": "D",
-   "row": 7,
-   "col": 1,
-   "answer": "عنا",
-   "verse": {
-    "id": "samawal_jahul",
-    "poet": "السموأل",
-    "poet_short": "السموأل",
-    "text": "سلي إن جهلت الناس عنا وعنهم * فليس سواء عالم وجهول",
-    "word_index": 4,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html"
-   }
-  },
-  {
-   "n": 8,
-   "dir": "D",
-   "row": 7,
-   "col": 5,
-   "answer": "تكن",
-   "verse": {
-    "id": "zuhayr_khaliqa",
-    "poet": "زهير بن أبي سلمى",
-    "poet_short": "زهير",
-    "text": "ومهما تكن عند امرئ من خليقة * وإن خالها تخفى على الناس تعلم",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
-   }
-  },
-  {
-   "n": 9,
-   "dir": "A",
-   "row": 7,
-   "col": 1,
-   "answer": "عوراته",
-   "verse": {
-    "id": "tarafa_lisan",
-    "poet": "طرفة بن العبد",
-    "poet_short": "طرفة",
-    "text": "وإن لسان المرء ما لم تكن له * حصاة على عوراته لدليل",
-    "word_index": 10,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
-   }
-  },
-  {
-   "n": 10,
    "dir": "A",
    "row": 9,
-   "col": 1,
-   "answer": "المهند",
+   "col": 2,
+   "answer": "تميمة",
    "verse": {
-    "id": "tarafa_qurba",
-    "poet": "طرفة بن العبد",
-    "poet_short": "طرفة",
-    "text": "وظلم ذوي القربى أشد مضاضة * على المرء من وقع الحسام المهند",
-    "word_index": 11,
+    "id": "abudhuayb_tamima",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "وإذا المنية أنشبت أظفارها * ألفيت كل تميمة لا تنفع",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
    }
   }
  ],
  "images": [
   {
    "row": 1,
-   "col": 2,
+   "col": 4,
    "h": 2,
    "w": 2,
    "n": 4,
-   "dir": "A",
-   "poet_short": "زهير"
+   "dir": "D",
+   "poet_short": "النابغة"
   }
  ],
  "group": "jahiliyya",

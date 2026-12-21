@@ -6,199 +6,215 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "دون",
+   "verse": {
+    "id": "shawqi_aqida",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "قف دون رأيك في الحياة مجاهدا * إن الحياة عقيدة وجهاد",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 1,
-   "answer": "يحب",
+   "col": 3,
+   "answer": "كصالح",
    "verse": {
-    "id": "shabbi_jibal",
-    "poet": "أبو القاسم الشابي",
-    "poet_short": "الشابي",
-    "text": "ومن لا يحب صعود الجبال * يعش أبد الدهر بين الحفر",
-    "word_index": 2,
+    "id": "akhtal_dhakhair",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "وإذا افتقرت إلى الذخائر لم تجد * ذخرا يكون كصالح الأعمال",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "نبك",
+   "verse": {
+    "id": "imru_qifa",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "قفا نبك من ذكرى حبيب ومنزل * بسقط اللوى بين الدخول فحومل",
+    "word_index": 1,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 6,
-   "answer": "ملامسها",
-   "verse": {
-    "id": "antara_afai",
-    "poet": "عنترة بن شداد",
-    "poet_short": "عنترة",
-    "text": "إن الأفاعي وإن لانت ملامسها * عند التقلب في أنيابها العطب",
-    "word_index": 4,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
-   }
-  },
-  {
-   "n": 3,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "يظن",
-   "verse": {
-    "id": "abumadi_ib",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
-    "word_index": 7,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
-   }
-  },
-  {
-   "n": 4,
-   "dir": "D",
    "row": 2,
-   "col": 4,
-   "answer": "الدنيا",
-   "verse": {
-    "id": "shawqi_ghilab",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
-    "word_index": 7,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html"
-   }
-  },
-  {
-   "n": 5,
-   "dir": "D",
-   "row": 3,
-   "col": 2,
-   "answer": "أجارتنا",
-   "verse": {
-    "id": "imru_jaratana",
-    "poet": "امرؤ القيس",
-    "poet_short": "امرؤ القيس",
-    "text": "أجارتنا إن الخطوب تنوب * وإني مقيم ما أقام عسيب",
-    "word_index": 0,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
-   }
-  },
-  {
-   "n": 6,
-   "dir": "A",
-   "row": 2,
-   "col": 4,
-   "answer": "أهل",
-   "verse": {
-    "id": "khafaja_andalus",
-    "poet": "ابن خفاجة",
-    "poet_short": "ابن خفاجة",
-    "text": "يا أهل أندلس لله دركم * ماء وظل وأنهار وأشجار",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem12943.html"
-   }
-  },
-  {
-   "n": 7,
-   "dir": "A",
-   "row": 3,
-   "col": 1,
-   "answer": "باطل",
+   "col": 0,
+   "answer": "شيء",
    "verse": {
     "id": "labid",
     "poet": "لبيد بن ربيعة",
     "poet_short": "لبيد",
     "text": "ألا كل شيء ما خلا الله باطل * وكل نعيم لا محالة زائل",
-    "word_index": 6,
+    "word_index": 2,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21189.html"
    }
   },
   {
-   "n": 8,
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 6,
+   "answer": "النبات",
+   "verse": {
+    "id": "rusafi_akhlaq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "هي الأخلاق تنبت كالنبات * إذا سقيت بماء المكرمات",
+    "word_index": 3,
+    "prefix": "ك",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 4,
    "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "صخرا",
+   "verse": {
+    "id": "khansa_shams",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "يذكرني طلوع الشمس صخرا * وأذكره لكل غروب شمس",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1151.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
    "row": 5,
    "col": 2,
-   "answer": "النفس",
+   "answer": "ليجله",
    "verse": {
-    "id": "jarir_ajil",
+    "id": "hassan_ism",
+    "poet": "ينسب إلى حسان بن ثابت",
+    "poet_short": "حسان",
+    "text": "وشق له من اسمه ليجله * فذو العرش محمود وهذا محمد",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hassan-ibn-thabit"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 4,
+   "answer": "بأمثل",
+   "verse": {
+    "id": "imru_injali",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "ألا أيها الليل الطويل ألا انجلي * بصبح وما الإصباح منك بأمثل",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "الحبيب",
+   "verse": {
+    "id": "jarir_hayaa",
     "poet": "جرير",
     "poet_short": "جرير",
-    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
-    "word_index": 6,
+    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
+    "word_index": 7,
     "prefix": "و",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
    }
   },
   {
-   "n": 9,
+   "n": 7,
    "dir": "D",
-   "row": 7,
-   "col": 5,
-   "answer": "نار",
+   "row": 6,
+   "col": 0,
+   "answer": "يعيش",
    "verse": {
-    "id": "khansa_alam",
-    "poet": "الخنساء",
-    "poet_short": "الخنساء",
-    "text": "وإن صخرا لتأتم الهداة به * كأنه علم في رأسه نار",
-    "word_index": 10,
+    "id": "bashar_lihaa",
+    "poet": "ينسب إلى بشار بن برد",
+    "poet_short": "بشار",
+    "text": "يعيش المرء ما استحيا بخير * ويبقى العود ما بقي اللحاء",
+    "word_index": 0,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21079.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
    }
   },
   {
-   "n": 10,
+   "n": 8,
    "dir": "A",
    "row": 7,
-   "col": 1,
-   "answer": "قتلانا",
+   "col": 4,
+   "answer": "مات",
    "verse": {
-    "id": "jarir_uyun",
-    "poet": "جرير",
-    "poet_short": "جرير",
-    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
-    "word_index": 11,
+    "id": "abuatahiya_muna",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "من تمنى المنى فأغرق فيها * مات من قبل أن ينال مناه",
+    "word_index": 6,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
    }
   },
   {
-   "n": 11,
+   "n": 9,
    "dir": "A",
    "row": 9,
    "col": 2,
-   "answer": "العرف",
+   "answer": "هالكا",
    "verse": {
-    "id": "hutayaa_khayr",
-    "poet": "الحطيئة",
-    "poet_short": "الحطيئة",
-    "text": "من يفعل الخير لا يعدم جوازيه * لا يذهب العرف بين الله والناس",
-    "word_index": 9,
+    "id": "abunuwas_halik",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "أرى كل حي هالكا وابن هالك * وذا نسب في الهالكين عريق",
+    "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarwal-ibn-aws"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
    }
   }
  ],
  "images": [
   {
-   "row": 5,
-   "col": 0,
-   "h": 2,
-   "w": 2,
-   "n": 8,
-   "dir": "A",
-   "poet_short": "جرير"
-  },
-  {
-   "row": 0,
-   "col": 4,
+   "row": 2,
+   "col": 1,
    "h": 2,
    "w": 2,
    "n": 4,
+   "dir": "A",
+   "poet_short": "الخنساء"
+  },
+  {
+   "row": 3,
+   "col": 4,
+   "h": 2,
+   "w": 2,
+   "n": 6,
    "dir": "D",
-   "poet_short": "شوقي"
+   "poet_short": "امرؤ القيس"
   }
  ],
  "group": "mukhtarat",

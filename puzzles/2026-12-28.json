@@ -6,176 +6,166 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 3,
+   "answer": "ناقص",
+   "verse": {
+    "id": "mutanabbi_kamil",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا أتتك مذمتي من ناقص * فهي الشهادة لي بأني كامل",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote84.html"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 1,
-   "answer": "لعادني",
+   "col": 2,
+   "answer": "يكلم",
    "verse": {
-    "id": "jarir_hayaa",
-    "poet": "جرير",
-    "poet_short": "جرير",
-    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
-    "word_index": 2,
+    "id": "farazdaq_yughdi",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "يغضي حياء ويغضى من مهابته * فما يكلم إلا حين يبتسم",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
+   "row": 2,
    "col": 4,
-   "answer": "تلق",
+   "answer": "مسرورا",
    "verse": {
-    "id": "mutanabbi_muktarith",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "لا تلق دهرك إلا غير مكترث * ما دام يصحب فيه روحك البدن",
-    "word_index": 1,
+    "id": "mutamid_id",
+    "poet": "المعتمد بن عباد",
+    "poet_short": "المعتمد",
+    "text": "فيما مضى كنت بالأعياد مسرورا * فساءك العيد في أغمات مأسورا",
+    "word_index": 4,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1081.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem14212.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 1,
+   "answer": "تكلمي",
+   "verse": {
+    "id": "antara_abla",
+    "poet": "عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "يا دار عبلة بالجواء تكلمي * وعمي صباحا دار عبلة واسلمي",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
    }
   },
   {
    "n": 3,
    "dir": "D",
-   "row": 1,
-   "col": 6,
-   "answer": "المتأني",
+   "row": 3,
+   "col": 0,
+   "answer": "للمعلم",
    "verse": {
-    "id": "qatami_mutaanni",
-    "poet": "القطامي التغلبي",
-    "poet_short": "القطامي",
-    "text": "قد يدرك المتأني بعض حاجته * وقد يكون مع المستعجل الزلل",
-    "word_index": 2,
+    "id": "shawqi_muallim",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "قم للمعلم وفه التبجيلا * كاد المعلم أن يكون رسولا",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem87546.html"
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/qm-llmalm-wfh-altbjyla-jmwj9lc6"
    }
   },
   {
    "n": 4,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "لقيتها",
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "الأجساد",
    "verse": {
-    "id": "jamil_yamut",
-    "poet": "جميل بثينة",
-    "poet_short": "جميل",
-    "text": "يموت الهوى مني إذا ما لقيتها * ويحيا إذا فارقتها فيعود",
-    "word_index": 5,
+    "id": "maarri_wat",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "خفف الوطء ما أظن أديم الـ * أرض إلا من هذه الأجساد",
+    "word_index": 11,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jamil-buthaina"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 5,
+   "col": 3,
+   "answer": "يوما",
+   "verse": {
+    "id": "shabbi_shaab",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "إذا الشعب يوما أراد الحياة * فلا بد أن يستجيب القدر",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
    }
   },
   {
    "n": 5,
    "dir": "D",
-   "row": 3,
-   "col": 3,
-   "answer": "الأخلاق",
+   "row": 6,
+   "col": 2,
+   "answer": "لأول",
    "verse": {
-    "id": "rusafi_akhlaq",
-    "poet": "معروف الرصافي",
-    "poet_short": "الرصافي",
-    "text": "هي الأخلاق تنبت كالنبات * إذا سقيت بماء المكرمات",
-    "word_index": 1,
+    "id": "abutammam_manzil",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "كم منزل في الأرض يألفه الفتى * وحنينه أبدا لأول منزل",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
    }
   },
   {
    "n": 6,
    "dir": "A",
-   "row": 3,
-   "col": 1,
-   "answer": "آفاق",
+   "row": 7,
+   "col": 2,
+   "answer": "الأمس",
    "verse": {
-    "id": "buhturi_afaq",
-    "poet": "البحتري",
-    "poet_short": "البحتري",
-    "text": "وأحب آفاق البلاد إلى الفتى * أرض ينال بها كريم المطلب",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote172.html"
+    "id": "zuhayr_ghad",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "وأعلم علم اليوم والأمس قبله * ولكنني عن علم ما في غد عمي",
+    "word_index": 3,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
    }
   },
   {
    "n": 7,
    "dir": "A",
-   "row": 5,
-   "col": 3,
-   "answer": "أيها",
-   "verse": {
-    "id": "imru_injali",
-    "poet": "امرؤ القيس",
-    "poet_short": "امرؤ القيس",
-    "text": "ألا أيها الليل الطويل ألا انجلي * بصبح وما الإصباح منك بأمثل",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
-   }
-  },
-  {
-   "n": 8,
-   "dir": "D",
-   "row": 7,
-   "col": 5,
-   "answer": "نسب",
-   "verse": {
-    "id": "abunuwas_halik",
-    "poet": "أبو نواس",
-    "poet_short": "أبو نواس",
-    "text": "أرى كل حي هالكا وابن هالك * وذا نسب في الهالكين عريق",
-    "word_index": 8,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
-   }
-  },
-  {
-   "n": 9,
-   "dir": "A",
-   "row": 7,
-   "col": 2,
-   "answer": "المنى",
-   "verse": {
-    "id": "abuatahiya_muna",
-    "poet": "أبو العتاهية",
-    "poet_short": "أبو العتاهية",
-    "text": "من تمنى المنى فأغرق فيها * مات من قبل أن ينال مناه",
-    "word_index": 2,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
    "row": 9,
    "col": 1,
-   "answer": "القربى",
+   "answer": "الوجود",
    "verse": {
-    "id": "tarafa_qurba",
-    "poet": "طرفة بن العبد",
-    "poet_short": "طرفة",
-    "text": "وظلم ذوي القربى أشد مضاضة * على المرء من وقع الحسام المهند",
-    "word_index": 2,
+    "id": "gibran_nay",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "أعطني الناي وغن فالغنا سر الخلود * وأنين الناي يبقى بعد أن يفنى الوجود",
+    "word_index": 13,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
    }
   }
  ],
- "images": [
-  {
-   "row": 7,
-   "col": 0,
-   "h": 2,
-   "w": 2,
-   "n": 9,
-   "dir": "A",
-   "poet_short": "أبو العتاهية"
-  }
- ],
+ "images": [],
  "date": "2026-12-28",
  "title": "شبكة اليوم"
 }

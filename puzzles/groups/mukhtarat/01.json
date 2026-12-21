@@ -6,166 +6,192 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 3,
+   "answer": "رداء",
+   "verse": {
+    "id": "samawal",
+    "poet": "السموأل",
+    "poet_short": "السموأل",
+    "text": "إذا المرء لم يدنس من اللؤم عرضه * فكل رداء يرتديه جميل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 1,
-   "answer": "استحكمت",
+   "col": 2,
+   "answer": "النجاة",
    "verse": {
-    "id": "shafii_halaqat",
-    "poet": "ينسب إلى الإمام الشافعي",
-    "poet_short": "الشافعي",
-    "text": "ضاقت فلما استحكمت حلقاتها * فرجت وكنت أظنها لا تفرج",
-    "word_index": 2,
+    "id": "abuatahiya_safina",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "ترجو النجاة ولم تسلك مسالكها * إن السفينة لا تجري على اليبس",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote80.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote197.html"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 3,
-   "answer": "الهوى",
+   "row": 2,
+   "col": 6,
+   "answer": "التنائي",
    "verse": {
-    "id": "abutammam_hubb",
-    "poet": "أبو تمام",
-    "poet_short": "أبو تمام",
-    "text": "نقل فؤادك حيث شئت من الهوى * ما الحب إلا للحبيب الأول",
-    "word_index": 5,
+    "id": "ibnzaydun",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "أضحى التنائي بديلا من تدانينا * وناب عن طيب لقيانا تجافينا",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B6%D9%92%D8%AD%D9%8E%D9%89-%D8%A7%D9%84%D8%AA%D9%91%D9%86%D8%A7%D8%A6%D9%8A"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 1,
+   "answer": "سلي",
+   "verse": {
+    "id": "samawal_jahul",
+    "poet": "السموأل",
+    "poet_short": "السموأل",
+    "text": "سلي إن جهلت الناس عنا وعنهم * فليس سواء عالم وجهول",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html"
    }
   },
   {
    "n": 3,
    "dir": "D",
-   "row": 1,
-   "col": 6,
-   "answer": "مصائب",
+   "row": 3,
+   "col": 0,
+   "answer": "يثني",
    "verse": {
-    "id": "mutanabbi_masaib",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "بذا قضت الأيام ما بين أهلها * مصائب قوم عند قوم فوائد",
-    "word_index": 7,
+    "id": "tughrai_salama",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "حب السلامة يثني هم صاحبه * عن المعالي ويغري المرء بالكسل",
+    "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote85.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
    }
   },
   {
    "n": 4,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "الأيام",
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "الزلالا",
    "verse": {
-    "id": "tarafa_kanz",
-    "poet": "طرفة بن العبد",
-    "poet_short": "طرفة",
-    "text": "أرى العيش كنزا ناقصا كل ليلة * وما تنقص الأيام والدهر ينفد",
-    "word_index": 9,
+    "id": "mutanabbi_fam",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "ومن يك ذا فم مر مريض * يجد مرا به الماء الزلالا",
+    "word_index": 11,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10117.html"
    }
   },
   {
    "n": 5,
    "dir": "A",
    "row": 3,
-   "col": 1,
-   "answer": "تعهدها",
+   "col": 4,
+   "answer": "أعل",
    "verse": {
-    "id": "rusafi_saq",
-    "poet": "معروف الرصافي",
-    "poet_short": "الرصافي",
-    "text": "تقوم إذا تعهدها المربي * على ساق الفضيلة مثمرات",
-    "word_index": 2,
+    "id": "radi_tabib",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "وبي شوق إليك أعل قلبي * وما لي غير قربك من طبيب",
+    "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
    }
   },
   {
    "n": 6,
    "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "كريم",
+   "row": 4,
+   "col": 2,
+   "answer": "جعل",
    "verse": {
-    "id": "shawqi_tariq",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "وكن في الطريق عفيف الخطا * شريف السماع كريم النظر",
-    "word_index": 8,
+    "id": "akhtal_kalam",
+    "poet": "ينسب إلى الأخطل",
+    "poet_short": "الأخطل",
+    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
+    "word_index": 6,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "هالكا",
+   "verse": {
+    "id": "abunuwas_halik",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "أرى كل حي هالكا وابن هالك * وذا نسب في الهالكين عريق",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
    }
   },
   {
    "n": 7,
    "dir": "D",
-   "row": 6,
-   "col": 5,
-   "answer": "شعبا",
+   "row": 7,
+   "col": 1,
+   "answer": "همو",
    "verse": {
-    "id": "hafiz_umm",
-    "poet": "حافظ إبراهيم",
-    "poet_short": "حافظ",
-    "text": "الأم مدرسة إذا أعددتها * أعددت شعبا طيب الأعراق",
-    "word_index": 6,
+    "id": "shawqi_akhlaq",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وإنما الأمم الأخلاق ما بقيت * فإن همو ذهبت أخلاقهم ذهبوا",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10915.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem7890.html"
    }
   },
   {
    "n": 8,
-   "dir": "D",
-   "row": 7,
-   "col": 3,
-   "answer": "ترد",
-   "verse": {
-    "id": "abudhuayb_nafs",
-    "poet": "أبو ذؤيب الهذلي",
-    "poet_short": "أبو ذؤيب",
-    "text": "والنفس راغبة إذا رغبتها * فإذا ترد إلى قليل تقنع",
-    "word_index": 6,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
-   }
-  },
-  {
-   "n": 9,
    "dir": "A",
-   "row": 7,
+   "row": 8,
    "col": 1,
-   "answer": "تستطعه",
+   "answer": "معللتي",
    "verse": {
-    "id": "maarri",
-    "poet": "أبو العلاء المعري",
-    "poet_short": "المعري",
-    "text": "وإني وإن كنت الأخير زمانه * لآت بما لم تستطعه الأوائل",
-    "word_index": 9,
+    "id": "abufiras_qatr",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "معللتي بالوصل والموت دونه * إذا مت ظمآنا فلا نزل القطر",
+    "word_index": 0,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem101679.html"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
-   "row": 9,
-   "col": 1,
-   "answer": "الديار",
-   "verse": {
-    "id": "labid_diyar",
-    "poet": "لبيد بن ربيعة",
-    "poet_short": "لبيد",
-    "text": "عفت الديار محلها فمقامها * بمنى تأبد غولها فرجامها",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
    }
   }
  ],
- "images": [],
+ "images": [
+  {
+   "row": 1,
+   "col": 4,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "D",
+   "poet_short": "المتنبي"
+  }
+ ],
  "group": "mukhtarat",
  "number": 1,
  "title": "مختارات · 1"

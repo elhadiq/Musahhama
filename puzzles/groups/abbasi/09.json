@@ -6,50 +6,82 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "جعل",
+   "verse": {
+    "id": "akhtal_kalam",
+    "poet": "ينسب إلى الأخطل",
+    "poet_short": "الأخطل",
+    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
    "col": 3,
-   "answer": "أعل",
+   "answer": "مات",
    "verse": {
-    "id": "radi_tabib",
-    "poet": "الشريف الرضي",
-    "poet_short": "الشريف الرضي",
-    "text": "وبي شوق إليك أعل قلبي * وما لي غير قربك من طبيب",
-    "word_index": 3,
+    "id": "abuatahiya_muna",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "من تمنى المنى فأغرق فيها * مات من قبل أن ينال مناه",
+    "word_index": 6,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
    }
   },
   {
    "n": 2,
-   "dir": "D",
+   "dir": "A",
    "row": 1,
-   "col": 5,
-   "answer": "بقي",
+   "col": 1,
+   "answer": "قوم",
    "verse": {
-    "id": "bashar_lihaa",
-    "poet": "ينسب إلى بشار بن برد",
+    "id": "bashar_udhun",
+    "poet": "بشار بن برد",
     "poet_short": "بشار",
-    "text": "يعيش المرء ما استحيا بخير * ويبقى العود ما بقي اللحاء",
-    "word_index": 9,
+    "text": "يا قوم أذني لبعض الحي عاشقة * والأذن تعشق قبل العين أحيانا",
+    "word_index": 1,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
    }
   },
   {
-   "n": 3,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "تعاتبه",
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 0,
+   "answer": "عدو",
    "verse": {
-    "id": "bashar_itab",
-    "poet": "بشار بن برد",
-    "poet_short": "بشار",
-    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
-    "word_index": 12,
+    "id": "abunuwas_sadiq",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "إذا امتحن الدنيا لبيب تكشفت * له عن عدو في ثياب صديق",
+    "word_index": 8,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 6,
+   "answer": "خير",
+   "verse": {
+    "id": "jarir_mataya",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "ألستم خير من ركب المطايا * وأندى العالمين بطون راح",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
    }
   },
   {
@@ -57,45 +89,77 @@
    "dir": "D",
    "row": 3,
    "col": 4,
-   "answer": "الأجساد",
+   "answer": "أنجزتنا",
    "verse": {
-    "id": "maarri_wat",
-    "poet": "أبو العلاء المعري",
-    "poet_short": "المعري",
-    "text": "خفف الوطء ما أظن أديم الـ * أرض إلا من هذه الأجساد",
-    "word_index": 11,
+    "id": "umar_hind",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "ليت هندا أنجزتنا ما تعد * وشفت أنفسنا مما تجد",
+    "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "تأتي",
+   "verse": {
+    "id": "mutanabbi_azm",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "على قدر أهل العزم تأتي العزائم * وتأتي على قدر الكرام المكارم",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1033.html"
    }
   },
   {
    "n": 5,
    "dir": "D",
-   "row": 3,
-   "col": 6,
-   "answer": "يحيين",
+   "row": 4,
+   "col": 2,
+   "answer": "الأعمى",
    "verse": {
-    "id": "jarir_uyun",
-    "poet": "جرير",
-    "poet_short": "جرير",
-    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
-    "word_index": 10,
+    "id": "mutanabbi_ama",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنا الذي نظر الأعمى إلى أدبي * وأسمعت كلماتي من به صمم",
+    "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
    }
   },
   {
    "n": 6,
    "dir": "A",
-   "row": 3,
+   "row": 5,
    "col": 1,
-   "answer": "اللائي",
+   "answer": "الرجل",
+   "verse": {
+    "id": "radi_nafs",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "النفس أدنى عدو أنت حاذره * والقلب أعظم ما يبلى به الرجل",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 6,
+   "col": 0,
+   "answer": "سلام",
    "verse": {
     "id": "dhurumma_mayy",
     "poet": "ذو الرمة",
     "poet_short": "ذو الرمة",
     "text": "أمنزلتي مي سلام عليكما * هل الأزمن اللائي مضين رواجع",
-    "word_index": 7,
+    "word_index": 2,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem29573.html"
    }
@@ -103,69 +167,63 @@
   {
    "n": 7,
    "dir": "D",
-   "row": 5,
-   "col": 1,
-   "answer": "الأول",
+   "row": 6,
+   "col": 6,
+   "answer": "نشر",
    "verse": {
-    "id": "abutammam_hubb",
+    "id": "abutammam_hasud",
     "poet": "أبو تمام",
     "poet_short": "أبو تمام",
-    "text": "نقل فؤادك حيث شئت من الهوى * ما الحب إلا للحبيب الأول",
-    "word_index": 11,
+    "text": "وإذا أراد الله نشر فضيلة * طويت أتاح لها لسان حسود",
+    "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2259.html"
    }
   },
   {
    "n": 8,
    "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "التأني",
+   "row": 7,
+   "col": 4,
+   "answer": "تخش",
    "verse": {
-    "id": "shafii_rizq",
-    "poet": "الإمام الشافعي",
-    "poet_short": "الشافعي",
-    "text": "ورزقك ليس ينقصه التأني * وليس يزيد في الرزق العناء",
-    "word_index": 3,
+    "id": "abutammam_tastahi",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "إذا لم تخش عاقبة الليالي * ولم تستح فافعل ما تشاء",
+    "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-tammam"
    }
   },
   {
    "n": 9,
    "dir": "A",
-   "row": 7,
-   "col": 1,
-   "answer": "اللسان",
-   "verse": {
-    "id": "akhtal_kalam",
-    "poet": "ينسب إلى الأخطل",
-    "poet_short": "الأخطل",
-    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
-    "word_index": 7,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
    "row": 9,
-   "col": 1,
-   "answer": "لعادني",
+   "col": 2,
+   "answer": "يزار",
    "verse": {
     "id": "jarir_hayaa",
     "poet": "جرير",
     "poet_short": "جرير",
     "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
-    "word_index": 2,
+    "word_index": 8,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
    }
   }
  ],
- "images": [],
+ "images": [
+  {
+   "row": 1,
+   "col": 4,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "D",
+   "poet_short": "ابن أبي ربيعة"
+  }
+ ],
  "group": "abbasi",
  "number": 9,
  "title": "الأمويون والعباسيون · 9"

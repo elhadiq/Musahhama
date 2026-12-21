@@ -6,201 +6,166 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 3,
+   "answer": "لانت",
+   "verse": {
+    "id": "antara_afai",
+    "poet": "عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "إن الأفاعي وإن لانت ملامسها * عند التقلب في أنيابها العطب",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 1,
-   "answer": "لتأتم",
+   "col": 2,
+   "answer": "المال",
    "verse": {
-    "id": "khansa_alam",
-    "poet": "الخنساء",
-    "poet_short": "الخنساء",
-    "text": "وإن صخرا لتأتم الهداة به * كأنه علم في رأسه نار",
-    "word_index": 2,
+    "id": "labid_wadia",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "وما المال والأهلون إلا وديعة * ولا بد يوما أن ترد الودائع",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21079.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 2,
+   "col": 1,
+   "answer": "السعيد",
+   "verse": {
+    "id": "hutayaa_saada",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "ولست أرى السعادة جمع مال * ولكن التقي هو السعيد",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarwal-ibn-aws"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 3,
-   "answer": "بمستبق",
+   "row": 3,
+   "col": 0,
+   "answer": "الخطوب",
    "verse": {
-    "id": "nabigha_muhadhdhab",
-    "poet": "النابغة الذبياني",
-    "poet_short": "النابغة",
-    "text": "ولست بمستبق أخا لا تلمه * على شعث أي الرجال المهذب",
-    "word_index": 1,
+    "id": "imru_jaratana",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "أجارتنا إن الخطوب تنوب * وإني مقيم ما أقام عسيب",
+    "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem2015.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
    }
   },
   {
    "n": 3,
    "dir": "D",
-   "row": 1,
-   "col": 6,
-   "answer": "يجزع",
+   "row": 4,
+   "col": 4,
+   "answer": "جهالهم",
    "verse": {
-    "id": "abudhuayb_manun",
-    "poet": "أبو ذؤيب الهذلي",
-    "poet_short": "أبو ذؤيب",
-    "text": "أمن المنون وريبها تتوجع * والدهر ليس بمعتب من يجزع",
-    "word_index": 9,
+    "id": "afwah_fawda",
+    "poet": "الأفوه الأودي",
+    "poet_short": "الأفوه",
+    "text": "لا يصلح الناس فوضى لا سراة لهم * ولا سراة إذا جهالهم سادوا",
+    "word_index": 11,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alavoh-audi"
    }
   },
   {
    "n": 4,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "ليبتلي",
+   "dir": "D",
+   "row": 4,
+   "col": 6,
+   "answer": "يستضاء",
    "verse": {
-    "id": "imru_layl",
-    "poet": "امرؤ القيس",
-    "poet_short": "امرؤ القيس",
-    "text": "وليل كموج البحر أرخى سدوله * علي بأنواع الهموم ليبتلي",
-    "word_index": 9,
+    "id": "kaab_sayf",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "إن الرسول لسيف يستضاء به * مهند من سيوف الله مسلول",
+    "word_index": 3,
     "prefix": "",
-    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
    }
   },
   {
    "n": 5,
-   "dir": "D",
+   "dir": "A",
    "row": 4,
-   "col": 5,
-   "answer": "يفد",
+   "col": 2,
+   "answer": "انجلي",
+   "verse": {
+    "id": "imru_injali",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "ألا أيها الليل الطويل ألا انجلي * بصبح وما الإصباح منك بأمثل",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 6,
+   "col": 3,
+   "answer": "بانت",
    "verse": {
     "id": "kaab",
     "poet": "كعب بن زهير",
     "poet_short": "كعب",
     "text": "بانت سعاد فقلبي اليوم متبول * متيم إثرها لم يفد مكبول",
-    "word_index": 9,
+    "word_index": 0,
     "prefix": "",
     "source": "إسلام أونلاين (islamonline.net) https://islamonline.net/31918"
    }
   },
   {
    "n": 6,
-   "dir": "A",
-   "row": 4,
-   "col": 1,
-   "answer": "تستطيع",
+   "dir": "D",
+   "row": 7,
+   "col": 2,
+   "answer": "عنا",
    "verse": {
-    "id": "durayd_tastati",
-    "poet": "ينسب إلى دريد بن الصمة",
-    "poet_short": "دريد",
-    "text": "إذا لم تستطع شيئا فدعه * وجاوزه إلى ما تستطيع",
-    "word_index": 9,
+    "id": "samawal_jahul",
+    "poet": "السموأل",
+    "poet_short": "السموأل",
+    "text": "سلي إن جهلت الناس عنا وعنهم * فليس سواء عالم وجهول",
+    "word_index": 4,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23967.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html"
    }
   },
   {
    "n": 7,
-   "dir": "D",
-   "row": 6,
-   "col": 2,
-   "answer": "ينفد",
-   "verse": {
-    "id": "tarafa_kanz",
-    "poet": "طرفة بن العبد",
-    "poet_short": "طرفة",
-    "text": "أرى العيش كنزا ناقصا كل ليلة * وما تنقص الأيام والدهر ينفد",
-    "word_index": 11,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
-   }
-  },
-  {
-   "n": 8,
-   "dir": "D",
-   "row": 6,
-   "col": 4,
-   "answer": "تحسب",
-   "verse": {
-    "id": "hawt_majd",
-    "poet": "ينسب لأبي المحوش الأسدي",
-    "poet_short": "حوط الأسدي",
-    "text": "لا تحسب المجد تمرا أنت آكله * لن تبلغ المجد حتى تلعق الصبرا",
-    "word_index": 1,
-    "prefix": "",
-    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%84%D9%86-%D8%AA%D8%A8%D9%84%D8%BA%D9%8E-%D8%A7%D9%84%D9%85%D8%AC%D8%AF%D9%8E-%D8%AD%D8%AA%D9%89-%D8%AA%D9%84%D8%B9%D9%8E%D9%82-%D8%A7%D9%84%D8%B5%D8%A8%D9%90%D9%90%D8%B1%D8%A7.html"
-   }
-  },
-  {
-   "n": 9,
-   "dir": "D",
-   "row": 6,
-   "col": 6,
-   "answer": "يغني",
-   "verse": {
-    "id": "hatim_tharaa",
-    "poet": "حاتم الطائي",
-    "poet_short": "حاتم",
-    "text": "أماوي ما يغني الثراء عن الفتى * إذا حشرجت نفس وضاق بها الصدر",
-    "word_index": 2,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem245.html"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
-   "row": 6,
-   "col": 2,
-   "answer": "يقتدي",
-   "verse": {
-    "id": "tarafa_qarin",
-    "poet": "ينسب إلى طرفة بن العبد",
-    "poet_short": "طرفة",
-    "text": "عن المرء لا تسأل وسل عن قرينه * فكل قرين بالمقارن يقتدي",
-    "word_index": 11,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2105.html"
-   }
-  },
-  {
-   "n": 11,
    "dir": "A",
    "row": 9,
-   "col": 4,
-   "answer": "بني",
+   "col": 2,
+   "answer": "المرء",
    "verse": {
-    "id": "shanfara_umm",
-    "poet": "ينسب إلى الشنفرى",
-    "poet_short": "الشنفرى",
-    "text": "أقيموا بني أمي صدور مطيكم * فإني إلى قوم سواكم لأميل",
+    "id": "samawal",
+    "poet": "السموأل",
+    "poet_short": "السموأل",
+    "text": "إذا المرء لم يدنس من اللؤم عرضه * فكل رداء يرتديه جميل",
     "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1219.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html"
    }
   }
  ],
- "images": [
-  {
-   "row": 2,
-   "col": 4,
-   "h": 2,
-   "w": 2,
-   "n": 5,
-   "dir": "D",
-   "poet_short": "كعب"
-  },
-  {
-   "row": 6,
-   "col": 0,
-   "h": 2,
-   "w": 2,
-   "n": 10,
-   "dir": "A",
-   "poet_short": "طرفة"
-  }
- ],
+ "images": [],
  "group": "jahiliyya",
  "number": 7,
  "title": "شعراء الجاهلية · 7"

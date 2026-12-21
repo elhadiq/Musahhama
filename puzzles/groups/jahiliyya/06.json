@@ -6,18 +6,34 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 3,
+   "answer": "ذوي",
+   "verse": {
+    "id": "tarafa_qurba",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "وظلم ذوي القربى أشد مضاضة * على المرء من وقع الحسام المهند",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 3,
-   "answer": "أنيابها",
+   "col": 2,
+   "answer": "بمنى",
    "verse": {
-    "id": "antara_afai",
-    "poet": "عنترة بن شداد",
-    "poet_short": "عنترة",
-    "text": "إن الأفاعي وإن لانت ملامسها * عند التقلب في أنيابها العطب",
-    "word_index": 9,
+    "id": "labid_diyar",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "عفت الديار محلها فمقامها * بمنى تأبد غولها فرجامها",
+    "word_index": 5,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
    }
   },
   {
@@ -25,78 +41,110 @@
    "dir": "D",
    "row": 1,
    "col": 6,
-   "answer": "النساء",
+   "answer": "ينفد",
    "verse": {
-    "id": "hassan_ajmal",
-    "poet": "حسان بن ثابت",
-    "poet_short": "حسان",
-    "text": "وأحسن منك لم تر قط عيني * وأجمل منك لم تلد النساء",
+    "id": "tarafa_kanz",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "أرى العيش كنزا ناقصا كل ليلة * وما تنقص الأيام والدهر ينفد",
     "word_index": 11,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hassan-ibn-thabit"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
    }
   },
   {
    "n": 3,
    "dir": "A",
-   "row": 1,
-   "col": 2,
-   "answer": "جاهلا",
+   "row": 2,
+   "col": 1,
+   "answer": "ثمانين",
    "verse": {
-    "id": "tarafa",
-    "poet": "طرفة بن العبد",
-    "poet_short": "طرفة",
-    "text": "ستبدي لك الأيام ما كنت جاهلا * ويأتيك بالأخبار من لم تزود",
-    "word_index": 5,
+    "id": "zuhayr",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "سئمت تكاليف الحياة ومن يعش * ثمانين حولا لا أبا لك يسأم",
+    "word_index": 6,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem20973.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25065.html"
    }
   },
   {
    "n": 3,
    "dir": "D",
-   "row": 2,
-   "col": 1,
-   "answer": "تعيرنا",
+   "row": 3,
+   "col": 0,
+   "answer": "تخفى",
    "verse": {
-    "id": "samawal_kiram",
-    "poet": "السموأل",
-    "poet_short": "السموأل",
-    "text": "تعيرنا أنا قليل عديدنا * فقلت لها إن الكرام قليل",
-    "word_index": 0,
+    "id": "zuhayr_khaliqa",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "ومهما تكن عند امرئ من خليقة * وإن خالها تخفى على الناس تعلم",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
    }
   },
   {
    "n": 4,
-   "dir": "A",
-   "row": 3,
-   "col": 1,
-   "answer": "عسيب",
+   "dir": "D",
+   "row": 4,
+   "col": 5,
+   "answer": "الفطام",
    "verse": {
-    "id": "imru_jaratana",
-    "poet": "امرؤ القيس",
-    "poet_short": "امرؤ القيس",
-    "text": "أجارتنا إن الخطوب تنوب * وإني مقيم ما أقام عسيب",
-    "word_index": 9,
+    "id": "amr_kulthum",
+    "poet": "عمرو بن كلثوم",
+    "poet_short": "ابن كلثوم",
+    "text": "إذا بلغ الفطام لنا صبي * تخر له الجبابر ساجدينا",
+    "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem311.html"
    }
   },
   {
    "n": 5,
    "dir": "A",
+   "row": 4,
+   "col": 4,
+   "answer": "زاد",
+   "verse": {
+    "id": "tarafa_khayr",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "الخير خير وإن طال الزمان به * والشر أخبث ما أوعيت من زاد",
+    "word_index": 12,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
    "row": 5,
-   "col": 1,
-   "answer": "رغبتها",
+   "col": 3,
+   "answer": "المرء",
+   "verse": {
+    "id": "tarafa_qarin",
+    "poet": "ينسب إلى طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "عن المرء لا تسأل وسل عن قرينه * فكل قرين بالمقارن يقتدي",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2105.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "النفس",
    "verse": {
     "id": "abudhuayb_nafs",
     "poet": "أبو ذؤيب الهذلي",
     "poet_short": "أبو ذؤيب",
     "text": "والنفس راغبة إذا رغبتها * فإذا ترد إلى قليل تقنع",
-    "word_index": 3,
-    "prefix": "",
+    "word_index": 0,
+    "prefix": "و",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
    }
   },
@@ -104,64 +152,32 @@
    "n": 6,
    "dir": "D",
    "row": 7,
-   "col": 2,
-   "answer": "لكل",
+   "col": 1,
+   "answer": "غاد",
    "verse": {
-    "id": "khansa_shams",
-    "poet": "الخنساء",
-    "poet_short": "الخنساء",
-    "text": "يذكرني طلوع الشمس صخرا * وأذكره لكل غروب شمس",
-    "word_index": 6,
+    "id": "hatim_mal",
+    "poet": "حاتم الطائي",
+    "poet_short": "حاتم",
+    "text": "أماوي إن المال غاد ورائح * ويبقى من المال الأحاديث والذكر",
+    "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1151.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem245.html"
    }
   },
   {
    "n": 7,
-   "dir": "D",
-   "row": 7,
-   "col": 4,
-   "answer": "مفر",
-   "verse": {
-    "id": "imru_mikarr",
-    "poet": "امرؤ القيس",
-    "poet_short": "امرؤ القيس",
-    "text": "مكر مفر مقبل مدبر معا * كجلمود صخر حطه السيل من عل",
-    "word_index": 1,
-    "prefix": "",
-    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
-   }
-  },
-  {
-   "n": 8,
    "dir": "A",
-   "row": 7,
+   "row": 8,
    "col": 1,
-   "answer": "الأمس",
+   "answer": "الرجال",
    "verse": {
-    "id": "zuhayr_ghad",
-    "poet": "زهير بن أبي سلمى",
-    "poet_short": "زهير",
-    "text": "وأعلم علم اليوم والأمس قبله * ولكنني عن علم ما في غد عمي",
-    "word_index": 3,
-    "prefix": "و",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
-   }
-  },
-  {
-   "n": 9,
-   "dir": "A",
-   "row": 9,
-   "col": 1,
-   "answer": "المرجم",
-   "verse": {
-    "id": "zuhayr_harb",
-    "poet": "زهير بن أبي سلمى",
-    "poet_short": "زهير",
-    "text": "وما الحرب إلا ما علمتم وذقتم * وما هو عنها بالحديث المرجم",
-    "word_index": 11,
+    "id": "nabigha_muhadhdhab",
+    "poet": "النابغة الذبياني",
+    "poet_short": "النابغة",
+    "text": "ولست بمستبق أخا لا تلمه * على شعث أي الرجال المهذب",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem2015.html"
    }
   }
  ],

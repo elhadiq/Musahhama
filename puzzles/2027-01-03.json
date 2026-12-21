@@ -6,82 +6,130 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "حده",
+   "verse": {
+    "id": "abutammam_sayf",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "السيف أصدق أنباء من الكتب * في حده الحد بين الجد واللعب",
+    "word_index": 7,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A7%D9%84%D8%B3%D9%8A%D9%81-%D8%A3%D8%B5%D8%AF%D9%82-%D8%A5%D9%86%D8%A8%D8%A7%D8%A1%D9%8B"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 2,
-   "answer": "الدمع",
+   "col": 3,
+   "answer": "ضاق",
    "verse": {
-    "id": "abufiras_asi",
-    "poet": "أبو فراس الحمداني",
-    "poet_short": "أبو فراس",
-    "text": "أراك عصي الدمع شيمتك الصبر * أما للهوى نهي عليك ولا أمر",
-    "word_index": 2,
+    "id": "shafii_ard",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "وأرض الله واسعة ولكن * إذا نزل القضا ضاق الفضاء",
+    "word_index": 8,
     "prefix": "",
-    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote41.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "أرض",
+   "verse": {
+    "id": "barudi_wahid",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "وحيد من الخلان في أرض غربة * ألا كل من يبغي الوفاء وحيد",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 6,
-   "answer": "الحياء",
+   "row": 2,
+   "col": 0,
+   "answer": "يعش",
    "verse": {
-    "id": "jarir_hayaa",
-    "poet": "جرير",
-    "poet_short": "جرير",
-    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
-    "word_index": 1,
+    "id": "shabbi_jibal",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "ومن لا يحب صعود الجبال * يعش أبد الدهر بين الحفر",
+    "word_index": 6,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
    }
   },
   {
    "n": 3,
    "dir": "D",
    "row": 2,
-   "col": 4,
-   "answer": "الرتب",
+   "col": 6,
+   "answer": "الصبرا",
    "verse": {
-    "id": "antara_hiqd",
-    "poet": "ينسب لعنترة بن شداد",
-    "poet_short": "عنترة",
-    "text": "لا يحمل الحقد من تعلو به الرتب * ولا ينال العلا من طبعه الغضب",
-    "word_index": 6,
+    "id": "hawt_majd",
+    "poet": "ينسب لأبي المحوش الأسدي",
+    "poet_short": "حوط الأسدي",
+    "text": "لا تحسب المجد تمرا أنت آكله * لن تبلغ المجد حتى تلعق الصبرا",
+    "word_index": 12,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem126.html"
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%84%D9%86-%D8%AA%D8%A8%D9%84%D8%BA%D9%8E-%D8%A7%D9%84%D9%85%D8%AC%D8%AF%D9%8E-%D8%AD%D8%AA%D9%89-%D8%AA%D9%84%D8%B9%D9%8E%D9%82-%D8%A7%D9%84%D8%B5%D8%A8%D9%90%D9%90%D8%B1%D8%A7.html"
    }
   },
   {
    "n": 4,
-   "dir": "A",
-   "row": 2,
-   "col": 1,
-   "answer": "العاجل",
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "ليجله",
    "verse": {
-    "id": "jarir_ajil",
-    "poet": "جرير",
-    "poet_short": "جرير",
-    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
-    "word_index": 9,
+    "id": "hassan_ism",
+    "poet": "ينسب إلى حسان بن ثابت",
+    "poet_short": "حسان",
+    "text": "وشق له من اسمه ليجله * فذو العرش محمود وهذا محمد",
+    "word_index": 4,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hassan-ibn-thabit"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "قليل",
+   "verse": {
+    "id": "abudhuayb_nafs",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "والنفس راغبة إذا رغبتها * فإذا ترد إلى قليل تقنع",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
    }
   },
   {
    "n": 5,
    "dir": "D",
-   "row": 5,
-   "col": 1,
-   "answer": "مكبول",
+   "row": 4,
+   "col": 2,
+   "answer": "أستودع",
    "verse": {
-    "id": "kaab",
-    "poet": "كعب بن زهير",
-    "poet_short": "كعب",
-    "text": "بانت سعاد فقلبي اليوم متبول * متيم إثرها لم يفد مكبول",
-    "word_index": 10,
+    "id": "ibnzurayq_qamar",
+    "poet": "ابن زريق البغدادي",
+    "poet_short": "ابن زريق",
+    "text": "أستودع الله في بغداد لي قمرا * بالكرخ من فلك الأزرار مطلعه",
+    "word_index": 0,
     "prefix": "",
-    "source": "إسلام أونلاين (islamonline.net) https://islamonline.net/31918"
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D8%B4%D8%B9%D8%B1-%D8%A7%D8%A8%D9%86-%D8%B2%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B0%D9%84%D9%8A%D9%87/"
    }
   },
   {
@@ -89,116 +137,75 @@
    "dir": "A",
    "row": 5,
    "col": 1,
-   "answer": "معاتبا",
+   "answer": "يستجيب",
    "verse": {
-    "id": "bashar_itab",
-    "poet": "بشار بن برد",
-    "poet_short": "بشار",
-    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
+    "id": "shabbi_shaab",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "إذا الشعب يوما أراد الحياة * فلا بد أن يستجيب القدر",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 6,
+   "col": 0,
+   "answer": "ترحة",
+   "verse": {
+    "id": "radi_dahr",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "وما الدهر إلا فرحة ثم ترحة * وما الناس إلا مطلق وأسير",
     "word_index": 5,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
    }
   },
   {
    "n": 7,
-   "dir": "D",
+   "dir": "A",
    "row": 7,
-   "col": 3,
-   "answer": "دخل",
+   "col": 4,
+   "answer": "هذا",
    "verse": {
-    "id": "tughrai_aduw",
-    "poet": "الطغرائي",
-    "poet_short": "الطغرائي",
-    "text": "أعدى عدوك أدنى من وثقت به * فحاذر الناس واصحبهم على دخل",
-    "word_index": 11,
+    "id": "farazdaq_bathaa",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "هذا الذي تعرف البطحاء وطأته * والبيت يعرفه والحل والحرم",
+    "word_index": 0,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html"
    }
   },
   {
    "n": 8,
-   "dir": "D",
-   "row": 7,
-   "col": 5,
-   "answer": "خاف",
-   "verse": {
-    "id": "shanfara_manan",
-    "poet": "الشنفرى",
-    "poet_short": "الشنفرى",
-    "text": "وفي الأرض منأى للكريم عن الأذى * وفيها لمن خاف القلى متعزل",
-    "word_index": 9,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1219.html"
-   }
-  },
-  {
-   "n": 9,
-   "dir": "A",
-   "row": 7,
-   "col": 1,
-   "answer": "بعد",
-   "verse": {
-    "id": "labid_shihab",
-    "poet": "لبيد بن ربيعة",
-    "poet_short": "لبيد",
-    "text": "وما المرء إلا كالشهاب وضوئه * يحور رمادا بعد إذ هو ساطع",
-    "word_index": 8,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
-   "row": 8,
-   "col": 3,
-   "answer": "خبال",
-   "verse": {
-    "id": "akhtal_hayat",
-    "poet": "الأخطل",
-    "poet_short": "الأخطل",
-    "text": "والناس همهم الحياة وما أرى * طول الحياة يزيد غير خبال",
-    "word_index": 10,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
-   }
-  },
-  {
-   "n": 11,
    "dir": "A",
    "row": 9,
-   "col": 1,
-   "answer": "ليل",
+   "col": 2,
+   "answer": "عبئا",
    "verse": {
-    "id": "husri_layl",
-    "poet": "الحصري القيرواني",
-    "poet_short": "الحصري",
-    "text": "يا ليل الصب متى غده * أقيام الساعة موعده",
-    "word_index": 1,
+    "id": "abumadi_ib",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
+    "word_index": 9,
     "prefix": "",
-    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%8A%D8%A7-%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B5%D8%A8-%D9%85%D8%AA%D9%89-%D8%BA%D8%AF%D9%87"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
    }
   }
  ],
  "images": [
   {
-   "row": 3,
-   "col": 0,
-   "h": 2,
-   "w": 2,
-   "n": 5,
-   "dir": "D",
-   "poet_short": "كعب"
-  },
-  {
-   "row": 0,
+   "row": 1,
    "col": 4,
    "h": 2,
    "w": 2,
-   "n": 3,
+   "n": 4,
    "dir": "D",
-   "poet_short": "عنترة"
+   "poet_short": "حسان"
   }
  ],
  "date": "2027-01-03",

@@ -8,176 +8,192 @@
    "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 1,
-   "answer": "النجاة",
+   "col": 6,
+   "answer": "يفتقد",
    "verse": {
-    "id": "abuatahiya_safina",
-    "poet": "أبو العتاهية",
-    "poet_short": "أبو العتاهية",
-    "text": "ترجو النجاة ولم تسلك مسالكها * إن السفينة لا تجري على اليبس",
-    "word_index": 1,
+    "id": "abufiras",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "سيذكرني قومي إذا جد جدهم * وفي الليلة الظلماء يفتقد البدر",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote197.html"
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "أوعدني",
+   "verse": {
+    "id": "kaab_afw",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "أنبئت أن رسول الله أوعدني * والعفو عند رسول الله مأمول",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 3,
-   "answer": "زماننا",
+   "row": 2,
+   "col": 0,
+   "answer": "مجد",
    "verse": {
-    "id": "shafii_zaman",
-    "poet": "ينسب للإمام الشافعي",
-    "poet_short": "الشافعي",
-    "text": "نعيب زماننا والعيب فينا * وما لزماننا عيب سوانا",
+    "id": "maarri_mujdin",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "غير مجد في ملتي واعتقادي * نوح باك ولا ترنم شاد",
     "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24628.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
    }
   },
   {
    "n": 3,
    "dir": "D",
-   "row": 1,
-   "col": 5,
-   "answer": "الأجسام",
+   "row": 3,
+   "col": 4,
+   "answer": "المطالب",
    "verse": {
-    "id": "mutanabbi_nufus",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "وإذا كانت النفوس كبارا * تعبت في مرادها الأجسام",
-    "word_index": 8,
+    "id": "shawqi_ghilab",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
+    "word_index": 2,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10141.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html"
    }
   },
   {
    "n": 4,
    "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "الزمان",
+   "row": 3,
+   "col": 3,
+   "answer": "رأيت",
    "verse": {
-    "id": "tarafa_khayr",
-    "poet": "طرفة بن العبد",
-    "poet_short": "طرفة",
-    "text": "الخير خير وإن طال الزمان به * والشر أخبث ما أوعيت من زاد",
-    "word_index": 4,
+    "id": "mutanabbi_layth",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "إذا رأيت نيوب الليث بارزة * فلا تظنن أن الليث يبتسم",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 4,
+   "col": 2,
+   "answer": "تجاهلت",
+   "verse": {
+    "id": "maarri_tajahul",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "ولما رأيت الجهل في الناس فاشيا * تجاهلت حتى ظن أني جاهل",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-almaarri"
    }
   },
   {
    "n": 5,
    "dir": "A",
-   "row": 3,
-   "col": 3,
-   "answer": "أراد",
+   "row": 5,
+   "col": 1,
+   "answer": "كجلمود",
    "verse": {
-    "id": "abutammam_hasud",
-    "poet": "أبو تمام",
-    "poet_short": "أبو تمام",
-    "text": "وإذا أراد الله نشر فضيلة * طويت أتاح لها لسان حسود",
-    "word_index": 1,
+    "id": "imru_mikarr",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "مكر مفر مقبل مدبر معا * كجلمود صخر حطه السيل من عل",
+    "word_index": 6,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2259.html"
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 6,
+   "col": 0,
+   "answer": "أصبح",
+   "verse": {
+    "id": "mutanabbi_dahr",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وما الدهر إلا من رواة قلائدي * إذا قلت شعرا أصبح الدهر منشدا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem9529.html"
    }
   },
   {
    "n": 6,
-   "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "النفس",
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "إني",
    "verse": {
-    "id": "radi_nafs",
-    "poet": "الشريف الرضي",
-    "poet_short": "الشريف الرضي",
-    "text": "النفس أدنى عدو أنت حاذره * والقلب أعظم ما يبلى به الرجل",
+    "id": "jarir_ajil",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
     "word_index": 0,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
    }
   },
   {
    "n": 7,
-   "dir": "D",
+   "dir": "A",
    "row": 7,
    "col": 2,
-   "answer": "بؤس",
+   "answer": "هذا",
    "verse": {
-    "id": "shafii_huzn",
-    "poet": "الإمام الشافعي",
-    "poet_short": "الشافعي",
-    "text": "ولا حزن يدوم ولا سرور * ولا بؤس عليك ولا رخاء",
-    "word_index": 7,
+    "id": "khafaja_janna",
+    "poet": "ابن خفاجة",
+    "poet_short": "ابن خفاجة",
+    "text": "ما جنة الخلد إلا في دياركم * ولو تخيرت هذا كنت أختار",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem12943.html"
    }
   },
   {
    "n": 8,
-   "dir": "D",
-   "row": 7,
+   "dir": "A",
+   "row": 8,
    "col": 4,
-   "answer": "عزة",
+   "answer": "لمن",
    "verse": {
-    "id": "kuthayyir_buka",
-    "poet": "كثير عزة",
-    "poet_short": "كثير عزة",
-    "text": "وما كنت أدري قبل عزة ما البكا * ولا موجعات القلب حتى تولت",
-    "word_index": 4,
+    "id": "shanfara_manan",
+    "poet": "الشنفرى",
+    "poet_short": "الشنفرى",
+    "text": "وفي الأرض منأى للكريم عن الأذى * وفيها لمن خاف القلى متعزل",
+    "word_index": 8,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote111.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1219.html"
    }
   },
   {
    "n": 9,
-   "dir": "D",
-   "row": 7,
-   "col": 6,
-   "answer": "يظن",
-   "verse": {
-    "id": "abumadi_ib",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
-    "word_index": 7,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
-   "row": 7,
-   "col": 4,
-   "answer": "عمي",
-   "verse": {
-    "id": "zuhayr_ghad",
-    "poet": "زهير بن أبي سلمى",
-    "poet_short": "زهير",
-    "text": "وأعلم علم اليوم والأمس قبله * ولكنني عن علم ما في غد عمي",
-    "word_index": 12,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
-   }
-  },
-  {
-   "n": 11,
    "dir": "A",
    "row": 9,
-   "col": 1,
-   "answer": "يستهين",
+   "col": 2,
+   "answer": "تعب",
    "verse": {
-    "id": "shawqi_afw",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "وإذا عفوت فقادرا ومقدرا * لا يستهين بعفوك الجهلاء",
-    "word_index": 6,
+    "id": "maarri_taab",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "تعب كلها الحياة فما أعـ * جب إلا من راغب في ازدياد",
+    "word_index": 0,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
    }
   }
  ],

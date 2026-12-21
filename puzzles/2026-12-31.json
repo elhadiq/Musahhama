@@ -6,190 +6,206 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "قبل",
+   "verse": {
+    "id": "bashar_udhun",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "يا قوم أذني لبعض الحي عاشقة * والأذن تعشق قبل العين أحيانا",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
    "col": 3,
-   "answer": "تعد",
+   "answer": "دون",
    "verse": {
-    "id": "umar_hind",
-    "poet": "عمر بن أبي ربيعة",
-    "poet_short": "ابن أبي ربيعة",
-    "text": "ليت هندا أنجزتنا ما تعد * وشفت أنفسنا مما تجد",
-    "word_index": 4,
+    "id": "shawqi_aqida",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "قف دون رأيك في الحياة مجاهدا * إن الحياة عقيدة وجهاد",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "تجد",
+   "verse": {
+    "id": "ibnmutazz_nar",
+    "poet": "ابن المعتز",
+    "poet_short": "ابن المعتز",
+    "text": "فالنار تأكل بعضها * إن لم تجد ما تأكله",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem26711.html"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 5,
-   "answer": "يرى",
+   "row": 2,
+   "col": 0,
+   "answer": "مرا",
    "verse": {
-    "id": "abumadi_jamal",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "والذي نفسه بغير جمال * لا يرى في الوجود شيئا جميلا",
-    "word_index": 6,
+    "id": "mutanabbi_fam",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "ومن يك ذا فم مر مريض * يجد مرا به الماء الزلالا",
+    "word_index": 8,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10117.html"
    }
   },
   {
    "n": 3,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "يستهين",
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "الليلة",
    "verse": {
-    "id": "shawqi_afw",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "وإذا عفوت فقادرا ومقدرا * لا يستهين بعفوك الجهلاء",
-    "word_index": 6,
+    "id": "abufiras",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "سيذكرني قومي إذا جد جدهم * وفي الليلة الظلماء يفتقد البدر",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
    }
   },
   {
    "n": 4,
    "dir": "D",
    "row": 3,
-   "col": 1,
-   "answer": "أراد",
-   "verse": {
-    "id": "abutammam_hasud",
-    "poet": "أبو تمام",
-    "poet_short": "أبو تمام",
-    "text": "وإذا أراد الله نشر فضيلة * طويت أتاح لها لسان حسود",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2259.html"
-   }
-  },
-  {
-   "n": 5,
-   "dir": "D",
-   "row": 3,
    "col": 4,
-   "answer": "نازعتني",
+   "answer": "ألفيت",
    "verse": {
-    "id": "shawqi_watan",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "وطني لو شغلت بالخلد عنه * نازعتني إليه في الخلد نفسي",
-    "word_index": 6,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63713.html"
-   }
-  },
-  {
-   "n": 6,
-   "dir": "D",
-   "row": 3,
-   "col": 6,
-   "answer": "أمن",
-   "verse": {
-    "id": "abudhuayb_manun",
+    "id": "abudhuayb_tamima",
     "poet": "أبو ذؤيب الهذلي",
     "poet_short": "أبو ذؤيب",
-    "text": "أمن المنون وريبها تتوجع * والدهر ليس بمعتب من يجزع",
-    "word_index": 0,
+    "text": "وإذا المنية أنشبت أظفارها * ألفيت كل تميمة لا تنفع",
+    "word_index": 5,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
    }
   },
   {
-   "n": 7,
+   "n": 5,
    "dir": "A",
    "row": 3,
-   "col": 1,
-   "answer": "الدنيا",
+   "col": 2,
+   "answer": "أناس",
    "verse": {
-    "id": "abunuwas_sadiq",
-    "poet": "أبو نواس",
-    "poet_short": "أبو نواس",
-    "text": "إذا امتحن الدنيا لبيب تكشفت * له عن عدو في ثياب صديق",
-    "word_index": 2,
+    "id": "abufiras_sadr",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "ونحن أناس لا توسط بيننا * لنا الصدر دون العالمين أو القبر",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 4,
+   "col": 6,
+   "answer": "الأيام",
+   "verse": {
+    "id": "tarafa_kanz",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "أرى العيش كنزا ناقصا كل ليلة * وما تنقص الأيام والدهر ينفد",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "الأفول",
+   "verse": {
+    "id": "abumadi_najm",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "كل نجم إلى الأفول ولكن * آفة النجم أن يخاف الأفولا",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 0,
+   "answer": "تجري",
+   "verse": {
+    "id": "mutanabbi_sufun",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "ما كل ما يتمنى المرء يدركه * تجري الرياح بما لا تشتهي السفن",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10591.html"
    }
   },
   {
    "n": 8,
    "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "الأزمن",
+   "row": 7,
+   "col": 2,
+   "answer": "لآت",
    "verse": {
-    "id": "dhurumma_mayy",
-    "poet": "ذو الرمة",
-    "poet_short": "ذو الرمة",
-    "text": "أمنزلتي مي سلام عليكما * هل الأزمن اللائي مضين رواجع",
+    "id": "maarri",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "وإني وإن كنت الأخير زمانه * لآت بما لم تستطعه الأوائل",
     "word_index": 6,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem29573.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem101679.html"
    }
   },
   {
    "n": 9,
-   "dir": "D",
-   "row": 7,
-   "col": 6,
-   "answer": "مرة",
-   "verse": {
-    "id": "umar_ajiz",
-    "poet": "عمر بن أبي ربيعة",
-    "poet_short": "ابن أبي ربيعة",
-    "text": "واستبدت مرة واحدة * إنما العاجز من لا يستبد",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
-   "row": 7,
-   "col": 2,
-   "answer": "تستقم",
-   "verse": {
-    "id": "shawqi_salah",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "صلاح أمرك للأخلاق مرجعه * فقوم النفس بالأخلاق تستقم",
-    "word_index": 8,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
-   }
-  },
-  {
-   "n": 11,
    "dir": "A",
    "row": 9,
-   "col": 1,
-   "answer": "شمائله",
+   "col": 3,
+   "answer": "ترنم",
    "verse": {
-    "id": "barudi_sadiq",
-    "poet": "محمود سامي البارودي",
-    "poet_short": "البارودي",
-    "text": "ليس الصديق الذي تعلو مناسبه * بل الصديق الذي تزكو شمائله",
-    "word_index": 10,
+    "id": "maarri_mujdin",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "غير مجد في ملتي واعتقادي * نوح باك ولا ترنم شاد",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
    }
   }
  ],
  "images": [
   {
-   "row": 7,
-   "col": 0,
+   "row": 1,
+   "col": 4,
    "h": 2,
    "w": 2,
-   "n": 10,
-   "dir": "A",
-   "poet_short": "شوقي"
+   "n": 4,
+   "dir": "D",
+   "poet_short": "أبو ذؤيب"
   }
  ],
  "date": "2026-12-31",

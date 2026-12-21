@@ -6,64 +6,96 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "صبي",
+   "verse": {
+    "id": "amr_kulthum",
+    "poet": "عمرو بن كلثوم",
+    "poet_short": "ابن كلثوم",
+    "text": "إذا بلغ الفطام لنا صبي * تخر له الجبابر ساجدينا",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem311.html"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 2,
-   "answer": "أقاتل",
+   "col": 3,
+   "answer": "أجل",
    "verse": {
-    "id": "antara_jabbar",
-    "poet": "ينسب إلى عنترة بن شداد",
-    "poet_short": "عنترة",
-    "text": "أقاتل كل جبار عنيد * ويقتلني الفراق بلا قتال",
-    "word_index": 0,
+    "id": "shawqi_yabni",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "أعلمت أشرف أو أجل من الذي * يبني وينشئ أنفسا وعقولا",
+    "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/qm-llmalm-wfh-altbjyla-jmwj9lc6"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "معا",
+   "verse": {
+    "id": "imru_mikarr",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "مكر مفر مقبل مدبر معا * كجلمود صخر حطه السيل من عل",
+    "word_index": 4,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
    }
   },
   {
    "n": 2,
    "dir": "D",
-   "row": 1,
-   "col": 4,
-   "answer": "يظن",
+   "row": 2,
+   "col": 0,
+   "answer": "تفرج",
    "verse": {
-    "id": "abumadi_ib",
-    "poet": "إيليا أبو ماضي",
-    "poet_short": "أبو ماضي",
-    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
-    "word_index": 7,
+    "id": "shafii_halaqat",
+    "poet": "ينسب إلى الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ضاقت فلما استحكمت حلقاتها * فرجت وكنت أظنها لا تفرج",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote80.html"
    }
   },
   {
    "n": 3,
    "dir": "D",
-   "row": 1,
+   "row": 2,
    "col": 6,
-   "answer": "بؤس",
+   "answer": "البيداء",
    "verse": {
-    "id": "shafii_huzn",
-    "poet": "الإمام الشافعي",
-    "poet_short": "الشافعي",
-    "text": "ولا حزن يدوم ولا سرور * ولا بؤس عليك ولا رخاء",
-    "word_index": 7,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+    "id": "mutanabbi_khayl",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "الخيل والليل والبيداء تعرفني * والسيف والرمح والقرطاس والقلم",
+    "word_index": 2,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
    }
   },
   {
    "n": 4,
-   "dir": "A",
-   "row": 1,
-   "col": 1,
-   "answer": "بأنياب",
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "أبا",
    "verse": {
-    "id": "zuhayr_yusani",
+    "id": "zuhayr",
     "poet": "زهير بن أبي سلمى",
     "poet_short": "زهير",
-    "text": "ومن لا يصانع في أمور كثيرة * يضرس بأنياب ويوطأ بمنسم",
-    "word_index": 8,
+    "text": "سئمت تكاليف الحياة ومن يعش * ثمانين حولا لا أبا لك يسأم",
+    "word_index": 9,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25065.html"
    }
@@ -72,16 +104,16 @@
    "n": 5,
    "dir": "D",
    "row": 3,
-   "col": 5,
-   "answer": "أجارتنا",
+   "col": 4,
+   "answer": "التنائي",
    "verse": {
-    "id": "imru_jaratana",
-    "poet": "امرؤ القيس",
-    "poet_short": "امرؤ القيس",
-    "text": "أجارتنا إن الخطوب تنوب * وإني مقيم ما أقام عسيب",
-    "word_index": 0,
+    "id": "ibnzaydun",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "أضحى التنائي بديلا من تدانينا * وناب عن طيب لقيانا تجافينا",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B6%D9%92%D8%AD%D9%8E%D9%89-%D8%A7%D9%84%D8%AA%D9%91%D9%86%D8%A7%D8%A6%D9%8A"
    }
   },
   {
@@ -89,107 +121,91 @@
    "dir": "A",
    "row": 3,
    "col": 2,
-   "answer": "الناس",
+   "answer": "الأول",
    "verse": {
-    "id": "hutayaa_khayr",
+    "id": "abutammam_hubb",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "نقل فؤادك حيث شئت من الهوى * ما الحب إلا للحبيب الأول",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "التقي",
+   "verse": {
+    "id": "hutayaa_saada",
     "poet": "الحطيئة",
     "poet_short": "الحطيئة",
-    "text": "من يفعل الخير لا يعدم جوازيه * لا يذهب العرف بين الله والناس",
-    "word_index": 12,
-    "prefix": "و",
+    "text": "ولست أرى السعادة جمع مال * ولكن التقي هو السعيد",
+    "word_index": 7,
+    "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarwal-ibn-aws"
    }
   },
   {
    "n": 7,
    "dir": "D",
-   "row": 5,
+   "row": 6,
    "col": 1,
-   "answer": "الأذى",
+   "answer": "أعظم",
    "verse": {
-    "id": "shanfara_manan",
-    "poet": "الشنفرى",
-    "poet_short": "الشنفرى",
-    "text": "وفي الأرض منأى للكريم عن الأذى * وفيها لمن خاف القلى متعزل",
-    "word_index": 5,
+    "id": "radi_nafs",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "النفس أدنى عدو أنت حاذره * والقلب أعظم ما يبلى به الرجل",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1219.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
    }
   },
   {
    "n": 8,
-   "dir": "D",
-   "row": 5,
-   "col": 3,
-   "answer": "غولها",
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "عبئا",
    "verse": {
-    "id": "labid_diyar",
-    "poet": "لبيد بن ربيعة",
-    "poet_short": "لبيد",
-    "text": "عفت الديار محلها فمقامها * بمنى تأبد غولها فرجامها",
-    "word_index": 7,
+    "id": "abumadi_ib",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
+    "word_index": 9,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
    }
   },
   {
    "n": 9,
    "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "الغواص",
-   "verse": {
-    "id": "hafiz_bahr",
-    "poet": "حافظ إبراهيم",
-    "poet_short": "حافظ",
-    "text": "أنا البحر في أحشائه الدر كامن * فهل سألوا الغواص عن صدفاتي",
-    "word_index": 9,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10924.html"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
-   "row": 7,
-   "col": 1,
-   "answer": "أعلمت",
-   "verse": {
-    "id": "shawqi_yabni",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "أعلمت أشرف أو أجل من الذي * يبني وينشئ أنفسا وعقولا",
-    "word_index": 0,
-    "prefix": "",
-    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/qm-llmalm-wfh-altbjyla-jmwj9lc6"
-   }
-  },
-  {
-   "n": 11,
-   "dir": "A",
    "row": 9,
    "col": 3,
-   "answer": "أنام",
+   "answer": "شيء",
    "verse": {
-    "id": "mutanabbi_jufun",
-    "poet": "المتنبي",
-    "poet_short": "المتنبي",
-    "text": "أنام ملء جفوني عن شواردها * ويسهر الخلق جراها ويختصم",
-    "word_index": 0,
+    "id": "rundi",
+    "poet": "أبو البقاء الرندي",
+    "poet_short": "الرندي",
+    "text": "لكل شيء إذا ما تم نقصان * فلا يغر بطيب العيش إنسان",
+    "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote272.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote500.html"
    }
   }
  ],
  "images": [
   {
-   "row": 2,
-   "col": 0,
+   "row": 1,
+   "col": 4,
    "h": 2,
    "w": 2,
-   "n": 6,
-   "dir": "A",
-   "poet_short": "الحطيئة"
+   "n": 5,
+   "dir": "D",
+   "poet_short": "ابن زيدون"
   }
  ],
  "date": "2026-12-30",

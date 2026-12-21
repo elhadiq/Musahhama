@@ -6,18 +6,34 @@
  "words": [
   {
    "n": 1,
-   "dir": "D",
-   "row": 1,
-   "col": 2,
-   "answer": "نيل",
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "عبء",
    "verse": {
-    "id": "shawqi_ghilab",
-    "poet": "أحمد شوقي",
-    "poet_short": "شوقي",
-    "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
+    "id": "abumadi_ib",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
     "word_index": 1,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "بغير",
+   "verse": {
+    "id": "abumadi_jamal",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "والذي نفسه بغير جمال * لا يرى في الوجود شيئا جميلا",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
    }
   },
   {
@@ -25,22 +41,22 @@
    "dir": "A",
    "row": 1,
    "col": 1,
-   "answer": "ينكسر",
+   "answer": "يحب",
    "verse": {
-    "id": "shabbi_layl",
+    "id": "shabbi_jibal",
     "poet": "أبو القاسم الشابي",
     "poet_short": "الشابي",
-    "text": "ولا بد لليل أن ينجلي * ولا بد للقيد أن ينكسر",
-    "word_index": 10,
+    "text": "ومن لا يحب صعود الجبال * يعش أبد الدهر بين الحفر",
+    "word_index": 2,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
    }
   },
   {
-   "n": 3,
+   "n": 2,
    "dir": "D",
    "row": 2,
-   "col": 6,
+   "col": 0,
    "answer": "الجهلاء",
    "verse": {
     "id": "shawqi_afw",
@@ -53,42 +69,26 @@
    }
   },
   {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "غدوت",
+   "verse": {
+    "id": "abumadi_shaki",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "أيهذا الشاكي وما بك داء * كيف تغدو إذا غدوت عليلا",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem62667.html"
+   }
+  },
+  {
    "n": 4,
    "dir": "D",
-   "row": 3,
-   "col": 1,
-   "answer": "الشر",
-   "verse": {
-    "id": "gibran_khayr",
-    "poet": "جبران خليل جبران",
-    "poet_short": "جبران",
-    "text": "الخير في الناس مصنوع إذا جبروا * والشر في الناس لا يفنى وإن قبروا",
-    "word_index": 7,
-    "prefix": "و",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
-   }
-  },
-  {
-   "n": 5,
-   "dir": "D",
-   "row": 3,
-   "col": 3,
-   "answer": "الأخلاق",
-   "verse": {
-    "id": "rusafi_akhlaq",
-    "poet": "معروف الرصافي",
-    "poet_short": "الرصافي",
-    "text": "هي الأخلاق تنبت كالنبات * إذا سقيت بماء المكرمات",
-    "word_index": 1,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
-   }
-  },
-  {
-   "n": 6,
-   "dir": "A",
-   "row": 3,
-   "col": 1,
+   "row": 4,
+   "col": 2,
    "answer": "الأفول",
    "verse": {
     "id": "abumadi_najm",
@@ -101,65 +101,87 @@
    }
   },
   {
-   "n": 7,
-   "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "شمائله",
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 4,
+   "answer": "الخلان",
    "verse": {
-    "id": "barudi_sadiq",
+    "id": "barudi_wahid",
     "poet": "محمود سامي البارودي",
     "poet_short": "البارودي",
-    "text": "ليس الصديق الذي تعلو مناسبه * بل الصديق الذي تزكو شمائله",
-    "word_index": 10,
+    "text": "وحيد من الخلان في أرض غربة * ألا كل من يبغي الوفاء وحيد",
+    "word_index": 2,
     "prefix": "",
     "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
    }
   },
   {
-   "n": 8,
+   "n": 6,
    "dir": "A",
-   "row": 7,
+   "row": 4,
    "col": 2,
-   "answer": "عليلا",
+   "answer": "أراد",
    "verse": {
-    "id": "abumadi_shaki",
+    "id": "shabbi_shaab",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "إذا الشعب يوما أراد الحياة * فلا بد أن يستجيب القدر",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 6,
+   "answer": "طريقا",
+   "verse": {
+    "id": "abumadi_jiit",
     "poet": "إيليا أبو ماضي",
     "poet_short": "أبو ماضي",
-    "text": "أيهذا الشاكي وما بك داء * كيف تغدو إذا غدوت عليلا",
-    "word_index": 10,
+    "text": "جئت لا أعلم من أين ولكني أتيت * ولقد أبصرت قدامي طريقا فمشيت",
+    "word_index": 11,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem62667.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem8766.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "الخير",
+   "verse": {
+    "id": "gibran_khayr",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "الخير في الناس مصنوع إذا جبروا * والشر في الناس لا يفنى وإن قبروا",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
    }
   },
   {
    "n": 9,
    "dir": "A",
    "row": 9,
-   "col": 2,
-   "answer": "دقات",
+   "col": 1,
+   "answer": "الدنيا",
    "verse": {
-    "id": "shawqi_dhikr",
+    "id": "shawqi_ghilab",
     "poet": "أحمد شوقي",
     "poet_short": "شوقي",
-    "text": "دقات قلب المرء قائلة له * إن الحياة دقائق وثوان",
-    "word_index": 0,
+    "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote306.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html"
    }
   }
  ],
- "images": [
-  {
-   "row": 8,
-   "col": 0,
-   "h": 2,
-   "w": 2,
-   "n": 9,
-   "dir": "A",
-   "poet_short": "شوقي"
-  }
- ],
+ "images": [],
  "group": "nahda",
  "number": 3,
  "title": "شعراء النهضة · 3"

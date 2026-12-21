@@ -6,18 +6,34 @@
  "words": [
   {
    "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 4,
+   "answer": "عزة",
+   "verse": {
+    "id": "kuthayyir_buka",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "وما كنت أدري قبل عزة ما البكا * ولا موجعات القلب حتى تولت",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote111.html"
+   }
+  },
+  {
+   "n": 1,
    "dir": "D",
    "row": 1,
-   "col": 2,
-   "answer": "حين",
+   "col": 3,
+   "answer": "تعب",
    "verse": {
-    "id": "farazdaq_yughdi",
-    "poet": "الفرزدق",
-    "poet_short": "الفرزدق",
-    "text": "يغضي حياء ويغضى من مهابته * فما يكلم إلا حين يبتسم",
-    "word_index": 9,
+    "id": "maarri_taab",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "تعب كلها الحياة فما أعـ * جب إلا من راغب في ازدياد",
+    "word_index": 0,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
    }
   },
   {
@@ -25,155 +41,171 @@
    "dir": "A",
    "row": 1,
    "col": 1,
-   "answer": "بحب",
+   "answer": "قلت",
    "verse": {
-    "id": "jarir_ajil",
-    "poet": "جرير",
-    "poet_short": "جرير",
-    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
-    "word_index": 8,
+    "id": "ibnzurayq_adhl",
+    "poet": "ابن زريق البغدادي",
+    "poet_short": "ابن زريق",
+    "text": "لا تعذليه فإن العذل يولعه * قد قلت حقا ولكن ليس يسمعه",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D8%B4%D8%B9%D8%B1-%D8%A7%D8%A8%D9%86-%D8%B2%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B0%D9%84%D9%8A%D9%87/"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 0,
+   "answer": "نظر",
+   "verse": {
+    "id": "mutanabbi_ama",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنا الذي نظر الأعمى إلى أدبي * وأسمعت كلماتي من به صمم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
    }
   },
   {
    "n": 3,
    "dir": "D",
    "row": 2,
-   "col": 4,
-   "answer": "مستفاد",
+   "col": 6,
+   "answer": "شئت",
    "verse": {
-    "id": "ibnrumi_aduw",
-    "poet": "ابن الرومي",
-    "poet_short": "ابن الرومي",
-    "text": "عدوك من صديقك مستفاد * فلا تستكثرن من الصحاب",
+    "id": "abutammam_hubb",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "نقل فؤادك حيث شئت من الهوى * ما الحب إلا للحبيب الأول",
     "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1129.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
    }
   },
   {
    "n": 4,
    "dir": "D",
    "row": 3,
-   "col": 1,
-   "answer": "الأمل",
+   "col": 4,
+   "answer": "الأخير",
    "verse": {
-    "id": "tughrai_amal",
-    "poet": "الطغرائي",
-    "poet_short": "الطغرائي",
-    "text": "أعلل النفس بالآمال أرقبها * ما أضيق العيش لولا فسحة الأمل",
-    "word_index": 10,
+    "id": "maarri",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "وإني وإن كنت الأخير زمانه * لآت بما لم تستطعه الأوائل",
+    "word_index": 3,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem101679.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "بأني",
+   "verse": {
+    "id": "mutanabbi_kamil",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا أتتك مذمتي من ناقص * فهي الشهادة لي بأني كامل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote84.html"
    }
   },
   {
    "n": 5,
    "dir": "D",
-   "row": 3,
-   "col": 6,
-   "answer": "السفينة",
+   "row": 4,
+   "col": 2,
+   "answer": "الآمال",
    "verse": {
-    "id": "abuatahiya_safina",
-    "poet": "أبو العتاهية",
-    "poet_short": "أبو العتاهية",
-    "text": "ترجو النجاة ولم تسلك مسالكها * إن السفينة لا تجري على اليبس",
-    "word_index": 7,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote197.html"
+    "id": "tughrai_amal",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "أعلل النفس بالآمال أرقبها * ما أضيق العيش لولا فسحة الأمل",
+    "word_index": 2,
+    "prefix": "ب",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
    }
   },
   {
    "n": 6,
    "dir": "A",
-   "row": 3,
+   "row": 5,
    "col": 1,
-   "answer": "أنفسنا",
+   "answer": "الناس",
    "verse": {
-    "id": "umar_hind",
-    "poet": "عمر بن أبي ربيعة",
-    "poet_short": "ابن أبي ربيعة",
-    "text": "ليت هندا أنجزتنا ما تعد * وشفت أنفسنا مما تجد",
-    "word_index": 7,
+    "id": "maarri_tajahul",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "ولما رأيت الجهل في الناس فاشيا * تجاهلت حتى ظن أني جاهل",
+    "word_index": 4,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-almaarri"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 6,
+   "col": 0,
+   "answer": "قمرا",
+   "verse": {
+    "id": "ibnzurayq_qamar",
+    "poet": "ابن زريق البغدادي",
+    "poet_short": "ابن زريق",
+    "text": "أستودع الله في بغداد لي قمرا * بالكرخ من فلك الأزرار مطلعه",
+    "word_index": 5,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D8%B4%D8%B9%D8%B1-%D8%A7%D8%A8%D9%86-%D8%B2%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B0%D9%84%D9%8A%D9%87/"
    }
   },
   {
    "n": 7,
-   "dir": "A",
-   "row": 5,
-   "col": 1,
-   "answer": "النفوس",
+   "dir": "D",
+   "row": 6,
+   "col": 6,
+   "answer": "كنقص",
    "verse": {
-    "id": "mutanabbi_nufus",
+    "id": "mutanabbi_tamam",
     "poet": "المتنبي",
     "poet_short": "المتنبي",
-    "text": "وإذا كانت النفوس كبارا * تعبت في مرادها الأجسام",
-    "word_index": 2,
+    "text": "ولم أر في عيوب الناس شيئا * كنقص القادرين على التمام",
+    "word_index": 7,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10141.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote206.html"
    }
   },
   {
    "n": 8,
-   "dir": "D",
-   "row": 7,
-   "col": 3,
-   "answer": "أعل",
-   "verse": {
-    "id": "radi_tabib",
-    "poet": "الشريف الرضي",
-    "poet_short": "الشريف الرضي",
-    "text": "وبي شوق إليك أعل قلبي * وما لي غير قربك من طبيب",
-    "word_index": 3,
-    "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
-   }
-  },
-  {
-   "n": 9,
    "dir": "A",
-   "row": 7,
-   "col": 1,
-   "answer": "لعادني",
+   "row": 8,
+   "col": 2,
+   "answer": "الرزق",
    "verse": {
-    "id": "jarir_hayaa",
-    "poet": "جرير",
-    "poet_short": "جرير",
-    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
-    "word_index": 2,
+    "id": "shafii_rizq",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ورزقك ليس ينقصه التأني * وليس يزيد في الرزق العناء",
+    "word_index": 8,
     "prefix": "",
-    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
-   }
-  },
-  {
-   "n": 10,
-   "dir": "A",
-   "row": 9,
-   "col": 1,
-   "answer": "الليلة",
-   "verse": {
-    "id": "abufiras",
-    "poet": "أبو فراس الحمداني",
-    "poet_short": "أبو فراس",
-    "text": "سيذكرني قومي إذا جد جدهم * وفي الليلة الظلماء يفتقد البدر",
-    "word_index": 7,
-    "prefix": "",
-    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
    }
   }
  ],
  "images": [
   {
    "row": 1,
-   "col": 5,
+   "col": 4,
    "h": 2,
    "w": 2,
-   "n": 5,
+   "n": 4,
    "dir": "D",
-   "poet_short": "أبو العتاهية"
+   "poet_short": "المعري"
   }
  ],
  "group": "abbasi",
