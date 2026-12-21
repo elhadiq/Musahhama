@@ -1,0 +1,172 @@
+{
+ "format": 2,
+ "id": "abbasi-09",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "أعل",
+   "verse": {
+    "id": "radi_tabib",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "وبي شوق إليك أعل قلبي * وما لي غير قربك من طبيب",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "بقي",
+   "verse": {
+    "id": "bashar_lihaa",
+    "poet": "ينسب إلى بشار بن برد",
+    "poet_short": "بشار",
+    "text": "يعيش المرء ما استحيا بخير * ويبقى العود ما بقي اللحاء",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "تعاتبه",
+   "verse": {
+    "id": "bashar_itab",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
+    "word_index": 12,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "الأجساد",
+   "verse": {
+    "id": "maarri_wat",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "خفف الوطء ما أظن أديم الـ * أرض إلا من هذه الأجساد",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "يحيين",
+   "verse": {
+    "id": "jarir_uyun",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "اللائي",
+   "verse": {
+    "id": "dhurumma_mayy",
+    "poet": "ذو الرمة",
+    "poet_short": "ذو الرمة",
+    "text": "أمنزلتي مي سلام عليكما * هل الأزمن اللائي مضين رواجع",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem29573.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 1,
+   "answer": "الأول",
+   "verse": {
+    "id": "abutammam_hubb",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "نقل فؤادك حيث شئت من الهوى * ما الحب إلا للحبيب الأول",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "التأني",
+   "verse": {
+    "id": "shafii_rizq",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ورزقك ليس ينقصه التأني * وليس يزيد في الرزق العناء",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "اللسان",
+   "verse": {
+    "id": "akhtal_kalam",
+    "poet": "ينسب إلى الأخطل",
+    "poet_short": "الأخطل",
+    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "لعادني",
+   "verse": {
+    "id": "jarir_hayaa",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  }
+ ],
+ "images": [],
+ "group": "abbasi",
+ "number": 9,
+ "title": "الأمويون والعباسيون · 9"
+}

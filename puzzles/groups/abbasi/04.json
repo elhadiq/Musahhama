@@ -1,0 +1,172 @@
+{
+ "format": 2,
+ "id": "abbasi-04",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "المعالي",
+   "verse": {
+    "id": "tughrai_salama",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "حب السلامة يثني هم صاحبه * عن المعالي ويغري المرء بالكسل",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "نسب",
+   "verse": {
+    "id": "abunuwas_halik",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "أرى كل حي هالكا وابن هالك * وذا نسب في الهالكين عريق",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "أحيانا",
+   "verse": {
+    "id": "bashar_udhun",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "يا قوم أذني لبعض الحي عاشقة * والأذن تعشق قبل العين أحيانا",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "العزائم",
+   "verse": {
+    "id": "mutanabbi_azm",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "على قدر أهل العزم تأتي العزائم * وتأتي على قدر الكرام المكارم",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1033.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "الناس",
+   "verse": {
+    "id": "maarri_tajahul",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "ولما رأيت الجهل في الناس فاشيا * تجاهلت حتى ظن أني جاهل",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-almaarri"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "معاتبا",
+   "verse": {
+    "id": "bashar_itab",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "العيون",
+   "verse": {
+    "id": "jarir_uyun",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "أرى",
+   "verse": {
+    "id": "akhtal_hayat",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "والناس همهم الحياة وما أرى * طول الحياة يزيد غير خبال",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 3,
+   "answer": "أناس",
+   "verse": {
+    "id": "abufiras_sadr",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "ونحن أناس لا توسط بيننا * لنا الصدر دون العالمين أو القبر",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "المشيب",
+   "verse": {
+    "id": "abuatahiya_shabab",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "فيا ليت الشباب يعود يوما * فأخبره بما صنع المشيب",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10339.html"
+   }
+  }
+ ],
+ "images": [],
+ "group": "abbasi",
+ "number": 4,
+ "title": "الأمويون والعباسيون · 4"
+}

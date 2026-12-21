@@ -1,0 +1,166 @@
+{
+ "format": 2,
+ "id": "nahda-04",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "الخلان",
+   "verse": {
+    "id": "barudi_wahid",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "وحيد من الخلان في أرض غربة * ألا كل من يبغي الوفاء وحيد",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "ثقيلا",
+   "verse": {
+    "id": "abumadi_ib",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "أشرف",
+   "verse": {
+    "id": "shawqi_yabni",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "أعلمت أشرف أو أجل من الذي * يبني وينشئ أنفسا وعقولا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/qm-llmalm-wfh-altbjyla-jmwj9lc6"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "أخلاقهم",
+   "verse": {
+    "id": "shawqi_akhlaq",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وإنما الأمم الأخلاق ما بقيت * فإن همو ذهبت أخلاقهم ذهبوا",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem7890.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "خواطري",
+   "verse": {
+    "id": "mutran_bahr",
+    "poet": "خليل مطران",
+    "poet_short": "مطران",
+    "text": "شاك إلى البحر اضطراب خواطري * فيجيبني برياحه الهوجاء",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem631.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "إكليلا",
+   "verse": {
+    "id": "abumadi_shawk",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "وترى الشوك في الورود وتعمى * أن ترى فوقها الندى إكليلا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "يحب",
+   "verse": {
+    "id": "shabbi_jibal",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "ومن لا يحب صعود الجبال * يعش أبد الدهر بين الحفر",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "تقطيع",
+   "verse": {
+    "id": "shawqi_shir",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "والشعر ما لم يكن ذكرى وعاطفة * أو حكمة فهو تقطيع وأوزان",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "المربي",
+   "verse": {
+    "id": "rusafi_saq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "تقوم إذا تعهدها المربي * على ساق الفضيلة مثمرات",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 7,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "شوقي"
+  }
+ ],
+ "group": "nahda",
+ "number": 4,
+ "title": "شعراء النهضة · 4"
+}

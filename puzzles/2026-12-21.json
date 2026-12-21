@@ -1,0 +1,197 @@
+{
+ "format": 2,
+ "id": "2026-12-21",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "سادوا",
+   "verse": {
+    "id": "afwah_fawda",
+    "poet": "الأفوه الأودي",
+    "poet_short": "الأفوه",
+    "text": "لا يصلح الناس فوضى لا سراة لهم * ولا سراة إذا جهالهم سادوا",
+    "word_index": 12,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alavoh-audi"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "ابن",
+   "verse": {
+    "id": "kaab_hadba",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "كل ابن أنثى وإن طالت سلامته * يوما على آلة حدباء محمول",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "مستفاد",
+   "verse": {
+    "id": "ibnrumi_aduw",
+    "poet": "ابن الرومي",
+    "poet_short": "ابن الرومي",
+    "text": "عدوك من صديقك مستفاد * فلا تستكثرن من الصحاب",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1129.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "الخطا",
+   "verse": {
+    "id": "shawqi_tariq",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وكن في الطريق عفيف الخطا * شريف السماع كريم النظر",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "عديدنا",
+   "verse": {
+    "id": "samawal_kiram",
+    "poet": "السموأل",
+    "poet_short": "السموأل",
+    "text": "تعيرنا أنا قليل عديدنا * فقلت لها إن الكرام قليل",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 4,
+   "answer": "كاد",
+   "verse": {
+    "id": "shawqi_muallim",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "قم للمعلم وفه التبجيلا * كاد المعلم أن يكون رسولا",
+    "word_index": 5,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/qm-llmalm-wfh-altbjyla-jmwj9lc6"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "الكرخ",
+   "verse": {
+    "id": "ibnzurayq_qamar",
+    "poet": "ابن زريق البغدادي",
+    "poet_short": "ابن زريق",
+    "text": "أستودع الله في بغداد لي قمرا * بالكرخ من فلك الأزرار مطلعه",
+    "word_index": 7,
+    "prefix": "ب",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D8%B4%D8%B9%D8%B1-%D8%A7%D8%A8%D9%86-%D8%B2%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B0%D9%84%D9%8A%D9%87/"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 2,
+   "answer": "عطل",
+   "verse": {
+    "id": "abutammam_sayl",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "لا تنكري عطل الكريم من الغنى * فالسيل حرب للمكان العالي",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30376.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "هذا",
+   "verse": {
+    "id": "farazdaq_bathaa",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "هذا الذي تعرف البطحاء وطأته * والبيت يعرفه والحل والحرم",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "تعهدها",
+   "verse": {
+    "id": "rusafi_saq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "تقوم إذا تعهدها المربي * على ساق الفضيلة مثمرات",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الديار",
+   "verse": {
+    "id": "labid_diyar",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "عفت الديار محلها فمقامها * بمنى تأبد غولها فرجامها",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 7,
+   "dir": "A",
+   "poet_short": "ابن زريق"
+  }
+ ],
+ "date": "2026-12-21",
+ "title": "شبكة اليوم"
+}

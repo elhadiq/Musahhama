@@ -1,0 +1,197 @@
+{
+ "format": 2,
+ "id": "2026-12-29",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "كتاب",
+   "verse": {
+    "id": "hafiz_kitab",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "وسعت كتاب الله لفظا وغاية * وما ضقت عن آي به وعظات",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hafez-ibrahim"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "الرجل",
+   "verse": {
+    "id": "asha_hurayra",
+    "poet": "الأعشى",
+    "poet_short": "الأعشى",
+    "text": "ودع هريرة إن الركب مرتحل * وهل تطيق وداعا أيها الرجل",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21969.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "حلو",
+   "verse": {
+    "id": "bashar_murr",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "فاحمل النفس على مكروهها * إن حلو العيش محفوف بمر",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "كصالح",
+   "verse": {
+    "id": "akhtal_dhakhair",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "وإذا افتقرت إلى الذخائر لم تجد * ذخرا يكون كصالح الأعمال",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "لدينا",
+   "verse": {
+    "id": "kuthayyir_asii",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "أسيئي بنا أو أحسني لا ملومة * لدينا ولا مقلية إن تقلت",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Kuthayyir"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "الرسول",
+   "verse": {
+    "id": "kaab_sayf",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "إن الرسول لسيف يستضاء به * مهند من سيوف الله مسلول",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 2,
+   "answer": "الشعر",
+   "verse": {
+    "id": "shawqi_shir",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "والشعر ما لم يكن ذكرى وعاطفة * أو حكمة فهو تقطيع وأوزان",
+    "word_index": 0,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 5,
+   "col": 4,
+   "answer": "غلابا",
+   "verse": {
+    "id": "shawqi_ghilab",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "الغنى",
+   "verse": {
+    "id": "abutammam_sayl",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "لا تنكري عطل الكريم من الغنى * فالسيل حرب للمكان العالي",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30376.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "مشتاقا",
+   "verse": {
+    "id": "ibnzaydun_zahraa",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "إني ذكرتك بالزهراء مشتاقا * والأفق طلق ومرأى الأرض قد راقا",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem11858.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 4,
+   "answer": "أول",
+   "verse": {
+    "id": "imru_harb",
+    "poet": "ينسب إلى امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "الحرب أول ما تكون فتية * تسعى بزينتها لكل جهول",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "أبو تمام"
+  }
+ ],
+ "date": "2026-12-29",
+ "title": "شبكة اليوم"
+}

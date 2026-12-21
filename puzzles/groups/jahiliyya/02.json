@@ -1,0 +1,182 @@
+{
+ "format": 2,
+ "id": "jahiliyya-02",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "لتأتم",
+   "verse": {
+    "id": "khansa_alam",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "وإن صخرا لتأتم الهداة به * كأنه علم في رأسه نار",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21079.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 4,
+   "answer": "أجارتنا",
+   "verse": {
+    "id": "imru_jaratana",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "أجارتنا إن الخطوب تنوب * وإني مقيم ما أقام عسيب",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "السعادة",
+   "verse": {
+    "id": "hutayaa_saada",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "ولست أرى السعادة جمع مال * ولكن التقي هو السعيد",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarwal-ibn-aws"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 4,
+   "answer": "أبا",
+   "verse": {
+    "id": "zuhayr",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "سئمت تكاليف الحياة ومن يعش * ثمانين حولا لا أبا لك يسأم",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25065.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "أيها",
+   "verse": {
+    "id": "imru_injali",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "ألا أيها الليل الطويل ألا انجلي * بصبح وما الإصباح منك بأمثل",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "مشيتها",
+   "verse": {
+    "id": "asha_mashy",
+    "poet": "الأعشى",
+    "poet_short": "الأعشى",
+    "text": "كأن مشيتها من بيت جارتها * مر السحابة لا ريث ولا عجل",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21969.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 7,
+   "col": 1,
+   "answer": "عنا",
+   "verse": {
+    "id": "samawal_jahul",
+    "poet": "السموأل",
+    "poet_short": "السموأل",
+    "text": "سلي إن جهلت الناس عنا وعنهم * فليس سواء عالم وجهول",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "تكن",
+   "verse": {
+    "id": "zuhayr_khaliqa",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "ومهما تكن عند امرئ من خليقة * وإن خالها تخفى على الناس تعلم",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "عوراته",
+   "verse": {
+    "id": "tarafa_lisan",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "وإن لسان المرء ما لم تكن له * حصاة على عوراته لدليل",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "المهند",
+   "verse": {
+    "id": "tarafa_qurba",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "وظلم ذوي القربى أشد مضاضة * على المرء من وقع الحسام المهند",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 1,
+   "col": 2,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "A",
+   "poet_short": "زهير"
+  }
+ ],
+ "group": "jahiliyya",
+ "number": 2,
+ "title": "شعراء الجاهلية · 2"
+}

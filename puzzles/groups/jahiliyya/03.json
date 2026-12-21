@@ -1,0 +1,191 @@
+{
+ "format": 2,
+ "id": "jahiliyya-03",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "السيل",
+   "verse": {
+    "id": "imru_mikarr",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "مكر مفر مقبل مدبر معا * كجلمود صخر حطه السيل من عل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "الأخبار",
+   "verse": {
+    "id": "tarafa",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "ستبدي لك الأيام ما كنت جاهلا * ويأتيك بالأخبار من لم تزود",
+    "word_index": 8,
+    "prefix": "ب",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem20973.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "غاد",
+   "verse": {
+    "id": "hatim_mal",
+    "poet": "حاتم الطائي",
+    "poet_short": "حاتم",
+    "text": "أماوي إن المال غاد ورائح * ويبقى من المال الأحاديث والذكر",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem245.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 2,
+   "col": 4,
+   "answer": "الشهاب",
+   "verse": {
+    "id": "labid_shihab",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "وما المرء إلا كالشهاب وضوئه * يحور رمادا بعد إذ هو ساطع",
+    "word_index": 3,
+    "prefix": "ك",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 2,
+   "col": 4,
+   "answer": "أول",
+   "verse": {
+    "id": "imru_harb",
+    "poet": "ينسب إلى امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "الحرب أول ما تكون فتية * تسعى بزينتها لكل جهول",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "تسأل",
+   "verse": {
+    "id": "tarafa_qarin",
+    "poet": "ينسب إلى طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "عن المرء لا تسأل وسل عن قرينه * فكل قرين بالمقارن يقتدي",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2105.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "المهذب",
+   "verse": {
+    "id": "nabigha_muhadhdhab",
+    "poet": "النابغة الذبياني",
+    "poet_short": "النابغة",
+    "text": "ولست بمستبق أخا لا تلمه * على شعث أي الرجال المهذب",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem2015.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 3,
+   "answer": "لمن",
+   "verse": {
+    "id": "shanfara_manan",
+    "poet": "الشنفرى",
+    "poet_short": "الشنفرى",
+    "text": "وفي الأرض منأى للكريم عن الأذى * وفيها لمن خاف القلى متعزل",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1219.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "البحر",
+   "verse": {
+    "id": "imru_layl",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "وليل كموج البحر أرخى سدوله * علي بأنواع الهموم ليبتلي",
+    "word_index": 2,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "النساء",
+   "verse": {
+    "id": "hassan_ajmal",
+    "poet": "حسان بن ثابت",
+    "poet_short": "حسان",
+    "text": "وأحسن منك لم تر قط عيني * وأجمل منك لم تلد النساء",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hassan-ibn-thabit"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 7,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "امرؤ القيس"
+  },
+  {
+   "row": 0,
+   "col": 4,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "D",
+   "poet_short": "لبيد"
+  }
+ ],
+ "group": "jahiliyya",
+ "number": 3,
+ "title": "شعراء الجاهلية · 3"
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#2a1638">
+<title>كلمات مسهمة شعرية</title>
+<meta name="claude:search" content="لعبة كلمات مسهمة عربية يومية، تعريفاتها أبيات مشهورة من الشعر العربي نقصت من كل بيت كلمة واحدة. شبكة كبيرة فيها خانات تعريف بأسماء الشعراء وبطاقات لهم، ولوحة مفاتيح عربية، ومجموعات من الشبكات، وسجل لما لعبته. تشبه الكلمات المتقاطعة والأسهم (arrowword، mots fléchés).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="sHome" class="screen">
+ <header class="top"><h1>كلمات مسهمة شعرية</h1><div id="hello" class="sub"></div></header>
+ <div class="pad">
+  <article id="todayCard" class="hero"></article>
+  <div id="stats" class="statrow"></div>
+  <div id="continue"></div>
+  <h2>الأيام السابقة</h2>
+  <div id="pastDays" class="chips"></div>
+  <h2>المجموعات</h2>
+  <div id="homeGroups" class="cards"></div>
+ </div>
+</section>
+
+<section id="sGroups" class="screen" hidden>
+ <header class="top"><h1>المجموعات</h1><div class="sub">شبكات مرتّبة في مجموعات، العب منها ما شئت</div></header>
+ <div class="pad"><div id="groupList" class="cards"></div></div>
+</section>
+
+<section id="sGroup" class="screen" hidden>
+ <header class="top"><button class="back" data-back aria-label="رجوع">→</button><h1 id="gTitle"></h1><div id="gSub" class="sub"></div></header>
+ <div class="pad"><div id="gProg" class="bar"><i></i></div><div id="gTiles" class="tiles"></div></div>
+</section>
+
+<section id="sHistory" class="screen" hidden>
+ <header class="top"><h1>سجلّي</h1><div class="sub">كل شبكة فتحتها، تكملها من حيث توقفت</div></header>
+ <div class="pad">
+  <div class="seg" id="hFilter"><button data-f="all" class="on">الكل</button><button data-f="open">لم تكتمل</button><button data-f="done">مكتملة</button></div>
+  <ol id="hList" class="list"></ol>
+ </div>
+</section>
+
+<section id="sMe" class="screen" hidden>
+ <header class="top"><h1>حسابي</h1><div id="meSub" class="sub"></div></header>
+ <div class="pad">
+  <div id="account" class="panel"></div>
+  <h2>إحصاءاتي</h2><div id="meStats" class="statrow"></div>
+  <h2>الأوسمة</h2><div id="badges" class="badges"></div>
+  <div id="boardWrap" hidden><h2>لوحة الصدارة</h2><ol id="board" class="list"></ol></div>
+  <h2>الإعدادات</h2>
+  <div class="panel">
+   <label class="row" id="rowNotify" hidden><span>تذكير يومي بشبكة اليوم</span><input type="checkbox" id="sNotify"></label>
+   <label class="row" id="rowHour" hidden><span>ساعة التذكير</span><select id="sHour"></select></label>
+   <label class="row"><span>اهتزاز خفيف عند الكتابة</span><input type="checkbox" id="sVib"></label>
+   <label class="row"><span>الانتقال تلقائياً إلى الكلمة التالية</span><input type="checkbox" id="sAuto"></label>
+   <label class="row"><span>المظهر</span><select id="sTheme"><option value="">حسب الجهاز</option><option value="light">فاتح</option><option value="dark">داكن</option></select></label>
+   <p class="note" id="sNote"></p>
+  </div>
+  <h2>عن اللعبة</h2>
+  <div class="panel note">
+   <p>كل تعريف بيت من الشعر العربي نقصت منه كلمة. الأبيات مراجعة في مصادرها، ومصدر كل بيت يظهر في «أبيات الشبكة». ما اختُلف في نسبته يظهر بصيغة «يُنسب إلى».</p>
+   <p>بطاقات الشعراء مكتوبة بالخط العربي، لأن أكثر الشعراء القدامى لا صورة لهم.</p>
+   <p>الخطوط: Amiri و Noto Naskh Arabic و Reem Kufi (رخصة SIL OFL).</p>
+   <p id="ver"></p>
+  </div>
+ </div>
+</section>
+
+<section id="sGame" class="screen game" hidden>
+ <header class="gtop">
+  <button class="back" data-back aria-label="رجوع">→</button>
+  <div class="gt"><b id="pTitle"></b><span id="pInfo"></span></div>
+  <button id="tVerses" class="ghost" aria-label="أبيات الشبكة">الأبيات</button>
+  <span id="timer" class="timer">00:00</span>
+ </header>
+ <div id="clue" class="clue" aria-live="polite"></div>
+ <div id="gridWrap" class="gridwrap"><div id="grid" role="grid" aria-label="الشبكة"></div></div>
+ <div class="tools">
+  <button id="tCheck">تحقق</button>
+  <button id="tLetter">اكشف حرفاً</button>
+  <button id="tWord">اكشف الكلمة</button>
+  <button id="tClear">امسح الكلمة</button>
+  <button id="tOut" class="sq" aria-label="تصغير">−</button>
+  <button id="tIn" class="sq" aria-label="تكبير">+</button>
+ </div>
+ <div id="kb" role="group" aria-label="لوحة المفاتيح"></div>
+ <div id="pop" class="pop" hidden></div>
+</section>
+
+<nav id="tabs">
+ <button data-tab="sHome" class="on"><span class="ic">◈</span>اليوم</button>
+ <button data-tab="sGroups"><span class="ic">▦</span>المجموعات</button>
+ <button data-tab="sHistory"><span class="ic">↺</span>سجلّي</button>
+ <button data-tab="sMe"><span class="ic">◉</span>حسابي</button>
+</nav>
+
+<dialog id="dDone">
+ <div class="done">
+  <div class="big">أحسنت!</div>
+  <p id="doneTxt"></p>
+  <div class="btnrow"><button class="pri" id="dNext">التالية</button><button id="dStay">راجع الأبيات</button></div>
+ </div>
+</dialog>
+
+<dialog id="dVerses">
+ <h2>أبيات الشبكة</h2>
+ <ol id="vList" class="list"></ol>
+ <button id="dVClose">إغلاق</button>
+</dialog>
+
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

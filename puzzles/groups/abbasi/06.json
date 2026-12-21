@@ -1,0 +1,198 @@
+{
+ "format": 2,
+ "id": "abbasi-06",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "تشاء",
+   "verse": {
+    "id": "abutammam_tastahi",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "إذا لم تخش عاقبة الليالي * ولم تستح فافعل ما تشاء",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-tammam"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "أظنها",
+   "verse": {
+    "id": "shafii_halaqat",
+    "poet": "ينسب إلى الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ضاقت فلما استحكمت حلقاتها * فرجت وكنت أظنها لا تفرج",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote80.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "بطون",
+   "verse": {
+    "id": "jarir_mataya",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "ألستم خير من ركب المطايا * وأندى العالمين بطون راح",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "تعاتبه",
+   "verse": {
+    "id": "bashar_itab",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
+    "word_index": 12,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "النفوس",
+   "verse": {
+    "id": "mutanabbi_nufus",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا كانت النفوس كبارا * تعبت في مرادها الأجسام",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10141.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 2,
+   "answer": "محفوف",
+   "verse": {
+    "id": "bashar_murr",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "فاحمل النفس على مكروهها * إن حلو العيش محفوف بمر",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 4,
+   "answer": "تلق",
+   "verse": {
+    "id": "mutanabbi_muktarith",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "لا تلق دهرك إلا غير مكترث * ما دام يصحب فيه روحك البدن",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1081.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 5,
+   "col": 6,
+   "answer": "تأتي",
+   "verse": {
+    "id": "mutanabbi_azm",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "على قدر أهل العزم تأتي العزائم * وتأتي على قدر الكرام المكارم",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1033.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "مات",
+   "verse": {
+    "id": "abuatahiya_muna",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "من تمنى المنى فأغرق فيها * مات من قبل أن ينال مناه",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "افتقرت",
+   "verse": {
+    "id": "akhtal_dhakhair",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "وإذا افتقرت إلى الذخائر لم تجد * ذخرا يكون كصالح الأعمال",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "جفوني",
+   "verse": {
+    "id": "mutanabbi_jufun",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنام ملء جفوني عن شواردها * ويسهر الخلق جراها ويختصم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote272.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "أبو العتاهية"
+  }
+ ],
+ "group": "abbasi",
+ "number": 6,
+ "title": "الأمويون والعباسيون · 6"
+}

@@ -1,0 +1,181 @@
+{
+ "format": 2,
+ "id": "2026-12-28",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "لعادني",
+   "verse": {
+    "id": "jarir_hayaa",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 4,
+   "answer": "تلق",
+   "verse": {
+    "id": "mutanabbi_muktarith",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "لا تلق دهرك إلا غير مكترث * ما دام يصحب فيه روحك البدن",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1081.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "المتأني",
+   "verse": {
+    "id": "qatami_mutaanni",
+    "poet": "القطامي التغلبي",
+    "poet_short": "القطامي",
+    "text": "قد يدرك المتأني بعض حاجته * وقد يكون مع المستعجل الزلل",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem87546.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "لقيتها",
+   "verse": {
+    "id": "jamil_yamut",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "يموت الهوى مني إذا ما لقيتها * ويحيا إذا فارقتها فيعود",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jamil-buthaina"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "الأخلاق",
+   "verse": {
+    "id": "rusafi_akhlaq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "هي الأخلاق تنبت كالنبات * إذا سقيت بماء المكرمات",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "آفاق",
+   "verse": {
+    "id": "buhturi_afaq",
+    "poet": "البحتري",
+    "poet_short": "البحتري",
+    "text": "وأحب آفاق البلاد إلى الفتى * أرض ينال بها كريم المطلب",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote172.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 3,
+   "answer": "أيها",
+   "verse": {
+    "id": "imru_injali",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "ألا أيها الليل الطويل ألا انجلي * بصبح وما الإصباح منك بأمثل",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "نسب",
+   "verse": {
+    "id": "abunuwas_halik",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "أرى كل حي هالكا وابن هالك * وذا نسب في الهالكين عريق",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "المنى",
+   "verse": {
+    "id": "abuatahiya_muna",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "من تمنى المنى فأغرق فيها * مات من قبل أن ينال مناه",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "القربى",
+   "verse": {
+    "id": "tarafa_qurba",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "وظلم ذوي القربى أشد مضاضة * على المرء من وقع الحسام المهند",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 7,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "أبو العتاهية"
+  }
+ ],
+ "date": "2026-12-28",
+ "title": "شبكة اليوم"
+}

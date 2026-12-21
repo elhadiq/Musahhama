@@ -1,0 +1,33 @@
+{
+ "format": 2,
+ "groups": [
+  {
+   "id": "mukhtarat",
+   "title": "مختارات",
+   "subtitle": "من كل العصور",
+   "count": 10,
+   "order": 1
+  },
+  {
+   "id": "jahiliyya",
+   "title": "شعراء الجاهلية",
+   "subtitle": "المعلقات وما حولها",
+   "count": 8,
+   "order": 2
+  },
+  {
+   "id": "abbasi",
+   "title": "الأمويون والعباسيون",
+   "subtitle": "من جرير إلى المعري",
+   "count": 10,
+   "order": 3
+  },
+  {
+   "id": "nahda",
+   "title": "شعراء النهضة",
+   "subtitle": "شوقي وحافظ والرصافي وأبو ماضي",
+   "count": 6,
+   "order": 4
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "format": 2,
+ "id": "mukhtarat-07",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "يحب",
+   "verse": {
+    "id": "shabbi_jibal",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "ومن لا يحب صعود الجبال * يعش أبد الدهر بين الحفر",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "ملامسها",
+   "verse": {
+    "id": "antara_afai",
+    "poet": "عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "إن الأفاعي وإن لانت ملامسها * عند التقلب في أنيابها العطب",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "يظن",
+   "verse": {
+    "id": "abumadi_ib",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 2,
+   "col": 4,
+   "answer": "الدنيا",
+   "verse": {
+    "id": "shawqi_ghilab",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "أجارتنا",
+   "verse": {
+    "id": "imru_jaratana",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "أجارتنا إن الخطوب تنوب * وإني مقيم ما أقام عسيب",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 2,
+   "col": 4,
+   "answer": "أهل",
+   "verse": {
+    "id": "khafaja_andalus",
+    "poet": "ابن خفاجة",
+    "poet_short": "ابن خفاجة",
+    "text": "يا أهل أندلس لله دركم * ماء وظل وأنهار وأشجار",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem12943.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "باطل",
+   "verse": {
+    "id": "labid",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "ألا كل شيء ما خلا الله باطل * وكل نعيم لا محالة زائل",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21189.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "النفس",
+   "verse": {
+    "id": "jarir_ajil",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
+    "word_index": 6,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "نار",
+   "verse": {
+    "id": "khansa_alam",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "وإن صخرا لتأتم الهداة به * كأنه علم في رأسه نار",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21079.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "قتلانا",
+   "verse": {
+    "id": "jarir_uyun",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 2,
+   "answer": "العرف",
+   "verse": {
+    "id": "hutayaa_khayr",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "من يفعل الخير لا يعدم جوازيه * لا يذهب العرف بين الله والناس",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarwal-ibn-aws"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "جرير"
+  },
+  {
+   "row": 0,
+   "col": 4,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "D",
+   "poet_short": "شوقي"
+  }
+ ],
+ "group": "mukhtarat",
+ "number": 7,
+ "title": "مختارات · 7"
+}

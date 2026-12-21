@@ -1,0 +1,197 @@
+{
+ "format": 2,
+ "id": "2026-12-23",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "الخلود",
+   "verse": {
+    "id": "gibran_nay",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "أعطني الناي وغن فالغنا سر الخلود * وأنين الناي يبقى بعد أن يفنى الوجود",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "ناقص",
+   "verse": {
+    "id": "mutanabbi_kamil",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا أتتك مذمتي من ناقص * فهي الشهادة لي بأني كامل",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote84.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "همى",
+   "verse": {
+    "id": "ibnkhatib_ghayth",
+    "poet": "لسان الدين بن الخطيب",
+    "poet_short": "ابن الخطيب",
+    "text": "جادك الغيث إذا الغيث همى * يا زمان الوصل بالأندلس",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem35702.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "النجاة",
+   "verse": {
+    "id": "abuatahiya_safina",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "ترجو النجاة ولم تسلك مسالكها * إن السفينة لا تجري على اليبس",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote197.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 4,
+   "answer": "مسرورا",
+   "verse": {
+    "id": "mutamid_id",
+    "poet": "المعتمد بن عباد",
+    "poet_short": "المعتمد",
+    "text": "فيما مضى كنت بالأعياد مسرورا * فساءك العيد في أغمات مأسورا",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem14212.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 3,
+   "answer": "صمم",
+   "verse": {
+    "id": "mutanabbi_ama",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنا الذي نظر الأعمى إلى أدبي * وأسمعت كلماتي من به صمم",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 6,
+   "answer": "أماوي",
+   "verse": {
+    "id": "hatim_tharaa",
+    "poet": "حاتم الطائي",
+    "poet_short": "حاتم",
+    "text": "أماوي ما يغني الثراء عن الفتى * إذا حشرجت نفس وضاق بها الصدر",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem245.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 6,
+   "col": 2,
+   "answer": "يصحب",
+   "verse": {
+    "id": "mutanabbi_muktarith",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "لا تلق دهرك إلا غير مكترث * ما دام يصحب فيه روحك البدن",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1081.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 6,
+   "col": 1,
+   "answer": "دياركم",
+   "verse": {
+    "id": "khafaja_janna",
+    "poet": "ابن خفاجة",
+    "poet_short": "ابن خفاجة",
+    "text": "ما جنة الخلد إلا في دياركم * ولو تخيرت هذا كنت أختار",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem12943.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "يحور",
+   "verse": {
+    "id": "labid_shihab",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "وما المرء إلا كالشهاب وضوئه * يحور رمادا بعد إذ هو ساطع",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 4,
+   "answer": "إني",
+   "verse": {
+    "id": "ibnzaydun_zahraa",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "إني ذكرتك بالزهراء مشتاقا * والأفق طلق ومرأى الأرض قد راقا",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem11858.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 2,
+   "col": 4,
+   "h": 2,
+   "w": 2,
+   "n": 5,
+   "dir": "D",
+   "poet_short": "المعتمد"
+  }
+ ],
+ "date": "2026-12-23",
+ "title": "شبكة اليوم"
+}

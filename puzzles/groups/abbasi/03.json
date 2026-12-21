@@ -1,0 +1,198 @@
+{
+ "format": 2,
+ "id": "abbasi-03",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "كاد",
+   "verse": {
+    "id": "buhturi",
+    "poet": "البحتري",
+    "poet_short": "البحتري",
+    "text": "أتاك الربيع الطلق يختال ضاحكا * من الحسن حتى كاد أن يتكلما",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem66638.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 4,
+   "answer": "الموت",
+   "verse": {
+    "id": "abufiras_qatr",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "معللتي بالوصل والموت دونه * إذا مت ظمآنا فلا نزل القطر",
+    "word_index": 2,
+    "prefix": "و",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "الشراب",
+   "verse": {
+    "id": "ibnrumi_daa",
+    "poet": "ابن الرومي",
+    "poet_short": "ابن الرومي",
+    "text": "فإن الداء أكثر ما تراه * يحول من الطعام أو الشراب",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1129.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "كبارا",
+   "verse": {
+    "id": "mutanabbi_nufus",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا كانت النفوس كبارا * تعبت في مرادها الأجسام",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10141.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 1,
+   "answer": "الليالي",
+   "verse": {
+    "id": "abutammam_tastahi",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "إذا لم تخش عاقبة الليالي * ولم تستح فافعل ما تشاء",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-tammam"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "أديم",
+   "verse": {
+    "id": "maarri_wat",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "خفف الوطء ما أظن أديم الـ * أرض إلا من هذه الأجساد",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 3,
+   "answer": "يستبد",
+   "verse": {
+    "id": "umar_ajiz",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "واستبدت مرة واحدة * إنما العاجز من لا يستبد",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "لقيتها",
+   "verse": {
+    "id": "jamil_yamut",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "يموت الهوى مني إذا ما لقيتها * ويحيا إذا فارقتها فيعود",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jamil-buthaina"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "نشر",
+   "verse": {
+    "id": "abutammam_hasud",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "وإذا أراد الله نشر فضيلة * طويت أتاح لها لسان حسود",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2259.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "امتحن",
+   "verse": {
+    "id": "abunuwas_sadiq",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "إذا امتحن الدنيا لبيب تكشفت * له عن عدو في ثياب صديق",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "يجد",
+   "verse": {
+    "id": "mutanabbi_fam",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "ومن يك ذا فم مر مريض * يجد مرا به الماء الزلالا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10117.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 0,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "A",
+   "poet_short": "المتنبي"
+  }
+ ],
+ "group": "abbasi",
+ "number": 3,
+ "title": "الأمويون والعباسيون · 3"
+}

@@ -1,0 +1,207 @@
+{
+ "format": 2,
+ "id": "mukhtarat-05",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "سيذكرني",
+   "verse": {
+    "id": "abufiras",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "سيذكرني قومي إذا جد جدهم * وفي الليلة الظلماء يفتقد البدر",
+    "word_index": 0,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "الوفاء",
+   "verse": {
+    "id": "barudi_wahid",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "وحيد من الخلان في أرض غربة * ألا كل من يبغي الوفاء وحيد",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "أسرار",
+   "verse": {
+    "id": "hafiz_asrar",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "أخفيت أسرار الفؤاد وإنما * سر الفؤاد من النواظر يسرق",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hafez-ibrahim"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 1,
+   "answer": "الأذن",
+   "verse": {
+    "id": "bashar_udhun",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "يا قوم أذني لبعض الحي عاشقة * والأذن تعشق قبل العين أحيانا",
+    "word_index": 7,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "الذنوب",
+   "verse": {
+    "id": "bashar_itab",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "إثرها",
+   "verse": {
+    "id": "kaab",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "بانت سعاد فقلبي اليوم متبول * متيم إثرها لم يفد مكبول",
+    "word_index": 7,
+    "prefix": "",
+    "source": "إسلام أونلاين (islamonline.net) https://islamonline.net/31918"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 7,
+   "col": 2,
+   "answer": "عمي",
+   "verse": {
+    "id": "zuhayr_ghad",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "وأعلم علم اليوم والأمس قبله * ولكنني عن علم ما في غد عمي",
+    "word_index": 12,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "منك",
+   "verse": {
+    "id": "jarir_ajil",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "صخر",
+   "verse": {
+    "id": "imru_mikarr",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "مكر مفر مقبل مدبر معا * كجلمود صخر حطه السيل من عل",
+    "word_index": 7,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "نعيم",
+   "verse": {
+    "id": "labid",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "ألا كل شيء ما خلا الله باطل * وكل نعيم لا محالة زائل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21189.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 2,
+   "answer": "ينكسر",
+   "verse": {
+    "id": "shabbi_layl",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "ولا بد لليل أن ينجلي * ولا بد للقيد أن ينكسر",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 8,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 11,
+   "dir": "A",
+   "poet_short": "الشابي"
+  },
+  {
+   "row": 0,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 3,
+   "dir": "A",
+   "poet_short": "حافظ"
+  }
+ ],
+ "group": "mukhtarat",
+ "number": 5,
+ "title": "مختارات · 5"
+}

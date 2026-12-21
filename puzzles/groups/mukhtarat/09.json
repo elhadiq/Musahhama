@@ -1,0 +1,182 @@
+{
+ "format": 2,
+ "id": "mukhtarat-09",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "ملامسها",
+   "verse": {
+    "id": "antara_afai",
+    "poet": "عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "إن الأفاعي وإن لانت ملامسها * عند التقلب في أنيابها العطب",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "همهم",
+   "verse": {
+    "id": "akhtal_hayat",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "والناس همهم الحياة وما أرى * طول الحياة يزيد غير خبال",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "مهابته",
+   "verse": {
+    "id": "farazdaq_yughdi",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "يغضي حياء ويغضى من مهابته * فما يكلم إلا حين يبتسم",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "الناس",
+   "verse": {
+    "id": "radi_dahr",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "وما الدهر إلا فرحة ثم ترحة * وما الناس إلا مطلق وأسير",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "الساعة",
+   "verse": {
+    "id": "husri_layl",
+    "poet": "الحصري القيرواني",
+    "poet_short": "الحصري",
+    "text": "يا ليل الصب متى غده * أقيام الساعة موعده",
+    "word_index": 7,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%8A%D8%A7-%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B5%D8%A8-%D9%85%D8%AA%D9%89-%D8%BA%D8%AF%D9%87"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "سوانا",
+   "verse": {
+    "id": "shafii_zaman",
+    "poet": "ينسب للإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "نعيب زماننا والعيب فينا * وما لزماننا عيب سوانا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24628.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 6,
+   "answer": "مناه",
+   "verse": {
+    "id": "abuatahiya_muna",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "من تمنى المنى فأغرق فيها * مات من قبل أن ينال مناه",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 3,
+   "answer": "لكل",
+   "verse": {
+    "id": "rundi",
+    "poet": "أبو البقاء الرندي",
+    "poet_short": "الرندي",
+    "text": "لكل شيء إذا ما تم نقصان * فلا يغر بطيب العيش إنسان",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote500.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "اللسان",
+   "verse": {
+    "id": "akhtal_kalam",
+    "poet": "ينسب إلى الأخطل",
+    "poet_short": "الأخطل",
+    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 2,
+   "answer": "ملومة",
+   "verse": {
+    "id": "kuthayyir_asii",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "أسيئي بنا أو أحسني لا ملومة * لدينا ولا مقلية إن تقلت",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Kuthayyir"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 8,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 10,
+   "dir": "A",
+   "poet_short": "كثير عزة"
+  }
+ ],
+ "group": "mukhtarat",
+ "number": 9,
+ "title": "مختارات · 9"
+}

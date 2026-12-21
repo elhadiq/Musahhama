@@ -1,0 +1,172 @@
+{
+ "format": 2,
+ "id": "mukhtarat-01",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "استحكمت",
+   "verse": {
+    "id": "shafii_halaqat",
+    "poet": "ينسب إلى الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ضاقت فلما استحكمت حلقاتها * فرجت وكنت أظنها لا تفرج",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote80.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "الهوى",
+   "verse": {
+    "id": "abutammam_hubb",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "نقل فؤادك حيث شئت من الهوى * ما الحب إلا للحبيب الأول",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "مصائب",
+   "verse": {
+    "id": "mutanabbi_masaib",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "بذا قضت الأيام ما بين أهلها * مصائب قوم عند قوم فوائد",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote85.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "الأيام",
+   "verse": {
+    "id": "tarafa_kanz",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "أرى العيش كنزا ناقصا كل ليلة * وما تنقص الأيام والدهر ينفد",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "تعهدها",
+   "verse": {
+    "id": "rusafi_saq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "تقوم إذا تعهدها المربي * على ساق الفضيلة مثمرات",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "كريم",
+   "verse": {
+    "id": "shawqi_tariq",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وكن في الطريق عفيف الخطا * شريف السماع كريم النظر",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 5,
+   "answer": "شعبا",
+   "verse": {
+    "id": "hafiz_umm",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "الأم مدرسة إذا أعددتها * أعددت شعبا طيب الأعراق",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10915.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 3,
+   "answer": "ترد",
+   "verse": {
+    "id": "abudhuayb_nafs",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "والنفس راغبة إذا رغبتها * فإذا ترد إلى قليل تقنع",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "تستطعه",
+   "verse": {
+    "id": "maarri",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "وإني وإن كنت الأخير زمانه * لآت بما لم تستطعه الأوائل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem101679.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الديار",
+   "verse": {
+    "id": "labid_diyar",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "عفت الديار محلها فمقامها * بمنى تأبد غولها فرجامها",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+   }
+  }
+ ],
+ "images": [],
+ "group": "mukhtarat",
+ "number": 1,
+ "title": "مختارات · 1"
+}

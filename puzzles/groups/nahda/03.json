@@ -1,0 +1,166 @@
+{
+ "format": 2,
+ "id": "nahda-03",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "نيل",
+   "verse": {
+    "id": "shawqi_ghilab",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "ينكسر",
+   "verse": {
+    "id": "shabbi_layl",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "ولا بد لليل أن ينجلي * ولا بد للقيد أن ينكسر",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 6,
+   "answer": "الجهلاء",
+   "verse": {
+    "id": "shawqi_afw",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وإذا عفوت فقادرا ومقدرا * لا يستهين بعفوك الجهلاء",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 1,
+   "answer": "الشر",
+   "verse": {
+    "id": "gibran_khayr",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "الخير في الناس مصنوع إذا جبروا * والشر في الناس لا يفنى وإن قبروا",
+    "word_index": 7,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "الأخلاق",
+   "verse": {
+    "id": "rusafi_akhlaq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "هي الأخلاق تنبت كالنبات * إذا سقيت بماء المكرمات",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "الأفول",
+   "verse": {
+    "id": "abumadi_najm",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "كل نجم إلى الأفول ولكن * آفة النجم أن يخاف الأفولا",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "شمائله",
+   "verse": {
+    "id": "barudi_sadiq",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "ليس الصديق الذي تعلو مناسبه * بل الصديق الذي تزكو شمائله",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "عليلا",
+   "verse": {
+    "id": "abumadi_shaki",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "أيهذا الشاكي وما بك داء * كيف تغدو إذا غدوت عليلا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem62667.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 9,
+   "col": 2,
+   "answer": "دقات",
+   "verse": {
+    "id": "shawqi_dhikr",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "دقات قلب المرء قائلة له * إن الحياة دقائق وثوان",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote306.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 8,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "شوقي"
+  }
+ ],
+ "group": "nahda",
+ "number": 3,
+ "title": "شعراء النهضة · 3"
+}

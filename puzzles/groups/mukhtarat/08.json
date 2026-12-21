@@ -1,0 +1,198 @@
+{
+ "format": 2,
+ "id": "mukhtarat-08",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "الأيام",
+   "verse": {
+    "id": "tarafa_kanz",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "أرى العيش كنزا ناقصا كل ليلة * وما تنقص الأيام والدهر ينفد",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "الأندلس",
+   "verse": {
+    "id": "ibnkhatib_ghayth",
+    "poet": "لسان الدين بن الخطيب",
+    "poet_short": "ابن الخطيب",
+    "text": "جادك الغيث إذا الغيث همى * يا زمان الوصل بالأندلس",
+    "word_index": 9,
+    "prefix": "ب",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem35702.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "دخل",
+   "verse": {
+    "id": "tughrai_aduw",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "أعدى عدوك أدنى من وثقت به * فحاذر الناس واصحبهم على دخل",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "أراد",
+   "verse": {
+    "id": "shabbi_shaab",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "إذا الشعب يوما أراد الحياة * فلا بد أن يستجيب القدر",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 5,
+   "answer": "الرزق",
+   "verse": {
+    "id": "shafii_rizq",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ورزقك ليس ينقصه التأني * وليس يزيد في الرزق العناء",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "الآمال",
+   "verse": {
+    "id": "tughrai_amal",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "أعلل النفس بالآمال أرقبها * ما أضيق العيش لولا فسحة الأمل",
+    "word_index": 2,
+    "prefix": "ب",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "الدهر",
+   "verse": {
+    "id": "abudhuayb_tajallud",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "وتجلدي للشامتين أريهم * أني لريب الدهر لا أتضعضع",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "تجد",
+   "verse": {
+    "id": "ibnmutazz_nar",
+    "poet": "ابن المعتز",
+    "poet_short": "ابن المعتز",
+    "text": "فالنار تأكل بعضها * إن لم تجد ما تأكله",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem26711.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "مني",
+   "verse": {
+    "id": "jamil_yamut",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "يموت الهوى مني إذا ما لقيتها * ويحيا إذا فارقتها فيعود",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jamil-buthaina"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "تستقم",
+   "verse": {
+    "id": "shawqi_salah",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "صلاح أمرك للأخلاق مرجعه * فقوم النفس بالأخلاق تستقم",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "أوعدني",
+   "verse": {
+    "id": "kaab_afw",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "أنبئت أن رسول الله أوعدني * والعفو عند رسول الله مأمول",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 7,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 10,
+   "dir": "A",
+   "poet_short": "شوقي"
+  }
+ ],
+ "group": "mukhtarat",
+ "number": 8,
+ "title": "مختارات · 8"
+}

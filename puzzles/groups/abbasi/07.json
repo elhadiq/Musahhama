@@ -1,0 +1,188 @@
+{
+ "format": 2,
+ "id": "abbasi-07",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "تسلك",
+   "verse": {
+    "id": "abuatahiya_safina",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "ترجو النجاة ولم تسلك مسالكها * إن السفينة لا تجري على اليبس",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote197.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "البطحاء",
+   "verse": {
+    "id": "farazdaq_bathaa",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "هذا الذي تعرف البطحاء وطأته * والبيت يعرفه والحل والحرم",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "أتاك",
+   "verse": {
+    "id": "buhturi",
+    "poet": "البحتري",
+    "poet_short": "البحتري",
+    "text": "أتاك الربيع الطلق يختال ضاحكا * من الحسن حتى كاد أن يتكلما",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem66638.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "شئت",
+   "verse": {
+    "id": "abutammam_hubb",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "نقل فؤادك حيث شئت من الهوى * ما الحب إلا للحبيب الأول",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "المشيب",
+   "verse": {
+    "id": "abuatahiya_shabab",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "فيا ليت الشباب يعود يوما * فأخبره بما صنع المشيب",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10339.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 1,
+   "answer": "سوانا",
+   "verse": {
+    "id": "shafii_zaman",
+    "poet": "ينسب للإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "نعيب زماننا والعيب فينا * وما لزماننا عيب سوانا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24628.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 3,
+   "answer": "العود",
+   "verse": {
+    "id": "bashar_lihaa",
+    "poet": "ينسب إلى بشار بن برد",
+    "poet_short": "بشار",
+    "text": "يعيش المرء ما استحيا بخير * ويبقى العود ما بقي اللحاء",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 3,
+   "answer": "أتاح",
+   "verse": {
+    "id": "abutammam_hasud",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "وإذا أراد الله نشر فضيلة * طويت أتاح لها لسان حسود",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2259.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "أني",
+   "verse": {
+    "id": "maarri_tajahul",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "ولما رأيت الجهل في الناس فاشيا * تجاهلت حتى ظن أني جاهل",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-almaarri"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "العناء",
+   "verse": {
+    "id": "shafii_rizq",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ورزقك ليس ينقصه التأني * وليس يزيد في الرزق العناء",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الدنيا",
+   "verse": {
+    "id": "abunuwas_sadiq",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "إذا امتحن الدنيا لبيب تكشفت * له عن عدو في ثياب صديق",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+   }
+  }
+ ],
+ "images": [],
+ "group": "abbasi",
+ "number": 7,
+ "title": "الأمويون والعباسيون · 7"
+}

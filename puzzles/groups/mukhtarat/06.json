@@ -1,0 +1,223 @@
+{
+ "format": 2,
+ "id": "mukhtarat-06",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "لكل",
+   "verse": {
+    "id": "khansa_shams",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "يذكرني طلوع الشمس صخرا * وأذكره لكل غروب شمس",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1151.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "بقي",
+   "verse": {
+    "id": "bashar_lihaa",
+    "poet": "ينسب إلى بشار بن برد",
+    "poet_short": "بشار",
+    "text": "يعيش المرء ما استحيا بخير * ويبقى العود ما بقي اللحاء",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "الحرب",
+   "verse": {
+    "id": "imru_harb",
+    "poet": "ينسب إلى امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "الحرب أول ما تكون فتية * تسعى بزينتها لكل جهول",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "الليل",
+   "verse": {
+    "id": "nabigha_layl",
+    "poet": "النابغة الذبياني",
+    "poet_short": "النابغة",
+    "text": "فإنك كالليل الذي هو مدركي * وإن خلت أن المنتأى عنك واسع",
+    "word_index": 1,
+    "prefix": "ك",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1983.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 5,
+   "answer": "ذنوبي",
+   "verse": {
+    "id": "abunuwas_afw",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "يا رب إن عظمت ذنوبي كثرة * فلقد علمت بأن عفوك أعظم",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote611.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 2,
+   "answer": "الأذى",
+   "verse": {
+    "id": "shanfara_manan",
+    "poet": "الشنفرى",
+    "poet_short": "الشنفرى",
+    "text": "وفي الأرض منأى للكريم عن الأذى * وفيها لمن خاف القلى متعزل",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1219.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "الدخول",
+   "verse": {
+    "id": "imru_qifa",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "قفا نبك من ذكرى حبيب ومنزل * بسقط اللوى بين الدخول فحومل",
+    "word_index": 10,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 1,
+   "answer": "أعل",
+   "verse": {
+    "id": "radi_tabib",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "وبي شوق إليك أعل قلبي * وما لي غير قربك من طبيب",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 3,
+   "answer": "طلق",
+   "verse": {
+    "id": "ibnzaydun_zahraa",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "إني ذكرتك بالزهراء مشتاقا * والأفق طلق ومرأى الأرض قد راقا",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem11858.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "باك",
+   "verse": {
+    "id": "maarri_mujdin",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "غير مجد في ملتي واعتقادي * نوح باك ولا ترنم شاد",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "الطبيب",
+   "verse": {
+    "id": "antara_tabib",
+    "poet": "عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "ولو عرف الطبيب دواء داء * يرد الموت ما قاسى النزاعا",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 3,
+   "answer": "قبرك",
+   "verse": {
+    "id": "jarir_hayaa",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 3,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 6,
+   "dir": "A",
+   "poet_short": "الشنفرى"
+  },
+  {
+   "row": 1,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 3,
+   "dir": "A",
+   "poet_short": "امرؤ القيس"
+  }
+ ],
+ "group": "mukhtarat",
+ "number": 6,
+ "title": "مختارات · 6"
+}

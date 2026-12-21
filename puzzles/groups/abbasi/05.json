@@ -1,0 +1,191 @@
+{
+ "format": 2,
+ "id": "abbasi-05",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "لأول",
+   "verse": {
+    "id": "abutammam_manzil",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "كم منزل في الأرض يألفه الفتى * وحنينه أبدا لأول منزل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 4,
+   "answer": "سيذكرني",
+   "verse": {
+    "id": "abufiras",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "سيذكرني قومي إذا جد جدهم * وفي الليلة الظلماء يفتقد البدر",
+    "word_index": 0,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "نوح",
+   "verse": {
+    "id": "maarri_mujdin",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "غير مجد في ملتي واعتقادي * نوح باك ولا ترنم شاد",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "اللسان",
+   "verse": {
+    "id": "akhtal_kalam",
+    "poet": "ينسب إلى الأخطل",
+    "poet_short": "الأخطل",
+    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 1,
+   "answer": "أرقبها",
+   "verse": {
+    "id": "tughrai_amal",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "أعلل النفس بالآمال أرقبها * ما أضيق العيش لولا فسحة الأمل",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 1,
+   "answer": "البكا",
+   "verse": {
+    "id": "kuthayyir_buka",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "وما كنت أدري قبل عزة ما البكا * ولا موجعات القلب حتى تولت",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote111.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 6,
+   "answer": "النار",
+   "verse": {
+    "id": "ibnmutazz_nar",
+    "poet": "ابن المعتز",
+    "poet_short": "ابن المعتز",
+    "text": "فالنار تأكل بعضها * إن لم تجد ما تأكله",
+    "word_index": 0,
+    "prefix": "ف",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem26711.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 6,
+   "col": 4,
+   "answer": "نقل",
+   "verse": {
+    "id": "abutammam_hubb",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "نقل فؤادك حيث شئت من الهوى * ما الحب إلا للحبيب الأول",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "بأني",
+   "verse": {
+    "id": "mutanabbi_kamil",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا أتتك مذمتي من ناقص * فهي الشهادة لي بأني كامل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote84.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الأخير",
+   "verse": {
+    "id": "maarri",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "وإني وإن كنت الأخير زمانه * لآت بما لم تستطعه الأوائل",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem101679.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 2,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "أبو تمام"
+  },
+  {
+   "row": 2,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 5,
+   "dir": "D",
+   "poet_short": "الطغرائي"
+  }
+ ],
+ "group": "abbasi",
+ "number": 5,
+ "title": "الأمويون والعباسيون · 5"
+}

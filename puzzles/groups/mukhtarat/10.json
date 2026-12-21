@@ -1,0 +1,198 @@
+{
+ "format": 2,
+ "id": "mukhtarat-10",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "أتاح",
+   "verse": {
+    "id": "abutammam_hasud",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "وإذا أراد الله نشر فضيلة * طويت أتاح لها لسان حسود",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2259.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "الحياة",
+   "verse": {
+    "id": "zuhayr",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "سئمت تكاليف الحياة ومن يعش * ثمانين حولا لا أبا لك يسأم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25065.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "الأخلاق",
+   "verse": {
+    "id": "rusafi_akhlaq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "هي الأخلاق تنبت كالنبات * إذا سقيت بماء المكرمات",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "الأيام",
+   "verse": {
+    "id": "tarafa",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "ستبدي لك الأيام ما كنت جاهلا * ويأتيك بالأخبار من لم تزود",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem20973.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "الحسام",
+   "verse": {
+    "id": "tarafa_qurba",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "وظلم ذوي القربى أشد مضاضة * على المرء من وقع الحسام المهند",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "كامل",
+   "verse": {
+    "id": "mutanabbi_kamil",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا أتتك مذمتي من ناقص * فهي الشهادة لي بأني كامل",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote84.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 6,
+   "col": 1,
+   "answer": "يضرس",
+   "verse": {
+    "id": "zuhayr_yusani",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "ومن لا يصانع في أمور كثيرة * يضرس بأنياب ويوطأ بمنسم",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25065.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "حكم",
+   "verse": {
+    "id": "shafii",
+    "poet": "ينسب للإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "دع الأيام تفعل ما تشاء * وطب نفسا إذا حكم القضاء",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24737.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "آفة",
+   "verse": {
+    "id": "abumadi_najm",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "كل نجم إلى الأفول ولكن * آفة النجم أن يخاف الأفولا",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 4,
+   "answer": "حقا",
+   "verse": {
+    "id": "ibnzurayq_adhl",
+    "poet": "ابن زريق البغدادي",
+    "poet_short": "ابن زريق",
+    "text": "لا تعذليه فإن العذل يولعه * قد قلت حقا ولكن ليس يسمعه",
+    "word_index": 8,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D8%B4%D8%B9%D8%B1-%D8%A7%D8%A8%D9%86-%D8%B2%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B0%D9%84%D9%8A%D9%87/"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "سلامته",
+   "verse": {
+    "id": "kaab_hadba",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "كل ابن أنثى وإن طالت سلامته * يوما على آلة حدباء محمول",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 7,
+   "col": 2,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "ابن زريق"
+  }
+ ],
+ "group": "mukhtarat",
+ "number": 10,
+ "title": "مختارات · 10"
+}

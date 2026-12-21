@@ -1,0 +1,197 @@
+{
+ "format": 2,
+ "id": "2026-12-30",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "أقاتل",
+   "verse": {
+    "id": "antara_jabbar",
+    "poet": "ينسب إلى عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "أقاتل كل جبار عنيد * ويقتلني الفراق بلا قتال",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 4,
+   "answer": "يظن",
+   "verse": {
+    "id": "abumadi_ib",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "بؤس",
+   "verse": {
+    "id": "shafii_huzn",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ولا حزن يدوم ولا سرور * ولا بؤس عليك ولا رخاء",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "بأنياب",
+   "verse": {
+    "id": "zuhayr_yusani",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "ومن لا يصانع في أمور كثيرة * يضرس بأنياب ويوطأ بمنسم",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25065.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 5,
+   "answer": "أجارتنا",
+   "verse": {
+    "id": "imru_jaratana",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "أجارتنا إن الخطوب تنوب * وإني مقيم ما أقام عسيب",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 2,
+   "answer": "الناس",
+   "verse": {
+    "id": "hutayaa_khayr",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "من يفعل الخير لا يعدم جوازيه * لا يذهب العرف بين الله والناس",
+    "word_index": 12,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarwal-ibn-aws"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 1,
+   "answer": "الأذى",
+   "verse": {
+    "id": "shanfara_manan",
+    "poet": "الشنفرى",
+    "poet_short": "الشنفرى",
+    "text": "وفي الأرض منأى للكريم عن الأذى * وفيها لمن خاف القلى متعزل",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1219.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 5,
+   "col": 3,
+   "answer": "غولها",
+   "verse": {
+    "id": "labid_diyar",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "عفت الديار محلها فمقامها * بمنى تأبد غولها فرجامها",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "الغواص",
+   "verse": {
+    "id": "hafiz_bahr",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "أنا البحر في أحشائه الدر كامن * فهل سألوا الغواص عن صدفاتي",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10924.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "أعلمت",
+   "verse": {
+    "id": "shawqi_yabni",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "أعلمت أشرف أو أجل من الذي * يبني وينشئ أنفسا وعقولا",
+    "word_index": 0,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/qm-llmalm-wfh-altbjyla-jmwj9lc6"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 3,
+   "answer": "أنام",
+   "verse": {
+    "id": "mutanabbi_jufun",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنام ملء جفوني عن شواردها * ويسهر الخلق جراها ويختصم",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote272.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 2,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 6,
+   "dir": "A",
+   "poet_short": "الحطيئة"
+  }
+ ],
+ "date": "2026-12-30",
+ "title": "شبكة اليوم"
+}

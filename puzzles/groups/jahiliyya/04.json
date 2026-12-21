@@ -1,0 +1,182 @@
+{
+ "format": 2,
+ "id": "jahiliyya-04",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 4,
+   "answer": "علم",
+   "verse": {
+    "id": "khansa_alam",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "وإن صخرا لتأتم الهداة به * كأنه علم في رأسه نار",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21079.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "الركب",
+   "verse": {
+    "id": "asha_hurayra",
+    "poet": "الأعشى",
+    "poet_short": "الأعشى",
+    "text": "ودع هريرة إن الركب مرتحل * وهل تطيق وداعا أيها الرجل",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21969.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "العلا",
+   "verse": {
+    "id": "antara_hiqd",
+    "poet": "ينسب لعنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "لا يحمل الحقد من تعلو به الرتب * ولا ينال العلا من طبعه الغضب",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem126.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 1,
+   "answer": "أجارتنا",
+   "verse": {
+    "id": "imru_jaratana",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "أجارتنا إن الخطوب تنوب * وإني مقيم ما أقام عسيب",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "الأهلون",
+   "verse": {
+    "id": "labid_wadia",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "وما المال والأهلون إلا وديعة * ولا بد يوما أن ترد الودائع",
+    "word_index": 2,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "أمور",
+   "verse": {
+    "id": "zuhayr_yusani",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "ومن لا يصانع في أمور كثيرة * يضرس بأنياب ويوطأ بمنسم",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25065.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 5,
+   "answer": "النفس",
+   "verse": {
+    "id": "abudhuayb_nafs",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "والنفس راغبة إذا رغبتها * فإذا ترد إلى قليل تقنع",
+    "word_index": 0,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "الإياب",
+   "verse": {
+    "id": "imru_iyab",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "وقد طوفت في الآفاق حتى * رضيت من الغنيمة بالإياب",
+    "word_index": 9,
+    "prefix": "ب",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-imru-alqays"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 3,
+   "answer": "لانت",
+   "verse": {
+    "id": "antara_afai",
+    "poet": "عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "إن الأفاعي وإن لانت ملامسها * عند التقلب في أنيابها العطب",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الناس",
+   "verse": {
+    "id": "zuhayr_khaliqa",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "ومهما تكن عند امرئ من خليقة * وإن خالها تخفى على الناس تعلم",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-zuhair-bin-abi-salma"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 0,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 3,
+   "dir": "A",
+   "poet_short": "عنترة"
+  }
+ ],
+ "group": "jahiliyya",
+ "number": 4,
+ "title": "شعراء الجاهلية · 4"
+}

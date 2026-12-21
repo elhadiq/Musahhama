@@ -1,0 +1,213 @@
+{
+ "format": 2,
+ "id": "2026-12-25",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "للمكان",
+   "verse": {
+    "id": "abutammam_sayl",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "لا تنكري عطل الكريم من الغنى * فالسيل حرب للمكان العالي",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30376.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 4,
+   "answer": "ترس",
+   "verse": {
+    "id": "afwah_bayt",
+    "poet": "الأفوه الأودي",
+    "poet_short": "الأفوه",
+    "text": "والبيت لا يبتنى إلا له عمد * ولا عماد إذا لم ترس أوتاد",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alavoh-audi"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "لله",
+   "verse": {
+    "id": "khafaja_andalus",
+    "poet": "ابن خفاجة",
+    "poet_short": "ابن خفاجة",
+    "text": "يا أهل أندلس لله دركم * ماء وظل وأنهار وأشجار",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem12943.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 3,
+   "answer": "قتال",
+   "verse": {
+    "id": "antara_jabbar",
+    "poet": "ينسب إلى عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "أقاتل كل جبار عنيد * ويقتلني الفراق بلا قتال",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "الناس",
+   "verse": {
+    "id": "afwah_fawda",
+    "poet": "الأفوه الأودي",
+    "poet_short": "الأفوه",
+    "text": "لا يصلح الناس فوضى لا سراة لهم * ولا سراة إذا جهالهم سادوا",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alavoh-audi"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 3,
+   "col": 5,
+   "answer": "بؤس",
+   "verse": {
+    "id": "shafii_huzn",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "ولا حزن يدوم ولا سرور * ولا بؤس عليك ولا رخاء",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote86.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "مناسبه",
+   "verse": {
+    "id": "barudi_sadiq",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "ليس الصديق الذي تعلو مناسبه * بل الصديق الذي تزكو شمائله",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "النفس",
+   "verse": {
+    "id": "radi_nafs",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "النفس أدنى عدو أنت حاذره * والقلب أعظم ما يبلى به الرجل",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 6,
+   "col": 6,
+   "answer": "غدوت",
+   "verse": {
+    "id": "abumadi_shaki",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "أيهذا الشاكي وما بك داء * كيف تغدو إذا غدوت عليلا",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem62667.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "تخش",
+   "verse": {
+    "id": "abutammam_tastahi",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "إذا لم تخش عاقبة الليالي * ولم تستح فافعل ما تشاء",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-tammam"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "يستبد",
+   "verse": {
+    "id": "umar_ajiz",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "واستبدت مرة واحدة * إنما العاجز من لا يستبد",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 2,
+   "answer": "تكشفت",
+   "verse": {
+    "id": "abunuwas_sadiq",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "إذا امتحن الدنيا لبيب تكشفت * له عن عدو في ثياب صديق",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64459.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 8,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 12,
+   "dir": "A",
+   "poet_short": "أبو نواس"
+  }
+ ],
+ "date": "2026-12-25",
+ "title": "شبكة اليوم"
+}

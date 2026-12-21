@@ -1,0 +1,182 @@
+{
+ "format": 2,
+ "id": "abbasi-01",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "حين",
+   "verse": {
+    "id": "farazdaq_yughdi",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "يغضي حياء ويغضى من مهابته * فما يكلم إلا حين يبتسم",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "بحب",
+   "verse": {
+    "id": "jarir_ajil",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 4,
+   "answer": "مستفاد",
+   "verse": {
+    "id": "ibnrumi_aduw",
+    "poet": "ابن الرومي",
+    "poet_short": "ابن الرومي",
+    "text": "عدوك من صديقك مستفاد * فلا تستكثرن من الصحاب",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1129.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 1,
+   "answer": "الأمل",
+   "verse": {
+    "id": "tughrai_amal",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "أعلل النفس بالآمال أرقبها * ما أضيق العيش لولا فسحة الأمل",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "السفينة",
+   "verse": {
+    "id": "abuatahiya_safina",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "ترجو النجاة ولم تسلك مسالكها * إن السفينة لا تجري على اليبس",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote197.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "أنفسنا",
+   "verse": {
+    "id": "umar_hind",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "ليت هندا أنجزتنا ما تعد * وشفت أنفسنا مما تجد",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "النفوس",
+   "verse": {
+    "id": "mutanabbi_nufus",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا كانت النفوس كبارا * تعبت في مرادها الأجسام",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10141.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 3,
+   "answer": "أعل",
+   "verse": {
+    "id": "radi_tabib",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "وبي شوق إليك أعل قلبي * وما لي غير قربك من طبيب",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alsharif-alradi"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "لعادني",
+   "verse": {
+    "id": "jarir_hayaa",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الليلة",
+   "verse": {
+    "id": "abufiras",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "سيذكرني قومي إذا جد جدهم * وفي الليلة الظلماء يفتقد البدر",
+    "word_index": 7,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 1,
+   "col": 5,
+   "h": 2,
+   "w": 2,
+   "n": 5,
+   "dir": "D",
+   "poet_short": "أبو العتاهية"
+  }
+ ],
+ "group": "abbasi",
+ "number": 1,
+ "title": "الأمويون والعباسيون · 1"
+}

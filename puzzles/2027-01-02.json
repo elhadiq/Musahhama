@@ -1,0 +1,197 @@
+{
+ "format": 2,
+ "id": "2027-01-02",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "نظر",
+   "verse": {
+    "id": "mutanabbi_ama",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنا الذي نظر الأعمى إلى أدبي * وأسمعت كلماتي من به صمم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "آلة",
+   "verse": {
+    "id": "kaab_hadba",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "كل ابن أنثى وإن طالت سلامته * يوما على آلة حدباء محمول",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "نفسا",
+   "verse": {
+    "id": "ibnhani_amani",
+    "poet": "ابن هانئ الأندلسي",
+    "poet_short": "ابن هانئ",
+    "text": "وما غر نفسا سوى نفسها * وعمر الفتى من أماني الفتى",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem69106.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 1,
+   "answer": "المختلس",
+   "verse": {
+    "id": "ibnkhatib_hulm",
+    "poet": "لسان الدين بن الخطيب",
+    "poet_short": "ابن الخطيب",
+    "text": "لم يكن وصلك إلا حلما * في الكرى أو خلسة المختلس",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem35702.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "قرينه",
+   "verse": {
+    "id": "tarafa_qarin",
+    "poet": "ينسب إلى طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "عن المرء لا تسأل وسل عن قرينه * فكل قرين بالمقارن يقتدي",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote2105.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "الأفاعي",
+   "verse": {
+    "id": "antara_afai",
+    "poet": "عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "إن الأفاعي وإن لانت ملامسها * عند التقلب في أنيابها العطب",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "أرقبها",
+   "verse": {
+    "id": "tughrai_amal",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "أعلل النفس بالآمال أرقبها * ما أضيق العيش لولا فسحة الأمل",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 3,
+   "answer": "يوما",
+   "verse": {
+    "id": "labid_wadia",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "وما المال والأهلون إلا وديعة * ولا بد يوما أن ترد الودائع",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "دام",
+   "verse": {
+    "id": "mutanabbi_muktarith",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "لا تلق دهرك إلا غير مكترث * ما دام يصحب فيه روحك البدن",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1081.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "تعهدها",
+   "verse": {
+    "id": "rusafi_saq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "تقوم إذا تعهدها المربي * على ساق الفضيلة مثمرات",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 3,
+   "answer": "تمنى",
+   "verse": {
+    "id": "abuatahiya_muna",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "من تمنى المنى فأغرق فيها * مات من قبل أن ينال مناه",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abu-alatahyah"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 0,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 3,
+   "dir": "A",
+   "poet_short": "ابن هانئ"
+  }
+ ],
+ "date": "2027-01-02",
+ "title": "شبكة اليوم"
+}

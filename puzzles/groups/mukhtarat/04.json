@@ -1,0 +1,198 @@
+{
+ "format": 2,
+ "id": "mukhtarat-04",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "أوعيت",
+   "verse": {
+    "id": "tarafa_khayr",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "الخير خير وإن طال الزمان به * والشر أخبث ما أوعيت من زاد",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "لأول",
+   "verse": {
+    "id": "abutammam_manzil",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "كم منزل في الأرض يألفه الفتى * وحنينه أبدا لأول منزل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "قائلة",
+   "verse": {
+    "id": "shawqi_dhikr",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "دقات قلب المرء قائلة له * إن الحياة دقائق وثوان",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote306.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 1,
+   "answer": "الشمس",
+   "verse": {
+    "id": "khansa_shams",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "يذكرني طلوع الشمس صخرا * وأذكره لكل غروب شمس",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1151.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "العيون",
+   "verse": {
+    "id": "jarir_uyun",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "شئت",
+   "verse": {
+    "id": "abutammam_hubb",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "نقل فؤادك حيث شئت من الهوى * ما الحب إلا للحبيب الأول",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem30140.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 4,
+   "answer": "جميل",
+   "verse": {
+    "id": "samawal",
+    "poet": "السموأل",
+    "poet_short": "السموأل",
+    "text": "إذا المرء لم يدنس من اللؤم عرضه * فكل رداء يرتديه جميل",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 6,
+   "col": 6,
+   "answer": "مهند",
+   "verse": {
+    "id": "kaab_sayf",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "إن الرسول لسيف يستضاء به * مهند من سيوف الله مسلول",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 2,
+   "answer": "ليل",
+   "verse": {
+    "id": "husri_layl",
+    "poet": "الحصري القيرواني",
+    "poet_short": "الحصري",
+    "text": "يا ليل الصب متى غده * أقيام الساعة موعده",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%8A%D8%A7-%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B5%D8%A8-%D9%85%D8%AA%D9%89-%D8%BA%D8%AF%D9%87"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "سلامته",
+   "verse": {
+    "id": "kaab_hadba",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "كل ابن أنثى وإن طالت سلامته * يوما على آلة حدباء محمول",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "البلاد",
+   "verse": {
+    "id": "buhturi_afaq",
+    "poet": "البحتري",
+    "poet_short": "البحتري",
+    "text": "وأحب آفاق البلاد إلى الفتى * أرض ينال بها كريم المطلب",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote172.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 0,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 3,
+   "dir": "A",
+   "poet_short": "شوقي"
+  }
+ ],
+ "group": "mukhtarat",
+ "number": 4,
+ "title": "مختارات · 4"
+}

@@ -1,0 +1,206 @@
+{
+ "format": 2,
+ "id": "2027-01-03",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 2,
+   "answer": "الدمع",
+   "verse": {
+    "id": "abufiras_asi",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "أراك عصي الدمع شيمتك الصبر * أما للهوى نهي عليك ولا أمر",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "الحياء",
+   "verse": {
+    "id": "jarir_hayaa",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 4,
+   "answer": "الرتب",
+   "verse": {
+    "id": "antara_hiqd",
+    "poet": "ينسب لعنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "لا يحمل الحقد من تعلو به الرتب * ولا ينال العلا من طبعه الغضب",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem126.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 1,
+   "answer": "العاجل",
+   "verse": {
+    "id": "jarir_ajil",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 5,
+   "col": 1,
+   "answer": "مكبول",
+   "verse": {
+    "id": "kaab",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "بانت سعاد فقلبي اليوم متبول * متيم إثرها لم يفد مكبول",
+    "word_index": 10,
+    "prefix": "",
+    "source": "إسلام أونلاين (islamonline.net) https://islamonline.net/31918"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "معاتبا",
+   "verse": {
+    "id": "bashar_itab",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 7,
+   "col": 3,
+   "answer": "دخل",
+   "verse": {
+    "id": "tughrai_aduw",
+    "poet": "الطغرائي",
+    "poet_short": "الطغرائي",
+    "text": "أعدى عدوك أدنى من وثقت به * فحاذر الناس واصحبهم على دخل",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Al-Tughrai"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "خاف",
+   "verse": {
+    "id": "shanfara_manan",
+    "poet": "الشنفرى",
+    "poet_short": "الشنفرى",
+    "text": "وفي الأرض منأى للكريم عن الأذى * وفيها لمن خاف القلى متعزل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1219.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "بعد",
+   "verse": {
+    "id": "labid_shihab",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "وما المرء إلا كالشهاب وضوئه * يحور رمادا بعد إذ هو ساطع",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 3,
+   "answer": "خبال",
+   "verse": {
+    "id": "akhtal_hayat",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "والناس همهم الحياة وما أرى * طول الحياة يزيد غير خبال",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "ليل",
+   "verse": {
+    "id": "husri_layl",
+    "poet": "الحصري القيرواني",
+    "poet_short": "الحصري",
+    "text": "يا ليل الصب متى غده * أقيام الساعة موعده",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%8A%D8%A7-%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B5%D8%A8-%D9%85%D8%AA%D9%89-%D8%BA%D8%AF%D9%87"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 3,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 5,
+   "dir": "D",
+   "poet_short": "كعب"
+  },
+  {
+   "row": 0,
+   "col": 4,
+   "h": 2,
+   "w": 2,
+   "n": 3,
+   "dir": "D",
+   "poet_short": "عنترة"
+  }
+ ],
+ "date": "2027-01-03",
+ "title": "شبكة اليوم"
+}

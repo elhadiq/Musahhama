@@ -1,0 +1,188 @@
+{
+ "format": 2,
+ "id": "nahda-06",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "أبد",
+   "verse": {
+    "id": "shabbi_jibal",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "ومن لا يحب صعود الجبال * يعش أبد الدهر بين الحفر",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "شاك",
+   "verse": {
+    "id": "mutran_bahr",
+    "poet": "خليل مطران",
+    "poet_short": "مطران",
+    "text": "شاك إلى البحر اضطراب خواطري * فيجيبني برياحه الهوجاء",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem631.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "يظن",
+   "verse": {
+    "id": "abumadi_ib",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "هو عبء على الحياة ثقيل * من يظن الحياة عبئا ثقيلا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "الشاكي",
+   "verse": {
+    "id": "abumadi_shaki",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "أيهذا الشاكي وما بك داء * كيف تغدو إذا غدوت عليلا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem62667.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "الفضيلة",
+   "verse": {
+    "id": "rusafi_saq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "تقوم إذا تعهدها المربي * على ساق الفضيلة مثمرات",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "كامن",
+   "verse": {
+    "id": "hafiz_bahr",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "أنا البحر في أحشائه الدر كامن * فهل سألوا الغواص عن صدفاتي",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10924.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 1,
+   "answer": "الندى",
+   "verse": {
+    "id": "abumadi_shawk",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "وترى الشوك في الورود وتعمى * أن ترى فوقها الندى إكليلا",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "الوفاء",
+   "verse": {
+    "id": "barudi_wahid",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "وحيد من الخلان في أرض غربة * ألا كل من يبغي الوفاء وحيد",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "دون",
+   "verse": {
+    "id": "shawqi_aqida",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "قف دون رأيك في الحياة مجاهدا * إن الحياة عقيدة وجهاد",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "نفسي",
+   "verse": {
+    "id": "shawqi_watan",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وطني لو شغلت بالخلد عنه * نازعتني إليه في الخلد نفسي",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63713.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "يستهين",
+   "verse": {
+    "id": "shawqi_afw",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وإذا عفوت فقادرا ومقدرا * لا يستهين بعفوك الجهلاء",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  }
+ ],
+ "images": [],
+ "group": "nahda",
+ "number": 6,
+ "title": "شعراء النهضة · 6"
+}

@@ -1,0 +1,182 @@
+{
+ "format": 2,
+ "id": "abbasi-08",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "معللتي",
+   "verse": {
+    "id": "abufiras_qatr",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "معللتي بالوصل والموت دونه * إذا مت ظمآنا فلا نزل القطر",
+    "word_index": 0,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 3,
+   "answer": "المتأني",
+   "verse": {
+    "id": "qatami_mutaanni",
+    "poet": "القطامي التغلبي",
+    "poet_short": "القطامي",
+    "text": "قد يدرك المتأني بعض حاجته * وقد يكون مع المستعجل الزلل",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem87546.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "المطايا",
+   "verse": {
+    "id": "jarir_mataya",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "ألستم خير من ركب المطايا * وأندى العالمين بطون راح",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "مرادها",
+   "verse": {
+    "id": "mutanabbi_nufus",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "وإذا كانت النفوس كبارا * تعبت في مرادها الأجسام",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10141.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "لآمل",
+   "verse": {
+    "id": "jarir_ajil",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 5,
+   "col": 1,
+   "answer": "تلاقيا",
+   "verse": {
+    "id": "majnun_shatitayn",
+    "poet": "قيس بن الملوح",
+    "poet_short": "مجنون ليلى",
+    "text": "وقد يجمع الله الشتيتين بعد ما * يظنان كل الظن ألا تلاقيا",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote89.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 7,
+   "col": 2,
+   "answer": "بنا",
+   "verse": {
+    "id": "kuthayyir_asii",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "أسيئي بنا أو أحسني لا ملومة * لدينا ولا مقلية إن تقلت",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Kuthayyir"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "نظر",
+   "verse": {
+    "id": "mutanabbi_ama",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنا الذي نظر الأعمى إلى أدبي * وأسمعت كلماتي من به صمم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "بيننا",
+   "verse": {
+    "id": "abufiras_sadr",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "ونحن أناس لا توسط بيننا * لنا الصدر دون العالمين أو القبر",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 2,
+   "answer": "الرمح",
+   "verse": {
+    "id": "mutanabbi_khayl",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "الخيل والليل والبيداء تعرفني * والسيف والرمح والقرطاس والقلم",
+    "word_index": 6,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 8,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 10,
+   "dir": "A",
+   "poet_short": "المتنبي"
+  }
+ ],
+ "group": "abbasi",
+ "number": 8,
+ "title": "الأمويون والعباسيون · 8"
+}

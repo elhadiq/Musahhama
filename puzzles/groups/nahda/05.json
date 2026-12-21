@@ -1,0 +1,182 @@
+{
+ "format": 2,
+ "id": "nahda-05",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 1,
+   "answer": "الذي",
+   "verse": {
+    "id": "abumadi_jamal",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "والذي نفسه بغير جمال * لا يرى في الوجود شيئا جميلا",
+    "word_index": 0,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 4,
+   "answer": "عفيف",
+   "verse": {
+    "id": "shawqi_tariq",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وكن في الطريق عفيف الخطا * شريف السماع كريم النظر",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "محمودة",
+   "verse": {
+    "id": "hafiz_khaliqa",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "فإذا رزقت خليقة محمودة * فقد اصطفاك مقسم الأرزاق",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hafez-ibrahim"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 1,
+   "answer": "المعلم",
+   "verse": {
+    "id": "shawqi_muallim",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "قم للمعلم وفه التبجيلا * كاد المعلم أن يكون رسولا",
+    "word_index": 6,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/qm-llmalm-wfh-altbjyla-jmwj9lc6"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 3,
+   "answer": "الحياة",
+   "verse": {
+    "id": "shawqi_dhikr",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "دقات قلب المرء قائلة له * إن الحياة دقائق وثوان",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote306.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 1,
+   "answer": "يخاف",
+   "verse": {
+    "id": "abumadi_najm",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "كل نجم إلى الأفول ولكن * آفة النجم أن يخاف الأفولا",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-elia-abu-madi"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 1,
+   "answer": "الشر",
+   "verse": {
+    "id": "gibran_khayr",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "الخير في الناس مصنوع إذا جبروا * والشر في الناس لا يفنى وإن قبروا",
+    "word_index": 7,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 6,
+   "col": 5,
+   "answer": "أعلم",
+   "verse": {
+    "id": "abumadi_jiit",
+    "poet": "إيليا أبو ماضي",
+    "poet_short": "أبو ماضي",
+    "text": "جئت لا أعلم من أين ولكني أتيت * ولقد أبصرت قدامي طريقا فمشيت",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem8766.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 6,
+   "col": 1,
+   "answer": "الحياة",
+   "verse": {
+    "id": "shabbi_shaab",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "إذا الشعب يوما أراد الحياة * فلا بد أن يستجيب القدر",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38947.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "شمائله",
+   "verse": {
+    "id": "barudi_sadiq",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "ليس الصديق الذي تعلو مناسبه * بل الصديق الذي تزكو شمائله",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 2,
+   "col": 2,
+   "h": 2,
+   "w": 2,
+   "n": 5,
+   "dir": "D",
+   "poet_short": "شوقي"
+  }
+ ],
+ "group": "nahda",
+ "number": 5,
+ "title": "شعراء النهضة · 5"
+}
