@@ -1,0 +1,273 @@
+{
+ "format": 2,
+ "id": "hikma-05",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "لحادثة",
+   "verse": {
+    "id": "bahaa_tajza",
+    "poet": "البهاء زهير",
+    "poet_short": "البهاء زهير",
+    "text": "فلا تجزع لحادثة الليالي * وقل لي إن جزعت فما عساكا",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Baha-Aldin-Zuhair",
+    "text_v": "فَلا تَجزَع لِحادِثَةِ اللَيالي * وَقُل لي إِن جَزِعتَ فَما عَساكا"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "التمني",
+   "verse": {
+    "id": "shawqi_ghilab",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وما نيل المطالب بالتمني * ولكن تؤخذ الدنيا غلابا",
+    "word_index": 3,
+    "prefix": "ب",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63783.html",
+    "text_v": "وَما نَيلُ المَطالِبِ بِالتَمَنّي * وَلَكِن تُؤخَذُ الدُنيا غِلابا"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "راغبة",
+   "verse": {
+    "id": "abudhuayb_nafs",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "والنفس راغبة إذا رغبتها * فإذا ترد إلى قليل تقنع",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "نيوب",
+   "verse": {
+    "id": "mutanabbi_layth",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "إذا رأيت نيوب الليث بارزة * فلا تظنن أن الليث يبتسم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html",
+    "text_v": "إذا رأيتَ نيوبَ الليث بارزةً * فَلا تَظُنَّنَّ أنَّ اللَيثَ يبتَسِمُ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "أهل",
+   "verse": {
+    "id": "mutanabbi_azm",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "على قدر أهل العزم تأتي العزائم * وتأتي على قدر الكرام المكارم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1033.html",
+    "text_v": "عَلى قَدرِ أَهلِ العَزمِ تَأتي العَزائِمُ * وَتَأتي عَلى قَدرِ الكِرامِ المَكارِمُ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "الأخلاق",
+   "verse": {
+    "id": "shawqi_akhlaq",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وإنما الأمم الأخلاق ما بقيت * فإن همو ذهبت أخلاقهم ذهبوا",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem7890.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "الله",
+   "verse": {
+    "id": "athar_kitab",
+    "poet": "في الأثر",
+    "poet_short": "في الأثر",
+    "text": "تعلم العلم واقرأ تحز فخار النبوة * فالله قال ليحيى خذ الكتاب بقوة",
+    "word_index": 7,
+    "prefix": "ف",
+    "source": "يرد في المواقع دون نسبة (قال الشاعر)، ولم يُعثر على قائله "
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 4,
+   "answer": "مرا",
+   "verse": {
+    "id": "mutanabbi_fam",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "ومن يك ذا فم مر مريض * يجد مرا به الماء الزلالا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10117.html",
+    "text_v": "وَمَن يَكُ ذا فَمٍ مُرٍّ مَريضٍ * يَجِد مُرّاً بِهِ الماءَ الزُلالا"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 4,
+   "answer": "حصل",
+   "verse": {
+    "id": "wardi_asl",
+    "poet": "ابن الوردي",
+    "poet_short": "ابن الوردي",
+    "text": "لا تقل أصلي وفصلي أبدا * إنما أصل الفتى ما قد حصل",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem28334.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 4,
+   "answer": "جعل",
+   "verse": {
+    "id": "akhtal_kalam",
+    "poet": "ينسب إلى الأخطل",
+    "poet_short": "الأخطل",
+    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal",
+    "text_v": "إِنَّ الكَلَامَ لَفِي الفُؤَادِ وَإنَّما * جُعِلَ اللِّسَانُ عَلَى الفُؤَادِ دَلِيلَا"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "خيم",
+   "verse": {
+    "id": "rusafi_jahl",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "إذا ما الجهل خيم في بلاد * رأيت أسودها مسخت قرودا",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem45027.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "مال",
+   "verse": {
+    "id": "hutayaa_saada",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "ولست أرى السعادة جمع مال * ولكن التقي هو السعيد",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarwal-ibn-aws",
+    "text_v": "وَلَستُ أَرى السَعادَةَ جَمعَ مالٍ * وَلَكِنَّ التَقيَّ هُوَ السَعيدُ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "التجمل",
+   "verse": {
+    "id": "alijahm_ar",
+    "poet": "علي بن الجهم",
+    "poet_short": "علي بن الجهم",
+    "text": "ولا عار أن زالت عن الحر نعمة * ولكن عارا أن يزول التجمل",
+    "word_index": 12,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/hy-alnfs-ma-hmltha-tthml-dupti162",
+    "text_v": "وَلا عارَ أَن زالَت عَن الحُرِّ نِعمَةٌ * وَلكِنَّ عاراً أَن يَزولَ التَجَمُّلُ"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 2,
+   "answer": "النار",
+   "verse": {
+    "id": "ibnmutazz_nar",
+    "poet": "ابن المعتز",
+    "poet_short": "ابن المعتز",
+    "text": "فالنار تأكل بعضها * إن لم تجد ما تأكله",
+    "word_index": 0,
+    "prefix": "ف",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem26711.html",
+    "text_v": "فَالنارُ تَأكُلُ بَعضَها * إِن لَم تَجِد ما تَأكُلُه"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 4,
+   "answer": "حلو",
+   "verse": {
+    "id": "bashar_murr",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "فاحمل النفس على مكروهها * إن حلو العيش محفوف بمر",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd",
+    "text_v": "فَاِحمِلِ النَفسَ عَلى مَكروهِها * إِنَّ حُلوَ العَيشِ مَحفوفٌ بِمُر"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 8,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 11,
+   "dir": "A",
+   "poet_short": "ابن المعتز"
+  }
+ ],
+ "dense": true,
+ "group": "hikma",
+ "number": 5,
+ "title": "الحكمة · 5"
+}

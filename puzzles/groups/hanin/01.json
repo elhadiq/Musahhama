@@ -1,0 +1,254 @@
+{
+ "format": 2,
+ "id": "hanin-01",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "أكنافهم",
+   "verse": {
+    "id": "labid_akhnaf",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "ذهب الذين يعاش في أكنافهم * وبقيت في خلف كجلد الأجرب",
+    "word_index": 4,
+    "prefix": "",
+    "source": "OpenITI: ديوان لبيد بن ربيعة (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0041LabidIbnRabica/0041LabidIbnRabica.Diwan/0041LabidIbnRabica.Diwan.Shamela0035077-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 0,
+   "col": 3,
+   "answer": "ماذا",
+   "verse": {
+    "id": "hutayaa_afrakh",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "ماذا تقول لأفراخ بذي مرخ * حمر الحواصل لا ماء ولا شجر",
+    "word_index": 0,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/madha-tqwl-lafrakh-bdhy-6447x8"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 4,
+   "answer": "بدم",
+   "verse": {
+    "id": "busiri_dhisalam",
+    "poet": "البوصيري",
+    "poet_short": "البوصيري",
+    "text": "أمن تذكر جيران بذي سلم * مزجت دمعا جرى من مقلة بدم",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem18097.html",
+    "text_v": "أَمِنْ تَذَكُّرِ جِيرَانٍ بِذِي سَلَمِ * مَزَجْتَ دَمْعًا جَرَى مِنْ مُقْلَةٍ بِدَمِ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 3,
+   "answer": "الدهر",
+   "verse": {
+    "id": "barudi_ghurba",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "عناء ويأس واشتياق وغربة * ألا شد ما ألقاه في الدهر من غبن",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem8240.html",
+    "text_v": "عَنَاءٌ وَيَأْسٌ وَاشْتِيَاقٌ وَغُرْبَةٌ * أَلا شَدَّ مَا أَلْقَاهُ فِي الدَّهْرِ مِنْ غَبْنِ"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 2,
+   "answer": "مالكا",
+   "verse": {
+    "id": "ibnrumi_watan",
+    "poet": "ابن الرومي",
+    "poet_short": "ابن الرومي",
+    "text": "ولي وطن آليت ألا أبيعه * وألا أرى غيري له الدهر مالكا",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem65771.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 1,
+   "answer": "قطميرا",
+   "verse": {
+    "id": "mutamid_banat",
+    "poet": "المعتمد بن عباد",
+    "poet_short": "المعتمد بن عباد",
+    "text": "ترى بناتك في الأطمار جائعة * يغزلن للناس ما يملكن قطميرا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem14212.html",
+    "text_v": "تَرى بَناتكَ في الأَطمارِ جائِعَةً * يَغزِلنَ لِلناسِ ما يَملِكنَ قَطميراً"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "ليلة",
+   "verse": {
+    "id": "malik_ghada",
+    "poet": "مالك بن الريب",
+    "poet_short": "مالك بن الريب",
+    "text": "ألا ليت شعري هل أبيتن ليلة * بجنب الغضى أزجي القلاص النواجيا",
+    "word_index": 5,
+    "prefix": "",
+    "source": "المكتبة الشاملة: أمالي المرزوقي https://shamela.ws/book/722/48"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 2,
+   "answer": "مأسورا",
+   "verse": {
+    "id": "mutamid_id",
+    "poet": "المعتمد بن عباد",
+    "poet_short": "المعتمد",
+    "text": "فيما مضى كنت بالأعياد مسرورا * فساءك العيد في أغمات مأسورا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem14212.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 4,
+   "answer": "إليكم",
+   "verse": {
+    "id": "ibnzaydun_bintum",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "بنتم وبنا فما ابتلت جوانحنا * شوقا إليكم ولا جفت مآقينا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%A3%D8%B6%D8%AD%D9%89-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%A6%D9%8A-%D8%A8%D8%AF%D9%8A%D9%84%D8%A7-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D9%86%D9%8A%D9%86%D8%A7",
+    "text_v": "بِنتُم وَبِنّا فَما اِبتَلَّت جَوانِحُنا * شَوقاً إِلَيكُم وَلا جَفَّت مَآقينا"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 5,
+   "answer": "تذكرت",
+   "verse": {
+    "id": "majnun_khawali",
+    "poet": "قيس بن الملوح",
+    "poet_short": "المجنون",
+    "text": "تذكرت ليلى والسنين الخواليا * وأيام لا نخشى على اللهو ناهيا",
+    "word_index": 0,
+    "prefix": "",
+    "source": "OpenITI: ديوان قيس بن الملوح (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0075AH/master/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.ShamAY0037853-ara1"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 5,
+   "col": 6,
+   "answer": "عينيك",
+   "verse": {
+    "id": "simma_ashiyyat",
+    "poet": "الصمة القشيري",
+    "poet_short": "الصمة",
+    "text": "فليست عشيات الحمى برواجع * عليك ولكن خل عينيك تدمعا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://aldiwan.net/poem4912.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 4,
+   "answer": "يكن",
+   "verse": {
+    "id": "ibnkhatib_hulm",
+    "poet": "لسان الدين بن الخطيب",
+    "poet_short": "ابن الخطيب",
+    "text": "لم يكن وصلك إلا حلما * في الكرى أو خلسة المختلس",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem35702.html",
+    "text_v": "لمْ يكُنْ وصْلُكَ إلاّ حُلُما * في الكَرَى أو خِلسَةَ المُخْتَلِسِ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "أرض",
+   "verse": {
+    "id": "buhturi_afaq",
+    "poet": "البحتري",
+    "poet_short": "البحتري",
+    "text": "وأحب آفاق البلاد إلى الفتى * أرض ينال بها كريم المطلب",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote172.html",
+    "text_v": "وَأَحَبُّ آفاقِ البِلادِ إِلى الفَتى * أَرضٌ يَنالُ بِها كَريمَ المَطلَبِ"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "حال",
+   "verse": {
+    "id": "mutanabbi_id",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "عيد بأية حال عدت يا عيد * بما مضى أم بأمر فيك تجديد",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem9555.html",
+    "text_v": "عيدٌ بِأَيَّةِ حالٍ عُدتَ يا عيدُ * بِما مَضى أَم بِأَمرٍ فيكَ تَجديدُ"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 0,
+   "col": 1,
+   "h": 2,
+   "w": 2,
+   "n": 2,
+   "dir": "A",
+   "poet_short": "الحطيئة"
+  }
+ ],
+ "dense": true,
+ "group": "hanin",
+ "number": 1,
+ "title": "الحنين والوطن · 1"
+}

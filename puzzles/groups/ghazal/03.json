@@ -1,0 +1,306 @@
+{
+ "format": 2,
+ "id": "ghazal-03",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "قلب",
+   "verse": {
+    "id": "ibnsahl_zaby",
+    "poet": "ابن سهل الأندلسي",
+    "poet_short": "ابن سهل",
+    "text": "هل درى ظبي الحمى أن قد حمى * قلب صب حله عن مكنس",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem61415.html",
+    "text_v": "هَل دَرى ظَبيُ الحِمى أَن قَد حَمى * قَلبَ صَبٍّ حَلَّهُ عَن مَكنَسِ"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "تدانينا",
+   "verse": {
+    "id": "ibnzaydun",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "أضحى التنائي بديلا من تدانينا * وناب عن طيب لقيانا تجافينا",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B6%D9%92%D8%AD%D9%8E%D9%89-%D8%A7%D9%84%D8%AA%D9%91%D9%86%D8%A7%D8%A6%D9%8A",
+    "text_v": "أضْحَى التّنائي بَديلاً مِنْ تَدانِينَا * وَنَابَ عَنْ طيبِ لُقْيانَا تجافينَا"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 4,
+   "answer": "رأيت",
+   "verse": {
+    "id": "wallada_layl",
+    "poet": "ولادة بنت المستكفي",
+    "poet_short": "ولادة",
+    "text": "ترقب إذا جن الظلام زيارتي * فإني رأيت الليل أكتم للسر",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem29565.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 5,
+   "answer": "عزة",
+   "verse": {
+    "id": "kuthayyir_buka",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "وما كنت أدري قبل عزة ما البكا * ولا موجعات القلب حتى تولت",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote111.html",
+    "text_v": "وما كنت أَدري قَبلَ عَزَّةَ ما البُكا * وَلا مُوجِعاتِ القَلبِ حَتَّى تَوَلَّتِ"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "مخامر",
+   "verse": {
+    "id": "kuthayyir_hanian",
+    "poet": "كثير عزة",
+    "poet_short": "كثير",
+    "text": "هنيئا مريئا غير داء مخامر * لعزة من أعراضنا ما استحلت",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5695.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "حور",
+   "verse": {
+    "id": "jarir_uyun",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html",
+    "text_v": "إِنَّ العُيونَ الَّتي في طَرفِها حَوَرٌ * قَتَلنَنا ثُمَّ لَم يُحيِينَ قَتلانا"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 2,
+   "col": 2,
+   "answer": "بنا",
+   "verse": {
+    "id": "kuthayyir_asii",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "أسيئي بنا أو أحسني لا ملومة * لدينا ولا مقلية إن تقلت",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Kuthayyir"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 3,
+   "col": 2,
+   "answer": "مني",
+   "verse": {
+    "id": "jamil_yamut",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "يموت الهوى مني إذا ما لقيتها * ويحيا إذا فارقتها فيعود",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jamil-buthaina",
+    "text_v": "يَموتُ الهَوى مِنّي إِذا ما لَقيتُها * وَيَحيا إِذا فارَقتُها فَيَعودُ"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 4,
+   "col": 1,
+   "answer": "أقاتل",
+   "verse": {
+    "id": "antara_jabbar",
+    "poet": "ينسب إلى عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "أقاتل كل جبار عنيد * ويقتلني الفراق بلا قتال",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-antar-bin-shaddad",
+    "text_v": "أُقاتِلُ كُلَّ جَبّارٍ عَنيدٍ * وَيَقتُلني الفِراقُ بِلا قِتالِ"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 4,
+   "col": 3,
+   "answer": "متيم",
+   "verse": {
+    "id": "kaab",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "بانت سعاد فقلبي اليوم متبول * متيم إثرها لم يفد مكبول",
+    "word_index": 6,
+    "prefix": "",
+    "source": "إسلام أونلاين (islamonline.net) https://islamonline.net/31918"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 5,
+   "col": 4,
+   "answer": "ذكر",
+   "verse": {
+    "id": "ibnfarid_adir",
+    "poet": "ابن الفارض",
+    "poet_short": "ابن الفارض",
+    "text": "أدر ذكر من أهوى ولو بملام * فإن أحاديث الحبيب مدامي",
+    "word_index": 1,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/adr-dhkr-mn-ahwa-kopv31",
+    "text_v": "أدِرْ ذِكْرَ مَن أهْوى ولو بمَلامِ * فإنّ أحاديثَ الحَبيبِ مُدامي"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "بعد",
+   "verse": {
+    "id": "majnun_shatitayn",
+    "poet": "قيس بن الملوح",
+    "poet_short": "مجنون ليلى",
+    "text": "وقد يجمع الله الشتيتين بعد ما * يظنان كل الظن ألا تلاقيا",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote89.html",
+    "text_v": "وَقَد يَجمَعِ اللَهُ الشَتيتَينِ بَعدَ ما * يَظُنّانِ كُلَّ الظَنِّ أَلّا تَلاقِيا"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "رحم",
+   "verse": {
+    "id": "naji_fuadi",
+    "poet": "إبراهيم ناجي",
+    "poet_short": "ناجي",
+    "text": "يا فؤادي رحم الله الهوى * كان صرحا من خيال فهوى",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ويكي مصدر (ar.wikisource.org) https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%A7%D9%84_(%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85_%D9%86%D8%A7%D8%AC%D9%8A)",
+    "text_v": "يا فُؤَادِي رَحِمَ اللّهُ الهَوَى * كَانَ صَرْحاً مِنْ خَيَالٍ فَهَوَى"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "أمن",
+   "verse": {
+    "id": "umar_al_nuam",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "أمن آل نعم أنت غاد فمبكر * غداة غد أم رائح فمهجر",
+    "word_index": 0,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/amn-al-nam-ant-aajd7o"
+   }
+  },
+  {
+   "n": 13,
+   "dir": "A",
+   "row": 7,
+   "col": 3,
+   "answer": "خبرا",
+   "verse": {
+    "id": "naji_khabar",
+    "poet": "إبراهيم ناجي",
+    "poet_short": "ناجي",
+    "text": "كيف ذاك الحب أمسى خبرا * وحديثا من أحاديث الجوى",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ويكي مصدر (ar.wikisource.org) https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%A7%D9%84_(%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85_%D9%86%D8%A7%D8%AC%D9%8A)",
+    "text_v": "كَيْفَ ذَاكَ الحُبُّ أَمْسَى خَبَراً * وَحَدِيْثاً مِنْ أَحَادِيْثِ الجَوَى"
+   }
+  },
+  {
+   "n": 14,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "ليل",
+   "verse": {
+    "id": "husri_layl",
+    "poet": "الحصري القيرواني",
+    "poet_short": "الحصري",
+    "text": "يا ليل الصب متى غده * أقيام الساعة موعده",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%8A%D8%A7-%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B5%D8%A8-%D9%85%D8%AA%D9%89-%D8%BA%D8%AF%D9%87"
+   }
+  },
+  {
+   "n": 15,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "نكاد",
+   "verse": {
+    "id": "ibnzaydun_nakad",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "نكاد حين تناجيكم ضمائرنا * يقضي علينا الأسى لولا تأسينا",
+    "word_index": 0,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%A3%D8%B6%D8%AD%D9%89-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%A6%D9%8A-%D8%A8%D8%AF%D9%8A%D9%84%D8%A7-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D9%86%D9%8A%D9%86%D8%A7",
+    "text_v": "نَكادُ حينَ تُناجيكُم ضَمائِرُنا * يَقضي عَلَينا الأَسى لَولا تَأَسّينا"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 2,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "ابن الفارض"
+  }
+ ],
+ "dense": true,
+ "group": "ghazal",
+ "number": 3,
+ "title": "الغزل · 3"
+}

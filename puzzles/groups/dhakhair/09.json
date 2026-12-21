@@ -1,0 +1,263 @@
+{
+ "format": 2,
+ "id": "dhakhair-09",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "أبونا",
+   "verse": {
+    "id": "ot_000242",
+    "poet": "السيد الحميري",
+    "poet_short": "السيد الحميري",
+    "text": "فإن قلتم أبونا عبد شمس * فإن الزنج من أولاد نوح",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0175AH/master/data/0173SayyidHimyari/0173SayyidHimyari.Diwan/0173SayyidHimyari.Diwan.ShamAY0037888-ara1"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "أخذت",
+   "verse": {
+    "id": "ot_000319",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "لن يكرم الظفر المعطى وإن أخذت * به الرغائب حتى يكرم الطلب",
+    "word_index": 5,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.JK007583-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "المروءة",
+   "verse": {
+    "id": "ot_000324",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "لا يحسب الإقلال عدما بل يرى * أن المقل من المروءة معدم",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.JK007583-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "عذرنا",
+   "verse": {
+    "id": "ot_000387",
+    "poet": "ابن الرومي",
+    "poet_short": "ابن الرومي",
+    "text": "عذرنا النخل في إبداء شوك * يذود به الأنامل عن جناه",
+    "word_index": 0,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0283IbnRumi/0283IbnRumi.Diwan/0283IbnRumi.Diwan.JK007589-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "سلم",
+   "verse": {
+    "id": "ot_000363",
+    "poet": "عبد الصمد بن المعذل",
+    "poet_short": "ابن المعذل",
+    "text": "كلما عضت الحوادث نادى * رضي الله عن سعيد بن سلم",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0240CabdSamadIbnMucadhdhal/0240CabdSamadIbnMucadhdhal.Diwan/0240CabdSamadIbnMucadhdhal.Diwan.JK007619-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "بمال",
+   "verse": {
+    "id": "ot_000371",
+    "poet": "دعبل بن علي",
+    "poet_short": "دعبل",
+    "text": "ولما أبى إلا جماحا فؤاده * ولم يسل عن ليلى بمال ولا أهل",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة، محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0246DicbilKhuzaci/0246DicbilKhuzaci.Diwan/0246DicbilKhuzaci.Diwan.JK007615-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "الباهلي",
+   "verse": {
+    "id": "ot_000353",
+    "poet": "عبد الصمد بن المعذل",
+    "poet_short": "ابن المعذل",
+    "text": "لكل أخي مدح ثواب يعده * وليس لمدح الباهلي ثواب",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار، الكامل في للغة والأدب، العقد الفريد https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0240CabdSamadIbnMucadhdhal/0240CabdSamadIbnMucadhdhal.Diwan/0240CabdSamadIbnMucadhdhal.Diwan.JK007619-ara1"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 4,
+   "answer": "يوم",
+   "verse": {
+    "id": "ot_000110",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "شهد الحطيئة يوم يلقى ربه * أن الوليد أحق بالعذر",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0045JarwalIbnAwsHutaya/0045JarwalIbnAwsHutaya.Diwan/0045JarwalIbnAwsHutaya.Diwan.JK007531-ara1"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 3,
+   "answer": "يحل",
+   "verse": {
+    "id": "ot_000130",
+    "poet": "مجنون ليلى",
+    "poet_short": "مجنون ليلى",
+    "text": "وأهلك إذ يحل الحي نجدا * وأنت على زمانك غير زار",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0075AH/master/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.JK007560-ara1"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 4,
+   "answer": "جزى",
+   "verse": {
+    "id": "ot_000207",
+    "poet": "ذو الرمة",
+    "poet_short": "ذو الرمة",
+    "text": "جزى الله البراقع من ثياب * عن الفتيان شرا ما بقينا",
+    "word_index": 0,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0117DhuRumma/0117DhuRumma.Diwan/0117DhuRumma.Diwan.JK007551-ara1"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 5,
+   "answer": "ربها",
+   "verse": {
+    "id": "ot_000406",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "إن حل في فرس ففيها ربها * كسرى تذل له الرقاب وتخضع",
+    "word_index": 5,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0375AH/master/data/0354Mutanabbi/0354Mutanabbi.Diwan/0354Mutanabbi.Diwan.JK007610-ara1.completed"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "بحجر",
+   "verse": {
+    "id": "ot_000028",
+    "poet": "المهلهل بن ربيعة",
+    "poet_short": "المهلهل",
+    "text": "فلولا الريح أسمع من بحجر * صليل البيض تقرع بالذكور",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001MuhalhilIbnRabica/0001MuhalhilIbnRabica.Diwan/0001MuhalhilIbnRabica.Diwan.JK007529-ara1"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "شهم",
+   "verse": {
+    "id": "ot_000042",
+    "poet": "تأبط شرا",
+    "poet_short": "تأبط شرا",
+    "text": "يابس الجنبين من غير بؤس * وندي الكفين شهم مدل",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001TaabbataSharran/0001TaabbataSharran.Diwan/0001TaabbataSharran.Diwan.JK007513-ara1"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "الفناء",
+   "verse": {
+    "id": "ot_000216",
+    "poet": "محمد بن بشير الخارجي",
+    "poet_short": "محمد",
+    "text": "سهل الفناء إذا حللت ببابه * طلق اليدين مؤدب الخدام",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0150AH/master/data/0130IbnBashirKhariji/0130IbnBashirKhariji.Diwan/0130IbnBashirKhariji.Diwan.JK007627-ara1"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "ريحانة",
+   "verse": {
+    "id": "ot_000068",
+    "poet": "عمرو بن معدي كرب",
+    "poet_short": "ابن معدي كرب",
+    "text": "أمن ريحانة الداعي السميع * يؤرقني وأصحابي هجوع",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب، العقد الفريد، خزانة الأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0021CamrZubaydi/0021CamrZubaydi.Diwan/0021CamrZubaydi.Diwan.JK007536-ara1"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "المهلهل"
+  }
+ ],
+ "dense": true,
+ "group": "dhakhair",
+ "number": 9,
+ "title": "ذخائر الدواوين · 9"
+}

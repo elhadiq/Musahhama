@@ -1,0 +1,271 @@
+{
+ "format": 2,
+ "id": "hanin-06",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "السنين",
+   "verse": {
+    "id": "majnun_khawali",
+    "poet": "قيس بن الملوح",
+    "poet_short": "المجنون",
+    "text": "تذكرت ليلى والسنين الخواليا * وأيام لا نخشى على اللهو ناهيا",
+    "word_index": 2,
+    "prefix": "و",
+    "source": "OpenITI: ديوان قيس بن الملوح (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0075AH/master/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.ShamAY0037853-ara1"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "قطميرا",
+   "verse": {
+    "id": "mutamid_banat",
+    "poet": "المعتمد بن عباد",
+    "poet_short": "المعتمد بن عباد",
+    "text": "ترى بناتك في الأطمار جائعة * يغزلن للناس ما يملكن قطميرا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem14212.html",
+    "text_v": "تَرى بَناتكَ في الأَطمارِ جائِعَةً * يَغزِلنَ لِلناسِ ما يَملِكنَ قَطميراً"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "رعى",
+   "verse": {
+    "id": "bahaa_ayyam",
+    "poet": "البهاء زهير",
+    "poet_short": "البهاء زهير",
+    "text": "رعى الله أياما تقضت بقربكم * كأني بها قد كنت في جنة الخلد",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Baha-Aldin-Zuhair",
+    "text_v": "رَعى اللَهُ أَيّاماً تَقَضَّت بِقُربِكُم * كَأَنّي بِها قَد كُنتُ في جَنَّةِ الخُلدِ"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "جوانحنا",
+   "verse": {
+    "id": "ibnzaydun_bintum",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "بنتم وبنا فما ابتلت جوانحنا * شوقا إليكم ولا جفت مآقينا",
+    "word_index": 4,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%A3%D8%B6%D8%AD%D9%89-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%A6%D9%8A-%D8%A8%D8%AF%D9%8A%D9%84%D8%A7-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D9%86%D9%8A%D9%86%D8%A7",
+    "text_v": "بِنتُم وَبِنّا فَما اِبتَلَّت جَوانِحُنا * شَوقاً إِلَيكُم وَلا جَفَّت مَآقينا"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 5,
+   "answer": "التنائي",
+   "verse": {
+    "id": "dakhil_shabih",
+    "poet": "عبد الرحمن الداخل",
+    "poet_short": "عبد الرحمن الداخل",
+    "text": "فقلت شبيهي في التغرب والنوى * وطول التنائي عن بني وعن أهلي",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem168329.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 2,
+   "col": 6,
+   "answer": "لمية",
+   "verse": {
+    "id": "dhurumma_rab",
+    "poet": "ذو الرمة",
+    "poet_short": "ذو الرمة",
+    "text": "وقفت على ربع لمية ناقتي * فما زلت أبكي عنده وأخاطبه",
+    "word_index": 3,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/wqft-ala-rba-lmya-h8t3d7"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "غدا",
+   "verse": {
+    "id": "hamra_firaq",
+    "poet": "شاعر الحمراء محمد بن إبراهيم",
+    "poet_short": "شاعر الحمراء",
+    "text": "قالوا الفراق غدا فهل يغنيني * عن طول نوحي فيه طول حنيني",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem47594.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "بدل",
+   "verse": {
+    "id": "wardi_awtan",
+    "poet": "ابن الوردي",
+    "poet_short": "ابن الوردي",
+    "text": "حبك الأوطان عجز ظاهر * فاغترب تلق عن الأهل بدل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem28334.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 4,
+   "col": 3,
+   "answer": "قلت",
+   "verse": {
+    "id": "ibnzurayq_adhl",
+    "poet": "ابن زريق البغدادي",
+    "poet_short": "ابن زريق",
+    "text": "لا تعذليه فإن العذل يولعه * قد قلت حقا ولكن ليس يسمعه",
+    "word_index": 7,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D8%B4%D8%B9%D8%B1-%D8%A7%D8%A8%D9%86-%D8%B2%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B0%D9%84%D9%8A%D9%87/"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 4,
+   "answer": "عنه",
+   "verse": {
+    "id": "shawqi_watan",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "وطني لو شغلت بالخلد عنه * نازعتني إليه في الخلد نفسي",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem63713.html",
+    "text_v": "وَطَني لَو شُغِلتُ بِالخُلدِ عَنهُ * نازَعَتني إِلَيهِ في الخُلدِ نَفسي"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "مصر",
+   "verse": {
+    "id": "hafiz_sababa",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "إني لأحمل في هواك صبابة * يا مصر قد خرجت عن الأطواق",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10915.html",
+    "text_v": "إِنّي لَأَحمِلُ في هَواكِ صَبابَةً * يا مِصرُ قَد خَرَجَت عَنِ الأَطواقِ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "غبن",
+   "verse": {
+    "id": "barudi_ghurba",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "عناء ويأس واشتياق وغربة * ألا شد ما ألقاه في الدهر من غبن",
+    "word_index": 12,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem8240.html",
+    "text_v": "عَنَاءٌ وَيَأْسٌ وَاشْتِيَاقٌ وَغُرْبَةٌ * أَلا شَدَّ مَا أَلْقَاهُ فِي الدَّهْرِ مِنْ غَبْنِ"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "ندب",
+   "verse": {
+    "id": "abbar_awahil",
+    "poet": "ابن الأبار البلنسي",
+    "poet_short": "ابن الأبار",
+    "text": "ومن عجب أن الديار أواهل * وأندبها ندب الطلول الدوارس",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25468.html"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "أرض",
+   "verse": {
+    "id": "barudi_wahid",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "وحيد من الخلان في أرض غربة * ألا كل من يبغي الوفاء وحيد",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-mahmoud-samial-baroudi",
+    "text_v": "وَحِيدٌ مِنَ الْخُلانِ في أَرْضِ غُرْبَةٍ * أَلا كُلُّ مَنْ يَبْغِي الْوَفَاءَ وَحِيدُ"
+   }
+  },
+  {
+   "n": 13,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "تشعرين",
+   "verse": {
+    "id": "abufiras_hamama",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "أقول وقد ناحت بقربي حمامة * أيا جارتا هل تشعرين بحالي",
+    "word_index": 9,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D8%A3%D9%82%D9%8F%D9%88%D9%84%D9%8F-%D9%88%D9%8E%D9%82%D9%8E%D8%AF%D9%92-%D9%86%D9%8E%D8%A7%D8%AD%D9%8E%D8%AA%D9%92-%D8%A8%D9%90%D9%82%D9%8F%D8%B1%D9%92%D8%A8%D9%8A-%D8%AD%D9%85%D8%A7%D9%85%D9%8E/",
+    "text_v": "أَقولُ وَقَد ناحَت بِقُربي حَمامَةٌ * أَيا جارَتا هَل تَشعُرينَ بِحالي"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 2,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "شوقي"
+  }
+ ],
+ "dense": true,
+ "group": "hanin",
+ "number": 6,
+ "title": "الحنين والوطن · 6"
+}

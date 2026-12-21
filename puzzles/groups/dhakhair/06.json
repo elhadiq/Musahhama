@@ -1,0 +1,263 @@
+{
+ "format": 2,
+ "id": "dhakhair-06",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "ناسيا",
+   "verse": {
+    "id": "ot_000059",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "أراني إذا ما شئت لاقيت آية * تذكرني بعض الذي كنت ناسيا",
+    "word_index": 11,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001ZuhayrIbnAbiSulma/0001ZuhayrIbnAbiSulma.Diwan/0001ZuhayrIbnAbiSulma.Diwan.JK007516-ara1"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "الشعرى",
+   "verse": {
+    "id": "ot_000041",
+    "poet": "تأبط شرا",
+    "poet_short": "تأبط شرا",
+    "text": "شامس في القر حتى إذا ما * ذكت الشعرى فبرد وظل",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001TaabbataSharran/0001TaabbataSharran.Diwan/0001TaabbataSharran.Diwan.JK007513-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "الأمانة",
+   "verse": {
+    "id": "ot_000160",
+    "poet": "الأحوص",
+    "poet_short": "الأحوص",
+    "text": "ولقد نزلت من الفؤاد بمنزل * ما كان غيرك والأمانة ينزل",
+    "word_index": 9,
+    "prefix": "و",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0105AhwasAnsari/0105AhwasAnsari.Diwan/0105AhwasAnsari.Diwan.JK007543-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "القطا",
+   "verse": {
+    "id": "ot_000208",
+    "poet": "الطرماح",
+    "poet_short": "الطرماح",
+    "text": "تميم بطرق اللؤم أهدى من القطا * ولو سلكت طرق المكارم ضلت",
+    "word_index": 5,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0125Tirimmah/0125Tirimmah.Diwan/0125Tirimmah.Diwan.JK007546-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "لطيفة",
+   "verse": {
+    "id": "ot_000428",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "وهبت لأصحابي شمال لطيفة * قريبة عهد بالحبيب بليل",
+    "word_index": 3,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0406SharifRadi/0406SharifRadi.Diwan/0406SharifRadi.Diwan.JK007608-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "لوصل",
+   "verse": {
+    "id": "ot_000071",
+    "poet": "الشماخ بن ضرار",
+    "poet_short": "الشماخ",
+    "text": "وماء قد وردت لوصل أروى * عليه الطير كالورق اللجين",
+    "word_index": 3,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة، خزانة الأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0022ShammakhIbnDirar/0022ShammakhIbnDirar.Diwan/0022ShammakhIbnDirar.Diwan.JK007533-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "يغمض",
+   "verse": {
+    "id": "ot_000166",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "ومن لا يغمض عينه عن صديقه * وعن بعض ما فيه يمت وهو عاتب",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار، محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.JK007558-ara1"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 4,
+   "answer": "الا",
+   "verse": {
+    "id": "ot_000194",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "الا إنما تيم لعمرو ومالك * عبيد العصا لم يرج عتقا قطينها",
+    "word_index": 0,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.JK007549-ara1"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 4,
+   "answer": "نعم",
+   "verse": {
+    "id": "ot_000205",
+    "poet": "ذو الرمة",
+    "poet_short": "ذو الرمة",
+    "text": "نعم هاجت الأطلال شوقا كفى به * من الشوق إلا أنه غير ظاهر",
+    "word_index": 0,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0117DhuRumma/0117DhuRumma.Diwan/0117DhuRumma.Diwan.JK007551-ara1"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 3,
+   "answer": "حولا",
+   "verse": {
+    "id": "ot_000099",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "إلى الحول ثم اسم السلام عليكما * ومن يبك حولا كاملا فقد اعتذر",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0041LabidIbnRabica/0041LabidIbnRabica.Diwan/0041LabidIbnRabica.Diwan.JK007538-ara2"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 4,
+   "answer": "ذئب",
+   "verse": {
+    "id": "ot_000111",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "أذئب القفر أم ذئب أنيس * سطا بالبكر أم صرف الليالي",
+    "word_index": 3,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0045JarwalIbnAwsHutaya/0045JarwalIbnAwsHutaya.Diwan/0045JarwalIbnAwsHutaya.Diwan.JK007531-ara1"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 6,
+   "col": 5,
+   "answer": "بعد",
+   "verse": {
+    "id": "ot_000330",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "فمهما تكن من وقعة بعد لا تكن * سوى حسن مما فعلت مردد",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.JK007583-ara1"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "طليعة",
+   "verse": {
+    "id": "ot_000424",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "ولا علم لي بالغيب الا طليعة * من الحزم لا يخفى عليها المغيب",
+    "word_index": 5,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0406SharifRadi/0406SharifRadi.Diwan/0406SharifRadi.Diwan.JK007608-ara1"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 3,
+   "answer": "أبدع",
+   "verse": {
+    "id": "ot_000278",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "وله في الماء أيضا * عمل أبدع ظرفا",
+    "word_index": 6,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0200AH/master/data/0198AbuNuwasShacir/0198AbuNuwasShacir.Diwan/0198AbuNuwasShacir.Diwan.JK007604-ara1"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "سيوفهم",
+   "verse": {
+    "id": "ot_000403",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "ولا عيب فيهم غير أن سيوفهم * بهن فلول من قراع الكتائب",
+    "word_index": 5,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب، شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0375AH/master/data/0354Mutanabbi/0354Mutanabbi.Diwan/0354Mutanabbi.Diwan.JK007610-ara1.completed"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 7,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "الشريف الرضي"
+  }
+ ],
+ "dense": true,
+ "group": "dhakhair",
+ "number": 6,
+ "title": "ذخائر الدواوين · 6"
+}

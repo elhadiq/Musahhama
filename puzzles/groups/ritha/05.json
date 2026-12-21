@@ -1,0 +1,237 @@
+{
+ "format": 2,
+ "id": "ritha-05",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "الوادي",
+   "verse": {
+    "id": "shawqi_mukhtar",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "ركزوا رفاتك في الرمال لواء * يستنهض الوادي صباح مساء",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem62931.html",
+    "text_v": "رَكَزوا رُفاتَكَ في الرِمالِ لِواءَ * يَستَنهِضُ الوادي صَباحَ مَساءَ"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "مقام",
+   "verse": {
+    "id": "abutammam_fata",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "فتى مات بين الضرب والطعن ميتة * تقوم مقام النصر إذ فاته النصر",
+    "word_index": 8,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%83%D8%B0%D8%A7-%D9%81%D9%84%D9%8A%D8%AC%D9%84-%D8%A7%D9%84%D8%AE%D8%B7%D8%A8-%D9%88%D9%84%D9%8A%D9%81%D8%AF%D8%AD-%D8%A7%D9%84%D8%A3%D9%85%D8%B1/",
+    "text_v": "فَتىً ماتَ بَينَ الضَربِ وَالطَعنِ ميتَةً * تَقومُ مَقامَ النَصرِ إِذ فاتَهُ النَصرُ"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "تعفو",
+   "verse": {
+    "id": "hassan_tayba",
+    "poet": "حسان بن ثابت",
+    "poet_short": "حسان",
+    "text": "بطيبة رسم للرسول ومعهد * منير وقد تعفو الرسوم وتهمد",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21547.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 6,
+   "answer": "الباكين",
+   "verse": {
+    "id": "khansa_kathrat_bakin",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "ولولا كثرة الباكين حولي * على إخوانهم لقتلت نفسي",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21102.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 2,
+   "answer": "ماؤها",
+   "verse": {
+    "id": "abutammam_khatb",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "كذا فليجل الخطب وليفدح الأمر * فليس لعين لم يفض ماؤها عذر",
+    "word_index": 10,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%83%D8%B0%D8%A7-%D9%81%D9%84%D9%8A%D8%AC%D9%84-%D8%A7%D9%84%D8%AE%D8%B7%D8%A8-%D9%88%D9%84%D9%8A%D9%81%D8%AF%D8%AD-%D8%A7%D9%84%D8%A3%D9%85%D8%B1/",
+    "text_v": "كَذا فَليَجِلَّ الخَطبُ وَليَفدَحِ الأَمرُ * فَلَيسَ لِعَينٍ لَم يَفِض ماؤُها عُذرُ"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 2,
+   "answer": "العطل",
+   "verse": {
+    "id": "umara_majd",
+    "poet": "عمارة اليمني",
+    "poet_short": "عمارة اليمني",
+    "text": "رميت يا دهر كف المجد بالشلل * وجيده بعد حسن الحلي بالعطل",
+    "word_index": 11,
+    "prefix": "ب",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem12225.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 2,
+   "answer": "بمعتب",
+   "verse": {
+    "id": "abudhuayb_manun",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "أمن المنون وريبها تتوجع * والدهر ليس بمعتب من يجزع",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "طلوع",
+   "verse": {
+    "id": "khansa_shams",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "يذكرني طلوع الشمس صخرا * وأذكره لكل غروب شمس",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote1151.html",
+    "text_v": "يُذَكِّرُني طُلوعُ الشَمسِ صَخراً * وَأَذكُرُهُ لِكُلِّ غُروبِ شَمسِ"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 6,
+   "col": 3,
+   "answer": "سال",
+   "verse": {
+    "id": "taymuriya_rithaa",
+    "poet": "عائشة التيمورية",
+    "poet_short": "التيمورية",
+    "text": "إن سال من غرب العيون بحور * فالدهر باغ والزمان غدور",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem78414.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 2,
+   "answer": "قيل",
+   "verse": {
+    "id": "mutammim_jadhima",
+    "poet": "متمم بن نويرة",
+    "poet_short": "متمم بن نويرة",
+    "text": "وكنا كندماني جذيمة حقبة * من الدهر حتى قيل لن يتصدعا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem80774.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "نقصان",
+   "verse": {
+    "id": "rundi",
+    "poet": "أبو البقاء الرندي",
+    "poet_short": "الرندي",
+    "text": "لكل شيء إذا ما تم نقصان * فلا يغر بطيب العيش إنسان",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote500.html",
+    "text_v": "لِكُلِّ شَيءٍ إِذا ما تَمّ نُقصانُ * فَلا يُغَرَّ بِطيبِ العَيشِ إِنسانُ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "هيمان",
+   "verse": {
+    "id": "rundi_hanifiyya",
+    "poet": "أبو البقاء الرندي",
+    "poet_short": "أبو البقاء الرندي",
+    "text": "تبكي الحنيفية البيضاء من أسف * كما بكى لفراق الإلف هيمان",
+    "word_index": 10,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/lkl-shy-idha-ma-tm-nqsan-i634dfs9",
+    "text_v": "تَبكِي الحَنيفِيَّةُ البَيضَاءُ مِن أَسَفٍ * كَما بَكى لِفِراقِ الإِلفِ هَيمَانُ"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الوفاء",
+   "verse": {
+    "id": "mutran_wafa",
+    "poet": "خليل مطران",
+    "poet_short": "مطران",
+    "text": "أبكي الوفاء غداة أبكيكا * أبكي المروءة والندى فيكا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem104951.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 7,
+   "dir": "A",
+   "poet_short": "الخنساء"
+  }
+ ],
+ "dense": true,
+ "group": "ritha",
+ "number": 5,
+ "title": "الرثاء · 5"
+}

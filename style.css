@@ -177,3 +177,4 @@ dialog::backdrop{background:#0009}
 .themes .sw.saver{background:radial-gradient(circle,#ffb347 0 22%,#000 24%)}
 .themes b{font:600 16px "Reem Kufi","Noto Naskh Arabic",serif}.themes span{font-size:12px;color:var(--mute);font-weight:400}
 .themes button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.gsec:first-child{margin-top:6px}

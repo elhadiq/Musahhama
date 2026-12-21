@@ -1,0 +1,263 @@
+{
+ "format": 2,
+ "id": "dhakhair-10",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "أنقاد",
+   "verse": {
+    "id": "ot_000064",
+    "poet": "عامر بن الطفيل",
+    "poet_short": "ابن الطفيل",
+    "text": "ألم تعلمي أني إذا الإلف قادني * إلى الجور لا أنقاد والإلف جائر",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0011CamirIbnTufayl/0011CamirIbnTufayl.Diwan/0011CamirIbnTufayl.Diwan.JK007520-ara1"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "أصابك",
+   "verse": {
+    "id": "ot_000080",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب بن زهير",
+    "text": "إذا أنت لم تقصر عن الجهل والخنا * أصبت حليما أو أصابك جاهل",
+    "word_index": 11,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0026KacbIbnZuhayr/0026KacbIbnZuhayr.Diwan/0026KacbIbnZuhayr.Diwan.JK007537-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "الأماني",
+   "verse": {
+    "id": "ot_000429",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "ظفرت بما اشتهيت من الليالي * وأعطيت المراد من الأماني",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0406SharifRadi/0406SharifRadi.Diwan/0406SharifRadi.Diwan.JK007608-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "سورها",
+   "verse": {
+    "id": "ot_000280",
+    "poet": "ربيعة الرقي",
+    "poet_short": "ربيعة الرقي",
+    "text": "إنها برية بحرية * سورها بحر وسور في الجدد",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0200AH/master/data/0198RabicaRaqqi/0198RabicaRaqqi.Diwan/0198RabicaRaqqi.Diwan.JK007617-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "عار",
+   "verse": {
+    "id": "ot_000075",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "يا صخر وراد ماء قد تناذره * أهل الموارد ما في ورده عار",
+    "word_index": 12,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0024TumadirBinCamrKhansa/0024TumadirBinCamrKhansa.Diwan/0024TumadirBinCamrKhansa.Diwan.JK007532-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "هزم",
+   "verse": {
+    "id": "ot_000425",
+    "poet": "الشريف الرضي",
+    "poet_short": "الشريف الرضي",
+    "text": "فما دفع المنايا عنه وفر * ولا هزم النوائب عنه جند",
+    "word_index": 7,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0425AH/master/data/0406SharifRadi/0406SharifRadi.Diwan/0406SharifRadi.Diwan.JK007608-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "الأباعد",
+   "verse": {
+    "id": "ot_000188",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "فإن يك قيدي رد همي فربما * تناولت أطراف الهموم الأباعد",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.JK007549-ara1"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 4,
+   "answer": "جدا",
+   "verse": {
+    "id": "ot_000199",
+    "poet": "ذو الرمة",
+    "poet_short": "ذو الرمة",
+    "text": "أبو موسى فحسبك نعم جدا * وشيخ الركب خالك نعم خالا",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0117DhuRumma/0117DhuRumma.Diwan/0117DhuRumma.Diwan.JK007551-ara1"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 4,
+   "answer": "طعم",
+   "verse": {
+    "id": "ot_000218",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "ليس يعطيك للرجاء ولا الخو * ف ولكن يلذ طعم العطاء",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0175AH/master/data/0167BashsharIbnBurdShacir/0167BashsharIbnBurdShacir.Diwan/0167BashsharIbnBurdShacir.Diwan.JK007613-ara1"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "أيام",
+   "verse": {
+    "id": "ot_000132",
+    "poet": "مجنون ليلى",
+    "poet_short": "مجنون ليلى",
+    "text": "هجرتك أياما بذي الغمر إنني * على هجر أيام بذي الغمر نادم",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0075AH/master/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.JK007560-ara1"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "برد",
+   "verse": {
+    "id": "ot_000119",
+    "poet": "قيس لبنى",
+    "poet_short": "قيس لبنى",
+    "text": "لئن كان برد الماء حران صاديا * إلي حبيبا إنها لحبيب",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0075AH/master/data/0068QaysIbnDharihLubna/0068QaysIbnDharihLubna.Diwan/0068QaysIbnDharihLubna.Diwan.JK007557-ara1"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "ربه",
+   "verse": {
+    "id": "ot_000334",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "هذا النبي وكان صفوة ربه * من بين باد في الأنام وقار",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.JK007583-ara1"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 4,
+   "answer": "يرى",
+   "verse": {
+    "id": "ot_000115",
+    "poet": "معاوية بن أبي سفيان",
+    "poet_short": "معاوية",
+    "text": "أكان الجبان يرى أنه * يدافع عنه الفرار الأجل",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0075AH/master/data/0060MucawiyaIbnAbiSufyan/0060MucawiyaIbnAbiSufyan.Diwan/0060MucawiyaIbnAbiSufyan.Diwan.JK007541-ara1"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "بعاقبة",
+   "verse": {
+    "id": "ot_000171",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "فلا يبعدن وصل لعزة أصبحت * بعاقبة أسبابه قد تولت",
+    "word_index": 6,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.JK007558-ara1"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "حديثها",
+   "verse": {
+    "id": "ot_000224",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "وكأن رجع حديثها * قطع الرياض كسين زهرا",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0175AH/master/data/0167BashsharIbnBurdShacir/0167BashsharIbnBurdShacir.Diwan/0167BashsharIbnBurdShacir.Diwan.JK007613-ara1"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 6,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "قيس لبنى"
+  }
+ ],
+ "dense": true,
+ "group": "dhakhair",
+ "number": 10,
+ "title": "ذخائر الدواوين · 10"
+}

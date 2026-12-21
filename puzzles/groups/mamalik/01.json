@@ -1,0 +1,255 @@
+{
+ "format": 2,
+ "id": "mamalik-01",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "الزوال",
+   "verse": {
+    "id": "nubata_huzn",
+    "poet": "ابن نباتة المصري",
+    "poet_short": "ابن نباتة",
+    "text": "أقيما فروض الحزن فالوقت وقتها * لشمس ضحى عند الزوال ندبتها",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-abn-nbath"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "الأوطان",
+   "verse": {
+    "id": "wardi_awtan",
+    "poet": "ابن الوردي",
+    "poet_short": "ابن الوردي",
+    "text": "حبك الأوطان عجز ظاهر * فاغترب تلق عن الأهل بدل",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem28334.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "غدروا",
+   "verse": {
+    "id": "bahaa_wafi",
+    "poet": "البهاء زهير",
+    "poet_short": "البهاء زهير",
+    "text": "أنا الوفي لأحبابي وإن غدروا * أنا المقيم على عهدي وإن رحلوا",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Baha-Aldin-Zuhair",
+    "text_v": "أَنا الوَفِيُّ لِأَحبابي وَإِن غَدَروا * أَنا المُقيمُ عَلى عَهدي وَإِن رَحَلوا"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "الأشواق",
+   "verse": {
+    "id": "zarif_ashwaq",
+    "poet": "الشاب الظريف",
+    "poet_short": "الشاب الظريف",
+    "text": "لا تخف ما صنعت بك الأشواق * واشرح هواك فكلنا عشاق",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem17611.html",
+    "text_v": "لا تُخْفِ ما صَنَعَتْ بِكَ الأَشْواقُ * وَاشْرَحْ هَواكَ فَكُلُّنَا عُشَّاقُ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "ماء",
+   "verse": {
+    "id": "hilli_khuluq",
+    "poet": "صفي الدين الحلي",
+    "poet_short": "صفي الدين الحلي",
+    "text": "أتطلب من أخ خلقا جليلا * وخلق الناس من ماء مهين",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-safi-al-din-al-hilli",
+    "text_v": "أَتَطلُبُ مِن أَخٍ خُلُقاً جَليلاً * وَخَلقُ الناسِ مِن ماءٍ مَهينِ"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "الرماح",
+   "verse": {
+    "id": "hilli_rimah",
+    "poet": "صفي الدين الحلي",
+    "poet_short": "صفي الدين الحلي",
+    "text": "سلي الرماح العوالي عن معالينا * واستشهدي البيض هل خاب الرجا فينا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%B3%D9%84%D9%8A-%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AD-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A-%D8%B9%D9%86-%D9%85%D8%B9%D8%A7%D9%84%D9%8A%D9%86%D8%A7/",
+    "text_v": "سَلي الرِماحَ العَوالي عَن مَعالينا * وَاِستَشهِدي البيضَ هَل خابَ الرَجا فينا"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "أبدا",
+   "verse": {
+    "id": "wardi_asl",
+    "poet": "ابن الوردي",
+    "poet_short": "ابن الوردي",
+    "text": "لا تقل أصلي وفصلي أبدا * إنما أصل الفتى ما قد حصل",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem28334.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 3,
+   "answer": "ينال",
+   "verse": {
+    "id": "hilli_khatar",
+    "poet": "صفي الدين الحلي",
+    "poet_short": "صفي الدين الحلي",
+    "text": "لا يمتطي المجد من لم يركب الخطرا * ولا ينال العلى من قدم الحذرا",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem41548.html",
+    "text_v": "لا يَمتَطي المَجدَ مَن لَم يَركَبِ الخَطَرا * وَلا يَنالُ العُلى مَن قَدَّمَ الحَذَرا"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 4,
+   "answer": "خضر",
+   "verse": {
+    "id": "hilli_sanaiuna",
+    "poet": "صفي الدين الحلي",
+    "poet_short": "صفي الدين الحلي",
+    "text": "بيض صنائعنا سود وقائعنا * خضر مرابعنا حمر مواضينا",
+    "word_index": 5,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%B3%D9%84%D9%8A-%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AD-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A-%D8%B9%D9%86-%D9%85%D8%B9%D8%A7%D9%84%D9%8A%D9%86%D8%A7/",
+    "text_v": "بيضٌ صَنائِعُنا سودٌ وَقائِعُنا * خُضرٌ مَرابِعُنا حُمرٌ مَواضينا"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "كتب",
+   "verse": {
+    "id": "wardi_mawt",
+    "poet": "ابن الوردي",
+    "poet_short": "ابن الوردي",
+    "text": "كتب الموت على الخلق فكم * فل من جمع وأفنى من دول",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote952.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "رعى",
+   "verse": {
+    "id": "bahaa_ayyam",
+    "poet": "البهاء زهير",
+    "poet_short": "البهاء زهير",
+    "text": "رعى الله أياما تقضت بقربكم * كأني بها قد كنت في جنة الخلد",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Baha-Aldin-Zuhair",
+    "text_v": "رَعى اللَهُ أَيّاماً تَقَضَّت بِقُربِكُم * كَأَنّي بِها قَد كُنتُ في جَنَّةِ الخُلدِ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 3,
+   "answer": "ذكر",
+   "verse": {
+    "id": "wardi_itazil",
+    "poet": "ابن الوردي",
+    "poet_short": "ابن الوردي",
+    "text": "اعتزل ذكر الأغاني والغزل * وقل الفصل وجانب من هزل",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem28334.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "قدح",
+   "verse": {
+    "id": "nahhas_najm",
+    "poet": "ابن النحاس الحلبي",
+    "poet_short": "ابن النحاس",
+    "text": "يقدح النجم لعيني شررا * ولزند الشوق في الأحشاء قدح",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem81491.html"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الحبيب",
+   "verse": {
+    "id": "ibnfarid_adir",
+    "poet": "ابن الفارض",
+    "poet_short": "ابن الفارض",
+    "text": "أدر ذكر من أهوى ولو بملام * فإن أحاديث الحبيب مدامي",
+    "word_index": 9,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/adr-dhkr-mn-ahwa-kopv31",
+    "text_v": "أدِرْ ذِكْرَ مَن أهْوى ولو بمَلامِ * فإنّ أحاديثَ الحَبيبِ مُدامي"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 2,
+   "h": 2,
+   "w": 2,
+   "n": 7,
+   "dir": "A",
+   "poet_short": "صفي الدين الحلي"
+  }
+ ],
+ "dense": true,
+ "group": "mamalik",
+ "number": 1,
+ "title": "عصر الدول المتتابعة · 1"
+}

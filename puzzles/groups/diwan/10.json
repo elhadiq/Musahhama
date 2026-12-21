@@ -1,0 +1,254 @@
+{
+ "format": 2,
+ "id": "diwan-10",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "المروءة",
+   "verse": {
+    "id": "mutran_wafa",
+    "poet": "خليل مطران",
+    "poet_short": "مطران",
+    "text": "أبكي الوفاء غداة أبكيكا * أبكي المروءة والندى فيكا",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem104951.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 0,
+   "col": 2,
+   "answer": "تزجي",
+   "verse": {
+    "id": "adi_ighann",
+    "poet": "عدي بن الرقاع",
+    "poet_short": "ابن الرقاع",
+    "text": "تزجي أغن كأن إبرة روقه * قلم أصاب من الدواة مدادها",
+    "word_index": 0,
+    "prefix": "",
+    "source": "OpenITI: ديوان عدي بن الرقاع (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0100AH/master/data/0095CadiIbnRiqac/0095CadiIbnRiqac.Diwan/0095CadiIbnRiqac.Diwan.ShamAY0037957-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "تناجيكم",
+   "verse": {
+    "id": "ibnzaydun_nakad",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "نكاد حين تناجيكم ضمائرنا * يقضي علينا الأسى لولا تأسينا",
+    "word_index": 2,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%A3%D8%B6%D8%AD%D9%89-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%A6%D9%8A-%D8%A8%D8%AF%D9%8A%D9%84%D8%A7-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D9%86%D9%8A%D9%86%D8%A7",
+    "text_v": "نَكادُ حينَ تُناجيكُم ضَمائِرُنا * يَقضي عَلَينا الأَسى لَولا تَأَسّينا"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 3,
+   "answer": "رأيت",
+   "verse": {
+    "id": "mutanabbi_layth",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "إذا رأيت نيوب الليث بارزة * فلا تظنن أن الليث يبتسم",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html",
+    "text_v": "إذا رأيتَ نيوبَ الليث بارزةً * فَلا تَظُنَّنَّ أنَّ اللَيثَ يبتَسِمُ"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 2,
+   "col": 4,
+   "answer": "أمن",
+   "verse": {
+    "id": "umar_al_nuam",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "أمن آل نعم أنت غاد فمبكر * غداة غد أم رائح فمهجر",
+    "word_index": 0,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/amn-al-nam-ant-aajd7o"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "المنتأى",
+   "verse": {
+    "id": "nabigha_layl",
+    "poet": "النابغة الذبياني",
+    "poet_short": "النابغة",
+    "text": "فإنك كالليل الذي هو مدركي * وإن خلت أن المنتأى عنك واسع",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1983.html",
+    "text_v": "فَإِنَّكَ كَاللَيلِ الَّذي هُوَ مُدرِكي * وَإِن خِلتُ أَنَّ المُنتَأى عَنكَ واسِعُ"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 3,
+   "col": 2,
+   "answer": "سادوا",
+   "verse": {
+    "id": "afwah_fawda",
+    "poet": "الأفوه الأودي",
+    "poet_short": "الأفوه",
+    "text": "لا يصلح الناس فوضى لا سراة لهم * ولا سراة إذا جهالهم سادوا",
+    "word_index": 12,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-alavoh-audi",
+    "text_v": "لا يَصلُحُ الناسُ فَوضى لا سَراةَ لَهُم * وَلا سَراةَ إِذا جُهّالُهُم سادوا"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 4,
+   "col": 1,
+   "answer": "تشهده",
+   "verse": {
+    "id": "farazdaq_tashahhud",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "ما قال لا قط إلا في تشهده * لولا التشهد كانت لاءه نعم",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 4,
+   "col": 3,
+   "answer": "ليل",
+   "verse": {
+    "id": "husri_layl",
+    "poet": "الحصري القيرواني",
+    "poet_short": "الحصري",
+    "text": "يا ليل الصب متى غده * أقيام الساعة موعده",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%8A%D8%A7-%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B5%D8%A8-%D9%85%D8%AA%D9%89-%D8%BA%D8%AF%D9%87"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 3,
+   "answer": "مات",
+   "verse": {
+    "id": "abutammam_fata",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "فتى مات بين الضرب والطعن ميتة * تقوم مقام النصر إذ فاته النصر",
+    "word_index": 1,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%83%D8%B0%D8%A7-%D9%81%D9%84%D9%8A%D8%AC%D9%84-%D8%A7%D9%84%D8%AE%D8%B7%D8%A8-%D9%88%D9%84%D9%8A%D9%81%D8%AF%D8%AD-%D8%A7%D9%84%D8%A3%D9%85%D8%B1/",
+    "text_v": "فَتىً ماتَ بَينَ الضَربِ وَالطَعنِ ميتَةً * تَقومُ مَقامَ النَصرِ إِذ فاتَهُ النَصرُ"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 6,
+   "col": 3,
+   "answer": "نظر",
+   "verse": {
+    "id": "mutanabbi_ama",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنا الذي نظر الأعمى إلى أدبي * وأسمعت كلماتي من به صمم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10521.html",
+    "text_v": "أَنا الَّذي نَظَرَ الأَعمى إِلى أَدَبي * وَأَسمَعَت كَلِماتي مَن بِهِ صَمَمُ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 3,
+   "answer": "تطق",
+   "verse": {
+    "id": "wannan_hadi",
+    "poet": "ابن الونان",
+    "poet_short": "ابن الونان",
+    "text": "مهلا على رسلك حادي الأينق * ولا تكلفها بما لم تطق",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem165485.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "هنالكا",
+   "verse": {
+    "id": "ibnrumi_maarib",
+    "poet": "ابن الرومي",
+    "poet_short": "ابن الرومي",
+    "text": "وحبب أوطان الرجال إليهم * مآرب قضاها الشباب هنالكا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem65771.html"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "مشيتها",
+   "verse": {
+    "id": "asha_mashy",
+    "poet": "الأعشى",
+    "poet_short": "الأعشى",
+    "text": "كأن مشيتها من بيت جارتها * مر السحابة لا ريث ولا عجل",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21969.html",
+    "text_v": "كَأَنَّ مِشْيَتَهَا مِنْ بَيْتِ جَارَتِهَا * مَرُّ السَّحَابَةِ لاَ رَيْثٌ وَلاَ عَجَلُ"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 1,
+   "col": 1,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "A",
+   "poet_short": "المتنبي"
+  }
+ ],
+ "dense": true,
+ "group": "diwan",
+ "number": 10,
+ "title": "ديوان العرب · 10"
+}

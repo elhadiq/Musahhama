@@ -1,0 +1,240 @@
+{
+ "format": 2,
+ "id": "zuhd-02",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "المشيب",
+   "verse": {
+    "id": "abuatahiya_shabab",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "فيا ليت الشباب يعود يوما * فأخبره بما صنع المشيب",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10339.html",
+    "text_v": "فَيا لَيتَ الشَبابَ يَعودُ يَوماً * فَأُخبِرُهُ بِما صَنَعَ المَشيبُ"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "الوطء",
+   "verse": {
+    "id": "maarri_wat",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "خفف الوطء ما أظن أديم الـ * أرض إلا من هذه الأجساد",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html",
+    "text_v": "خَفِّفِ الْوَطْءَ مَا أَظُنُّ أَدِيمَ الْـ * أَرْضِ إِلَّا مِنْ هَذِهِ الْأَجْسَادِ"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "قريب",
+   "verse": {
+    "id": "ibnhani_mada",
+    "poet": "ابن هانئ الأندلسي",
+    "poet_short": "ابن هانئ",
+    "text": "ألا كل آت قريب المدى * وكل حياة إلى منتهى",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem69106.html",
+    "text_v": "ألا كلُّ آتٍ قريبُ المَدى * وكلُّ حياةٍ إلى مُنْتَهَى"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 3,
+   "answer": "أبقت",
+   "verse": {
+    "id": "sabri_mawt",
+    "poet": "إسماعيل صبري",
+    "poet_short": "إسماعيل صبري",
+    "text": "يا موت هأنذا فخذ * ما أبقت الأيام مني",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem55105.html",
+    "text_v": "يا موتُ هأنَذا فَخُذ * ما أَبقَتِ الأَيّامُ مِنّي"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 2,
+   "answer": "الذخائر",
+   "verse": {
+    "id": "akhtal_dhakhair",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "وإذا افتقرت إلى الذخائر لم تجد * ذخرا يكون كصالح الأعمال",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal",
+    "text_v": "وَإِذا اِفتَقرتَ إِلى الذَخائِرِ لَم تَجِد * ذُخراً يَكونُ كَصالِحِ الأَعمالِ"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 4,
+   "answer": "حكم",
+   "verse": {
+    "id": "shafii",
+    "poet": "ينسب للإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "دع الأيام تفعل ما تشاء * وطب نفسا إذا حكم القضاء",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24737.html",
+    "text_v": "دَعِ الأَيّامَ تَفعَلُ ما تَشاءُ * وَطِب نَفساً إِذا حَكَمَ القَضاءُ"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 3,
+   "answer": "تسلك",
+   "verse": {
+    "id": "abuatahiya_safina",
+    "poet": "أبو العتاهية",
+    "poet_short": "أبو العتاهية",
+    "text": "ترجو النجاة ولم تسلك مسالكها * إن السفينة لا تجري على اليبس",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote197.html",
+    "text_v": "تَرجو النَجاةَ وَلَم تَسلُك مَسالِكَها * إِنَّ السَفينَةَ لا تَجري عَلى اليَبَسِ"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 4,
+   "col": 4,
+   "answer": "ازدياد",
+   "verse": {
+    "id": "maarri_taab",
+    "poet": "أبو العلاء المعري",
+    "poet_short": "المعري",
+    "text": "تعب كلها الحياة فما أعـ * جب إلا من راغب في ازدياد",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem23625.html",
+    "text_v": "تَعَبٌ كُلُّهَا الْحَيَاةُ فَمَا أَعْـ * جَبُ إِلَّا مِنْ رَاغِبٍ فِي ازْدِيَادِ"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 4,
+   "col": 5,
+   "answer": "ناهيا",
+   "verse": {
+    "id": "suhaym_shayb",
+    "poet": "سحيم عبد بني الحسحاس",
+    "poet_short": "سحيم",
+    "text": "عميرة ودع إن تجهزت غاديا * كفى الشيب والإسلام للمرء ناهيا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) نقلا عن أمالي المرزوقي https://diwanalarab.com/%d8%b4%d8%b9%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d8%b3%d8%ad%d9%8a%d9%85-%d8%b9%d8%a8%d8%af-%d8%a8%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d8%b3%d8%ad%d8%a7%d8%b3"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 4,
+   "col": 6,
+   "answer": "تحركها",
+   "verse": {
+    "id": "jubran_akthar",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "وأكثر الناس آلات تحركها * أصابع الدهر يوما ثم تنكسر",
+    "word_index": 3,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/almwakb-o98ezyds"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "الدهر",
+   "verse": {
+    "id": "tarafa_kanz",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "أرى العيش كنزا ناقصا كل ليلة * وما تنقص الأيام والدهر ينفد",
+    "word_index": 10,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd",
+    "text_v": "أَرى العَيشَ كَنزاً ناقِصاً كُلَّ لَيلَةٍ * وَما تَنقُصِ الأَيّامُ وَالدَهرُ يَنفَدِ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "يرى",
+   "verse": {
+    "id": "namir_salama",
+    "poet": "النمر بن تولب",
+    "poet_short": "النمر بن تولب",
+    "text": "يود الفتى طول السلامة والغنى * فكيف يرى طول السلامة يفعل",
+    "word_index": 7,
+    "prefix": "",
+    "source": "OpenITI: حماسة البحتري (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0284Buhturi/0284Buhturi.Hamasa/0284Buhturi.Hamasa.Sham19Y0148535-ara1"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "البدء",
+   "verse": {
+    "id": "jubran_mawt",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "والموت في الأرض لابن الأرض خاتمة * وللأثيري فهو البدء والظفر",
+    "word_index": 9,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/almwakb-o98ezyds"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 6,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "طرفة"
+  }
+ ],
+ "dense": true,
+ "group": "zuhd",
+ "number": 2,
+ "title": "الزهد · 2"
+}

@@ -1,0 +1,272 @@
+{
+ "format": 2,
+ "id": "hikma-03",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "العين",
+   "verse": {
+    "id": "busiri_ramad",
+    "poet": "البوصيري",
+    "poet_short": "البوصيري",
+    "text": "قد تنكر العين ضوء الشمس من رمد * وينكر الفم طعم الماء من سقم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem18097.html",
+    "text_v": "قَدْ تُنْكِرُ الْعَيْنُ ضَوْءَ الشَّمْسِ مِنْ رَمَدٍ * وَيُنْكِرُ الْفَمُ طَعْمَ الْمَاءِ مِنْ سَقَمِ"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "تأكله",
+   "verse": {
+    "id": "ibnmutazz_nar",
+    "poet": "ابن المعتز",
+    "poet_short": "ابن المعتز",
+    "text": "فالنار تأكل بعضها * إن لم تجد ما تأكله",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem26711.html",
+    "text_v": "فَالنارُ تَأكُلُ بَعضَها * إِن لَم تَجِد ما تَأكُلُه"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "الأعراق",
+   "verse": {
+    "id": "hafiz_umm",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "الأم مدرسة إذا أعددتها * أعددت شعبا طيب الأعراق",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10915.html",
+    "text_v": "الأُمُّ مَدرَسَةٌ إِذا أَعدَدتَها * أَعدَدتَ شَعباً طَيِّبَ الأَعراقِ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "زهر",
+   "verse": {
+    "id": "jubran_hubb",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "والحب في الناس أشكال وأكثرها * كالعشب في الحقل لا زهر ولا ثمر",
+    "word_index": 10,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/almwakb-o98ezyds"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 3,
+   "answer": "نفسا",
+   "verse": {
+    "id": "ibnhani_amani",
+    "poet": "ابن هانئ الأندلسي",
+    "poet_short": "ابن هانئ",
+    "text": "وما غر نفسا سوى نفسها * وعمر الفتى من أماني الفتى",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem69106.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 2,
+   "col": 2,
+   "answer": "تلق",
+   "verse": {
+    "id": "bashar_itab",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "إذا كنت في كل الذنوب معاتبا * صديقك لم تلق الذي لا تعاتبه",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem64818.html",
+    "text_v": "إِذا كُنتَ في كُلِّ الذُنوبِ مُعاتِباً * صَديقَكَ لَم تَلقَ الَّذي لا تُعاتِبُه"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 2,
+   "col": 4,
+   "answer": "طول",
+   "verse": {
+    "id": "akhtal_hayat",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "والناس همهم الحياة وما أرى * طول الحياة يزيد غير خبال",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal",
+    "text_v": "وَالناسُ هَمُّهُمُ الحَياةُ وَما أَرى * طولَ الحَياةِ يَزيدُ غَيرَ خَبالِ"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "الأخلاق",
+   "verse": {
+    "id": "rusafi_akhlaq",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "هي الأخلاق تنبت كالنبات * إذا سقيت بماء المكرمات",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem44970.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 4,
+   "col": 4,
+   "answer": "تلعق",
+   "verse": {
+    "id": "hawt_majd",
+    "poet": "ينسب لأبي المحوش الأسدي",
+    "poet_short": "حوط الأسدي",
+    "text": "لا تحسب المجد تمرا أنت آكله * لن تبلغ المجد حتى تلعق الصبرا",
+    "word_index": 11,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D9%84%D9%86-%D8%AA%D8%A8%D9%84%D8%BA%D9%8E-%D8%A7%D9%84%D9%85%D8%AC%D8%AF%D9%8E-%D8%AD%D8%AA%D9%89-%D8%AA%D9%84%D8%B9%D9%8E%D9%82-%D8%A7%D9%84%D8%B5%D8%A8%D9%90%D9%90%D8%B1%D8%A7.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 4,
+   "col": 5,
+   "answer": "أشد",
+   "verse": {
+    "id": "tarafa_qurba",
+    "poet": "طرفة بن العبد",
+    "poet_short": "طرفة",
+    "text": "وظلم ذوي القربى أشد مضاضة * على المرء من وقع الحسام المهند",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-tarafa-ibn-al-abd",
+    "text_v": "وَظُلمُ ذَوي القُربى أَشَدُّ مَضاضَةً * عَلى المَرءِ مِن وَقعِ الحُسامِ المُهَنَّدِ"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 3,
+   "answer": "الشر",
+   "verse": {
+    "id": "gibran_khayr",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "الخير في الناس مصنوع إذا جبروا * والشر في الناس لا يفنى وإن قبروا",
+    "word_index": 7,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 0,
+   "answer": "بقي",
+   "verse": {
+    "id": "bashar_lihaa",
+    "poet": "ينسب إلى بشار بن برد",
+    "poet_short": "بشار",
+    "text": "يعيش المرء ما استحيا بخير * ويبقى العود ما بقي اللحاء",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-bashar-ibn-burd",
+    "text_v": "يَعيشُ المَرءُ ما اِستَحيا بِخَيرٍ * وَيَبقى العودُ ما بَقِيَ اللِحاءُ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "خلقا",
+   "verse": {
+    "id": "hilli_khuluq",
+    "poet": "صفي الدين الحلي",
+    "poet_short": "صفي الدين الحلي",
+    "text": "أتطلب من أخ خلقا جليلا * وخلق الناس من ماء مهين",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-safi-al-din-al-hilli",
+    "text_v": "أَتَطلُبُ مِن أَخٍ خُلُقاً جَليلاً * وَخَلقُ الناسِ مِن ماءٍ مَهينِ"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 2,
+   "answer": "راغبة",
+   "verse": {
+    "id": "abudhuayb_nafs",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "والنفس راغبة إذا رغبتها * فإذا ترد إلى قليل تقنع",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 2,
+   "answer": "تقطيع",
+   "verse": {
+    "id": "shawqi_shir",
+    "poet": "أحمد شوقي",
+    "poet_short": "شوقي",
+    "text": "والشعر ما لم يكن ذكرى وعاطفة * أو حكمة فهو تقطيع وأوزان",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-ahmed-shawqi",
+    "text_v": "وَالشِعرُ ما لَم يَكُن ذِكرى وَعاطِفَةً * أَو حِكمَةً فَهوَ تَقطيعٌ وَأَوزانُ"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 1,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "جبران"
+  }
+ ],
+ "dense": true,
+ "group": "hikma",
+ "number": 3,
+ "title": "الحكمة · 3"
+}

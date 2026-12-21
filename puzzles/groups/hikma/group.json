@@ -1,0 +1,12 @@
+{
+ "id": "hikma",
+ "title": "الحكمة",
+ "subtitle": "خلاصة التجارب",
+ "order": 30,
+ "kind": "غرض",
+ "eras": [],
+ "poets": [],
+ "themes": [
+  "حكمة"
+ ]
+}

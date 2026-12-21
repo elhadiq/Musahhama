@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.3.0';
+const VERSION = '0.4.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -210,7 +210,13 @@ function groupCard(g) {
   return `<div class="gcard" data-g="${esc(g.id)}" role="button" tabindex="0"><span class="orn" aria-hidden="true">${esc(g.title.slice(0, 1))}</span><div><b>${esc(g.title)}</b><br><span>${esc(g.subtitle || '')}</span></div><div><span>${d} / ${g.count}</span><div class="bar"><i style="width:${Math.round(100 * d / Math.max(1, g.count))}%"></i></div></div></div>`;
 }
 function bindGroups(el) { el.querySelectorAll('[data-g]').forEach(c => c.onclick = () => openGroup(c.dataset.g)); }
-async function renderGroups() { await listsReady; $('groupList').innerHTML = GROUPS.map(groupCard).join('') || '<p class="note">لا مجموعات بعد.</p>'; bindGroups($('groupList')); }
+const KINDS = [['عام', 'من كل العصور'], ['عصر', 'حسب العصر'], ['غرض', 'حسب الغرض'], ['ذخائر', 'ذخائر الدواوين']];
+async function renderGroups() {
+  await listsReady;
+  const known = KINDS.map(k => k[0]), sec = (title, gs) => gs.length ? `<h2 class="gsec">${esc(title)}</h2><div class="cards">${gs.map(groupCard).join('')}</div>` : '';
+  const html = KINDS.map(([k, t]) => sec(t, GROUPS.filter(g => (g.kind || 'عصر') === k))).join('') + sec('مجموعات أخرى', GROUPS.filter(g => g.kind && !known.includes(g.kind)));
+  $('groupList').innerHTML = html || '<p class="note">لا مجموعات بعد.</p>'; bindGroups($('groupList'));
+}
 let curGroup = null;
 function openGroup(gid) {
   curGroup = GROUPS.find(g => g.id === gid); if (!curGroup) return;

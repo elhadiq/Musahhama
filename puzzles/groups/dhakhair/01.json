@@ -1,0 +1,279 @@
+{
+ "format": 2,
+ "id": "dhakhair-01",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "الدار",
+   "verse": {
+    "id": "ot_000127",
+    "poet": "مجنون ليلى",
+    "poet_short": "مجنون ليلى",
+    "text": "على أن قرب الدار ليس بنافع * إذا كان من تهواه ليس بذي ود",
+    "word_index": 3,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0075AH/master/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.JK007560-ara1"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "الحرور",
+   "verse": {
+    "id": "ot_000384",
+    "poet": "ابن الرومي",
+    "poet_short": "ابن الرومي",
+    "text": "لم يبق منه وهج الحرور * إلا ضياء في ظروف نور",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0283IbnRumi/0283IbnRumi.Diwan/0283IbnRumi.Diwan.JK007589-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "الذوائب",
+   "verse": {
+    "id": "ot_000317",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "هنالك تلقى الجود حيث تقطعت * تمائمه والمجد مرخى الذوائب",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.JK007583-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "خفيفا",
+   "verse": {
+    "id": "ot_000237",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "ربما يثقل الجليس وإن كا * ن خفيفا في كفة الميزان",
+    "word_index": 7,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار، العقد الفريد https://raw.githubusercontent.com/OpenITI/0175AH/master/data/0167BashsharIbnBurdShacir/0167BashsharIbnBurdShacir.Diwan/0167BashsharIbnBurdShacir.Diwan.JK007613-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "قال",
+   "verse": {
+    "id": "ot_000234",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "إذا قال تم على قوله * ومات العناء بلا أو نعم",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0175AH/master/data/0167BashsharIbnBurdShacir/0167BashsharIbnBurdShacir.Diwan/0167BashsharIbnBurdShacir.Diwan.JK007613-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "محال",
+   "verse": {
+    "id": "ot_000292",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "تعصي الإله وأنت تظهر حبه * هذا محال في القياس بديع",
+    "word_index": 7,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب، العقد الفريد https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0204Shafici/0204Shafici.Diwan/0204Shafici.Diwan.JK007599-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "عليكما",
+   "verse": {
+    "id": "ot_000099",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "إلى الحول ثم اسم السلام عليكما * ومن يبك حولا كاملا فقد اعتذر",
+    "word_index": 5,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0041LabidIbnRabica/0041LabidIbnRabica.Diwan/0041LabidIbnRabica.Diwan.JK007538-ara2"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 4,
+   "answer": "ألذ",
+   "verse": {
+    "id": "ot_000329",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "ولم تعطني الأيام نوما مسكنا * ألذ به إلا بنوم مشرد",
+    "word_index": 6,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.JK007583-ara1"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 4,
+   "answer": "حلو",
+   "verse": {
+    "id": "ot_000299",
+    "poet": "محمد بن حازم الباهلي",
+    "poet_short": "ابن حازم",
+    "text": "صار حلو الناس في العي * ن إذا ما ذيق مرا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0215IbnHazimBahili/0215IbnHazimBahili.Diwan/0215IbnHazimBahili.Diwan.JK007628-ara1"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 3,
+   "answer": "ملح",
+   "verse": {
+    "id": "ot_000369",
+    "poet": "دعبل بن علي",
+    "poet_short": "دعبل",
+    "text": "فاقض ذمامي فإنني رجل * غير ملح عليك في الطلب",
+    "word_index": 6,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار، العقد الفريد https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0246DicbilKhuzaci/0246DicbilKhuzaci.Diwan/0246DicbilKhuzaci.Diwan.JK007615-ara1"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "يمس",
+   "verse": {
+    "id": "ot_000047",
+    "poet": "تأبط شرا",
+    "poet_short": "تأبط شرا",
+    "text": "ما إن يمس الأرض إلا منكب * منه وحرف الساق طي المحمل",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001TaabbataSharran/0001TaabbataSharran.Diwan/0001TaabbataSharran.Diwan.JK007513-ara1"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 6,
+   "col": 5,
+   "answer": "غريب",
+   "verse": {
+    "id": "ot_000296",
+    "poet": "محمد بن حازم الباهلي",
+    "poet_short": "ابن حازم",
+    "text": "رب غريب ناصح الجيب * وابن أب متهم الغيب",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0215IbnHazimBahili/0215IbnHazimBahili.Diwan/0215IbnHazimBahili.Diwan.JK007628-ara1"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "كله",
+   "verse": {
+    "id": "ot_000432",
+    "poet": "ابن نباتة المصري",
+    "poet_short": "ابن نباتة",
+    "text": "رأيت الذي لا كله أنت قادر * عليه ولا عن بعضه أنت صابر",
+    "word_index": 3,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار، شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0768IbnNubataShacir/0768IbnNubataShacir.Diwan/0768IbnNubataShacir.Diwan.JK007636-ara1"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "محارب",
+   "verse": {
+    "id": "ot_000140",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "تنق بلا شيء شيوخ محارب * وما خلتها كانت تريش ولا تبري",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد، محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0100AH/master/data/0090AkhtalShacir/0090AkhtalShacir.Diwan/0090AkhtalShacir.Diwan.JK007544-ara1"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 4,
+   "answer": "سيف",
+   "verse": {
+    "id": "ot_000235",
+    "poet": "بشار بن برد",
+    "poet_short": "بشار",
+    "text": "وما خير كف أمسك الغل أختها * وما خير سيف لم يؤيد بقائم",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار https://raw.githubusercontent.com/OpenITI/0175AH/master/data/0167BashsharIbnBurdShacir/0167BashsharIbnBurdShacir.Diwan/0167BashsharIbnBurdShacir.Diwan.JK007613-ara1"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "أسبابه",
+   "verse": {
+    "id": "ot_000171",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "فلا يبعدن وصل لعزة أصبحت * بعاقبة أسبابه قد تولت",
+    "word_index": 7,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.JK007558-ara1"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 7,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 10,
+   "dir": "A",
+   "poet_short": "الأخطل"
+  }
+ ],
+ "dense": true,
+ "group": "dhakhair",
+ "number": 1,
+ "title": "ذخائر الدواوين · 1"
+}

@@ -1,0 +1,268 @@
+{
+ "format": 2,
+ "id": "umawi-04",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "أركانا",
+   "verse": {
+    "id": "jarir_yasraan",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "يصرعن ذا اللب حتى لا حراك به * وهن أضعف خلق الله أركانا",
+    "word_index": 12,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/ban-alkhlyt-wlw-twat-bqllt1"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "الأعمال",
+   "verse": {
+    "id": "akhtal_dhakhair",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "وإذا افتقرت إلى الذخائر لم تجد * ذخرا يكون كصالح الأعمال",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal",
+    "text_v": "وَإِذا اِفتَقرتَ إِلى الذَخائِرِ لَم تَجِد * ذُخراً يَكونُ كَصالِحِ الأَعمالِ"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "تدرك",
+   "verse": {
+    "id": "jamil_ashtat",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "وقد تلتقي الأشتات بعد تفرق * وقد تدرك الحاجات وهي بعيد",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jamil-buthaina"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "حياء",
+   "verse": {
+    "id": "farazdaq_yughdi",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "يغضي حياء ويغضى من مهابته * فما يكلم إلا حين يبتسم",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html",
+    "text_v": "يُغْضِي حَياءً وَيُغضَى من مَهابَتِه * فَمَا يُكَلَّمُ إلاّ حِينَ يَبْتَسِمُ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 6,
+   "answer": "أمنزلتي",
+   "verse": {
+    "id": "dhurumma_mayy",
+    "poet": "ذو الرمة",
+    "poet_short": "ذو الرمة",
+    "text": "أمنزلتي مي سلام عليكما * هل الأزمن اللائي مضين رواجع",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem29573.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "بيتا",
+   "verse": {
+    "id": "farazdaq_samak",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "إن الذي سمك السماء بنى لنا * بيتا دعائمه أعز وأطول",
+    "word_index": 7,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/in-aldhy-smk-alsma-3y98wv"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "سوى",
+   "verse": {
+    "id": "malik_baki",
+    "poet": "مالك بن الريب",
+    "poet_short": "مالك بن الريب",
+    "text": "تذكرت من يبكي علي فلم أجد * سوى السيف والرمح الرديني باكيا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "موضوع (mawdoo3.com) نقلا عن الديوان https://mawdoo3.com/%D8%B4%D8%B1%D8%AD_%D9%82%D8%B5%D9%8A%D8%AF%D8%A9_%D9%84%D9%85%D8%A7%D9%84%D9%83_%D8%A8%D9%86_%D8%A7%D9%84%D8%B1%D9%8A%D8%A8_%D9%8A%D8%B1%D8%AB%D9%8A_%D9%86%D9%81%D8%B3%D9%87"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 4,
+   "answer": "نعم",
+   "verse": {
+    "id": "umar_al_nuam",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "أمن آل نعم أنت غاد فمبكر * غداة غد أم رائح فمهجر",
+    "word_index": 2,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/amn-al-nam-ant-aajd7o"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 4,
+   "answer": "ابن",
+   "verse": {
+    "id": "jarir_hammal_diyat",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "فجعنا بحمال الديات ابن غالب * وحامي تميم عرضها والمراجم",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem6014.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 3,
+   "answer": "نخشى",
+   "verse": {
+    "id": "majnun_khawali",
+    "poet": "قيس بن الملوح",
+    "poet_short": "المجنون",
+    "text": "تذكرت ليلى والسنين الخواليا * وأيام لا نخشى على اللهو ناهيا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "OpenITI: ديوان قيس بن الملوح (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0075AH/master/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.ShamAY0037853-ara1"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 4,
+   "answer": "بعض",
+   "verse": {
+    "id": "qatami_mutaanni",
+    "poet": "القطامي التغلبي",
+    "poet_short": "القطامي",
+    "text": "قد يدرك المتأني بعض حاجته * وقد يكون مع المستعجل الزلل",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem87546.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 6,
+   "col": 5,
+   "answer": "أنني",
+   "verse": {
+    "id": "tirimmah_baghid",
+    "poet": "الطرماح",
+    "poet_short": "الطرماح",
+    "text": "وقد زادني حبا لنفسي أنني * بغيض إلى كل امرئ غير طائل",
+    "word_index": 4,
+    "prefix": "",
+    "source": "OpenITI: حماسة البحتري (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0284Buhturi/0284Buhturi.Hamasa/0284Buhturi.Hamasa.Sham19Y0148535-ara1"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 6,
+   "col": 3,
+   "answer": "خبال",
+   "verse": {
+    "id": "akhtal_hayat",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "والناس همهم الحياة وما أرى * طول الحياة يزيد غير خبال",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal",
+    "text_v": "وَالناسُ هَمُّهُمُ الحَياةُ وَما أَرى * طولَ الحَياةِ يَزيدُ غَيرَ خَبالِ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "مني",
+   "verse": {
+    "id": "jamil_yamut",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "يموت الهوى مني إذا ما لقيتها * ويحيا إذا فارقتها فيعود",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jamil-buthaina",
+    "text_v": "يَموتُ الهَوى مِنّي إِذا ما لَقيتُها * وَيَحيا إِذا فارَقتُها فَيَعودُ"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الحبيب",
+   "verse": {
+    "id": "jarir_hayaa",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
+    "word_index": 7,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir",
+    "text_v": "لَولا الحَياءُ لَعادَني اِستِعبارُ * وَلَزُرتُ قَبرَكِ وَالحَبيبُ يُزارُ"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 6,
+   "col": 1,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "الأخطل"
+  }
+ ],
+ "dense": true,
+ "group": "umawi",
+ "number": 4,
+ "title": "الأمويون · 4"
+}

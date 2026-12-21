@@ -1,0 +1,252 @@
+{
+ "format": 2,
+ "id": "umawi-06",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "السماء",
+   "verse": {
+    "id": "farazdaq_samak",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "إن الذي سمك السماء بنى لنا * بيتا دعائمه أعز وأطول",
+    "word_index": 3,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/in-aldhy-smk-alsma-3y98wv"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "الناس",
+   "verse": {
+    "id": "akhtal_hayat",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "والناس همهم الحياة وما أرى * طول الحياة يزيد غير خبال",
+    "word_index": 0,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal",
+    "text_v": "وَالناسُ هَمُّهُمُ الحَياةُ وَما أَرى * طولَ الحَياةِ يَزيدُ غَيرَ خَبالِ"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "حاجته",
+   "verse": {
+    "id": "qatami_mutaanni",
+    "poet": "القطامي التغلبي",
+    "poet_short": "القطامي",
+    "text": "قد يدرك المتأني بعض حاجته * وقد يكون مع المستعجل الزلل",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem87546.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "يغضي",
+   "verse": {
+    "id": "farazdaq_yughdi",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "يغضي حياء ويغضى من مهابته * فما يكلم إلا حين يبتسم",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html",
+    "text_v": "يُغْضِي حَياءً وَيُغضَى من مَهابَتِه * فَمَا يُكَلَّمُ إلاّ حِينَ يَبْتَسِمُ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "أغن",
+   "verse": {
+    "id": "adi_ighann",
+    "poet": "عدي بن الرقاع",
+    "poet_short": "ابن الرقاع",
+    "text": "تزجي أغن كأن إبرة روقه * قلم أصاب من الدواة مدادها",
+    "word_index": 1,
+    "prefix": "",
+    "source": "OpenITI: ديوان عدي بن الرقاع (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0100AH/master/data/0095CadiIbnRiqac/0095CadiIbnRiqac.Diwan/0095CadiIbnRiqac.Diwan.ShamAY0037957-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "برواجع",
+   "verse": {
+    "id": "simma_ashiyyat",
+    "poet": "الصمة القشيري",
+    "poet_short": "الصمة",
+    "text": "فليست عشيات الحمى برواجع * عليك ولكن خل عينيك تدمعا",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://aldiwan.net/poem4912.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "لقيتها",
+   "verse": {
+    "id": "jamil_yamut",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "يموت الهوى مني إذا ما لقيتها * ويحيا إذا فارقتها فيعود",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jamil-buthaina",
+    "text_v": "يَموتُ الهَوى مِنّي إِذا ما لَقيتُها * وَيَحيا إِذا فارَقتُها فَيَعودُ"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 4,
+   "answer": "يزل",
+   "verse": {
+    "id": "jamil_aliqtu",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "علقت الهوى منها وليدا فلم يزل * إلى اليوم ينمي حبها ويزيد",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jamil-buthaina"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 3,
+   "answer": "لولا",
+   "verse": {
+    "id": "jarir_hayaa",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "لولا الحياء لعادني استعبار * ولزرت قبرك والحبيب يزار",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir",
+    "text_v": "لَولا الحَياءُ لَعادَني اِستِعبارُ * وَلَزُرتُ قَبرَكِ وَالحَبيبُ يُزارُ"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 4,
+   "answer": "تمتع",
+   "verse": {
+    "id": "jarir_lahd",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "ولقد نظرت وما تمتع نظرة * في اللحد حيث تمكن المحفار",
+    "word_index": 3,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%d9%84%d9%88%d9%84%d8%a7-%d8%a7%d9%84%d8%ad%d9%8a%d8%a7%d8%a1-%d9%84%d8%b9%d8%a7%d8%af%d9%86%d9%8a-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a8%d8%a7%d8%b1-%d8%ac%d8%b1%d9%8a%d8%b1/"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 5,
+   "col": 5,
+   "answer": "سوف",
+   "verse": {
+    "id": "urwa_rizq",
+    "poet": "عروة بن أذينة",
+    "poet_short": "عروة بن أذينة",
+    "text": "لقد علمت وما الإسراف من خلقي * أن الذي هو رزقي سوف يأتيني",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem26637.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "الموت",
+   "verse": {
+    "id": "qatari_sabil_mawt",
+    "poet": "قطري بن الفجاءة",
+    "poet_short": "قطري",
+    "text": "سبيل الموت غاية كل حي * فداعيه لأهل الأرض داعي",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem71139.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "شعاعا",
+   "verse": {
+    "id": "qatari_shuaa",
+    "poet": "قطري بن الفجاءة",
+    "poet_short": "قطري",
+    "text": "أقول لها وقد طارت شعاعا * من الأبطال ويحك لن تراعي",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem71139.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "العاجز",
+   "verse": {
+    "id": "umar_ajiz",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "واستبدت مرة واحدة * إنما العاجز من لا يستبد",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html",
+    "text_v": "وَاِستَبَدَّت مَرَّةً واحِدَةً * إِنَّما العاجِزُ مَن لا يَستَبِد"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 6,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "قطري"
+  }
+ ],
+ "dense": true,
+ "group": "umawi",
+ "number": 6,
+ "title": "الأمويون · 6"
+}

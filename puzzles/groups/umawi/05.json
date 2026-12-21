@@ -1,0 +1,288 @@
+{
+ "format": 2,
+ "id": "umawi-05",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "تلاقيا",
+   "verse": {
+    "id": "majnun_shatitayn",
+    "poet": "قيس بن الملوح",
+    "poet_short": "مجنون ليلى",
+    "text": "وقد يجمع الله الشتيتين بعد ما * يظنان كل الظن ألا تلاقيا",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote89.html",
+    "text_v": "وَقَد يَجمَعِ اللَهُ الشَتيتَينِ بَعدَ ما * يَظُنّانِ كُلَّ الظَنِّ أَلّا تَلاقِيا"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "البيت",
+   "verse": {
+    "id": "farazdaq_bathaa",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "هذا الذي تعرف البطحاء وطأته * والبيت يعرفه والحل والحرم",
+    "word_index": 6,
+    "prefix": "و",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html",
+    "text_v": "هَذا الّذي تَعرِفُ البَطْحاءُ وَطْأتَهُ * وَالبَيْتُ يعْرِفُهُ وَالحِلُّ وَالحَرَمُ"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "عنده",
+   "verse": {
+    "id": "dhurumma_rab",
+    "poet": "ذو الرمة",
+    "poet_short": "ذو الرمة",
+    "text": "وقفت على ربع لمية ناقتي * فما زلت أبكي عنده وأخاطبه",
+    "word_index": 9,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/wqft-ala-rba-lmya-h8t3d7"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "العاجل",
+   "verse": {
+    "id": "jarir_ajil",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إني لآمل منك خيرا عاجلا * والنفس مولعة بحب العاجل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir",
+    "text_v": "إِنّي لَآمُلُ مِنكَ خَيراً عاجِلاً * وَالنَفسُ مولَعَةٌ بِحُبِّ العاجِلِ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 6,
+   "answer": "بنور",
+   "verse": {
+    "id": "jarir_khuzama",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "تغالى فوق أجرعك الخزامى * بنور واستهل بك الغمام",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5991.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "بجنب",
+   "verse": {
+    "id": "malik_ghada",
+    "poet": "مالك بن الريب",
+    "poet_short": "مالك بن الريب",
+    "text": "ألا ليت شعري هل أبيتن ليلة * بجنب الغضى أزجي القلاص النواجيا",
+    "word_index": 7,
+    "prefix": "",
+    "source": "المكتبة الشاملة: أمالي المرزوقي https://shamela.ws/book/722/48"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "بطون",
+   "verse": {
+    "id": "jarir_mataya",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "ألستم خير من ركب المطايا * وأندى العالمين بطون راح",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-jarir",
+    "text_v": "أَلَستُم خَيرَ مَن رَكِبَ المَطايا * وَأَندى العالَمينَ بُطونَ راحِ"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 3,
+   "answer": "بنا",
+   "verse": {
+    "id": "kuthayyir_asii",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "أسيئي بنا أو أحسني لا ملومة * لدينا ولا مقلية إن تقلت",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-Kuthayyir"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 4,
+   "answer": "حور",
+   "verse": {
+    "id": "jarir_uyun",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "إن العيون التي في طرفها حور * قتلننا ثم لم يحيين قتلانا",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem4432.html",
+    "text_v": "إِنَّ العُيونَ الَّتي في طَرفِها حَوَرٌ * قَتَلنَنا ثُمَّ لَم يُحيِينَ قَتلانا"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 0,
+   "answer": "قال",
+   "verse": {
+    "id": "farazdaq_tashahhud",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "ما قال لا قط إلا في تشهده * لولا التشهد كانت لاءه نعم",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5493.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "جعل",
+   "verse": {
+    "id": "akhtal_kalam",
+    "poet": "ينسب إلى الأخطل",
+    "poet_short": "الأخطل",
+    "text": "إن الكلام لفي الفؤاد وإنما * جعل اللسان على الفؤاد دليلا",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-akhtal",
+    "text_v": "إِنَّ الكَلَامَ لَفِي الفُؤَادِ وَإنَّما * جُعِلَ اللِّسَانُ عَلَى الفُؤَادِ دَلِيلَا"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "داء",
+   "verse": {
+    "id": "kuthayyir_hanian",
+    "poet": "كثير عزة",
+    "poet_short": "كثير",
+    "text": "هنيئا مريئا غير داء مخامر * لعزة من أعراضنا ما استحلت",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5695.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "أنف",
+   "verse": {
+    "id": "akhtal_hushd",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "حشد على الحق عيافو الخنا أنف * إذا ألمت بهم مكروهة صبروا",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem6040.html"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 7,
+   "col": 3,
+   "answer": "تجد",
+   "verse": {
+    "id": "umar_hind",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "ليت هندا أنجزتنا ما تعد * وشفت أنفسنا مما تجد",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem42576.html",
+    "text_v": "لَيتَ هِنداً أَنجَزَتنا ما تَعِد * وَشَفَت أَنفُسَنا مِمّا تَجِد"
+   }
+  },
+  {
+   "n": 13,
+   "dir": "A",
+   "row": 8,
+   "col": 2,
+   "answer": "ريعان",
+   "verse": {
+    "id": "jamil_rayan",
+    "poet": "جميل بثينة",
+    "poet_short": "جميل",
+    "text": "ألا ليت ريعان الشباب جديد * ودهرا تولى يا بثين يعود",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem79432.html",
+    "text_v": "أَلا لَيتَ رَيعانَ الشَبابِ جَديدُ * وَدَهراً تَوَلّى يا بُثَينَ يَعودُ"
+   }
+  },
+  {
+   "n": 14,
+   "dir": "A",
+   "row": 9,
+   "col": 2,
+   "answer": "قبل",
+   "verse": {
+    "id": "kuthayyir_buka",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "وما كنت أدري قبل عزة ما البكا * ولا موجعات القلب حتى تولت",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote111.html",
+    "text_v": "وما كنت أَدري قَبلَ عَزَّةَ ما البُكا * وَلا مُوجِعاتِ القَلبِ حَتَّى تَوَلَّتِ"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 2,
+   "h": 2,
+   "w": 2,
+   "n": 7,
+   "dir": "A",
+   "poet_short": "جرير"
+  }
+ ],
+ "dense": true,
+ "group": "umawi",
+ "number": 5,
+ "title": "الأمويون · 5"
+}

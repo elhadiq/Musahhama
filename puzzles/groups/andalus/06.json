@@ -1,0 +1,272 @@
+{
+ "format": 2,
+ "id": "andalus-06",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "ينتسب",
+   "verse": {
+    "id": "ibnbadis_shaab",
+    "poet": "عبد الحميد بن باديس",
+    "poet_short": "ابن باديس",
+    "text": "شعب الجزائر مسلم * وإلى العروبة ينتسب",
+    "word_index": 6,
+    "prefix": "",
+    "source": "شبكة الألوكة (alukah.net) https://www.alukah.net/culture/0/99346/%d9%87%d9%83%d8%b0%d8%a7-%d8%aa%d9%83%d9%84%d9%85-%d8%a7%d8%a8%d9%86-%d8%a8%d8%a7%d8%af%d9%8a%d8%b3/",
+    "text_v": "شعبُ الجزائرِ مسلمٌ * وإلى العُروبةِ يَنْتَسِبْ"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "كرام",
+   "verse": {
+    "id": "rashiq_kiram",
+    "poet": "ابن رشيق القيرواني",
+    "poet_short": "ابن رشيق",
+    "text": "كم كان فيها من كرام سادة * بيض الوجوه شوامخ الإيمان",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25692.html"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "بطحاء",
+   "verse": {
+    "id": "khafaja_nahr",
+    "poet": "ابن خفاجة",
+    "poet_short": "ابن خفاجة",
+    "text": "لله نهر سال في بطحاء * أشهى ورودا من لمى الحسناء",
+    "word_index": 4,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D9%87-%D9%86%D9%87%D8%B1-%D8%B3%D8%A7%D9%84-%D9%81%D9%8A-%D8%A8%D8%B7%D8%AD%D8%A7%D8%A1/",
+    "text_v": "لِلَّهِ نَهرٌ سالَ في بَطحاءِ * أَشهى وُروداً مِن لِمى الحَسناءِ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "بغارب",
+   "verse": {
+    "id": "khafaja_jabal",
+    "poet": "ابن خفاجة",
+    "poet_short": "ابن خفاجة",
+    "text": "وأرعن طماح الذؤابة باذخ * يطاول أعنان السماء بغارب",
+    "word_index": 8,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%A8%D8%B9%D9%8A%D8%B4%D9%83-%D9%87%D9%84-%D8%AA%D8%AF%D8%B1%D9%8A-%D8%A3%D9%87%D9%88%D8%AC-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D8%A8/",
+    "text_v": "وَأَرعَنَ طَمّاحِ الذُؤابَةِ باذِخٍ * يُطاوِلُ أَعنانَ السَماءِ بِغارِبِ"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "طيب",
+   "verse": {
+    "id": "ibnzaydun",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "أضحى التنائي بديلا من تدانينا * وناب عن طيب لقيانا تجافينا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B6%D9%92%D8%AD%D9%8E%D9%89-%D8%A7%D9%84%D8%AA%D9%91%D9%86%D8%A7%D8%A6%D9%8A",
+    "text_v": "أضْحَى التّنائي بَديلاً مِنْ تَدانِينَا * وَنَابَ عَنْ طيبِ لُقْيانَا تجافينَا"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "ثمر",
+   "verse": {
+    "id": "ibnhani_thamar",
+    "poet": "ابن هانئ الأندلسي",
+    "poet_short": "ابن هانئ",
+    "text": "وجنيتم ثمر الوقائع يانعا * بالنصر من ورق الحديد الأخضر",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem69080.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "الأندلس",
+   "verse": {
+    "id": "ibnkhatib_ghayth",
+    "poet": "لسان الدين بن الخطيب",
+    "poet_short": "ابن الخطيب",
+    "text": "جادك الغيث إذا الغيث همى * يا زمان الوصل بالأندلس",
+    "word_index": 9,
+    "prefix": "ب",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem35702.html",
+    "text_v": "جادَكَ الغيْثُ إذا الغيْثُ هَمى * يا زَمانَ الوصْلِ بالأندَلُسِ"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 3,
+   "answer": "الكرى",
+   "verse": {
+    "id": "ibnkhatib_hulm",
+    "poet": "لسان الدين بن الخطيب",
+    "poet_short": "ابن الخطيب",
+    "text": "لم يكن وصلك إلا حلما * في الكرى أو خلسة المختلس",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem35702.html",
+    "text_v": "لمْ يكُنْ وصْلُكَ إلاّ حُلُما * في الكَرَى أو خِلسَةَ المُخْتَلِسِ"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 4,
+   "col": 4,
+   "answer": "شمس",
+   "verse": {
+    "id": "hamra_qabr",
+    "poet": "شاعر الحمراء محمد بن إبراهيم",
+    "poet_short": "شاعر الحمراء",
+    "text": "لله في مراكش قبر به * قد كورت شمس العلا والسؤدد",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem48226.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 4,
+   "col": 5,
+   "answer": "بأرض",
+   "verse": {
+    "id": "dakhil_nakhla",
+    "poet": "عبد الرحمن الداخل",
+    "poet_short": "عبد الرحمن الداخل",
+    "text": "تبدت لنا وسط الرصافة نخلة * تناءت بأرض الغرب عن بلد النخل",
+    "word_index": 7,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem168329.html"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "الماء",
+   "verse": {
+    "id": "khafaja_asil",
+    "poet": "ابن خفاجة",
+    "poet_short": "ابن خفاجة",
+    "text": "والريح تعبث بالغصون وقد جرى * ذهب الأصيل على لجين الماء",
+    "word_index": 10,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D9%87-%D9%86%D9%87%D8%B1-%D8%B3%D8%A7%D9%84-%D9%81%D9%8A-%D8%A8%D8%B7%D8%AD%D8%A7%D8%A1/",
+    "text_v": "وَالريحُ تَعبَثُ بِالغُصونِ وَقَد جَرى * ذَهَبُ الأَصيلِ عَلى لُجَينِ الماءِ"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 6,
+   "answer": "قبل",
+   "verse": {
+    "id": "ibnabdrabbih_firaq",
+    "poet": "ابن عبد ربه",
+    "poet_short": "ابن عبد ربه",
+    "text": "إن يوم الفراق أفظع يوم * ليتني مت قبل يوم الفراق",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem38834.html"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 1,
+   "answer": "أدرك",
+   "verse": {
+    "id": "abbar_adrik",
+    "poet": "ابن الأبار البلنسي",
+    "poet_short": "ابن الأبار",
+    "text": "أدرك بخيلك خيل الله أندلسا * إن السبيل إلى منجاتها درسا",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem25469.html"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "اليوم",
+   "verse": {
+    "id": "ibnzaydun_tafarruq",
+    "poet": "ابن زيدون",
+    "poet_short": "ابن زيدون",
+    "text": "وقد نكون وما يخشى تفرقنا * فاليوم نحن وما يرجى تلاقينا",
+    "word_index": 6,
+    "prefix": "ف",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%A3%D8%B6%D8%AD%D9%89-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%A6%D9%8A-%D8%A8%D8%AF%D9%8A%D9%84%D8%A7-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D9%86%D9%8A%D9%86%D8%A7",
+    "text_v": "وَقَد نَكونُ وَما يُخشى تَفَرُّقُنا * فَاليَومَ نَحنُ وَما يُرجى تَلاقينا"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "أسماء",
+   "verse": {
+    "id": "husri_mamlaka",
+    "poet": "ينسب إلى الحصري القيرواني",
+    "poet_short": "الحصري",
+    "text": "أسماء مملكة في غير موضعها * كالهر يحكي انتفاخا صولة الأسد",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem77173.html",
+    "text_v": "أَسماءُ مَملَكَةٍ في غَيرِ مَوضِعِها * كَالهِرِّ يَحكي اِنتِفاخاً صَولَةَ الأَسَدِ"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 5,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "ابن خفاجة"
+  }
+ ],
+ "dense": true,
+ "group": "andalus",
+ "number": 6,
+ "title": "الأندلس والمغرب · 6"
+}

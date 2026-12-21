@@ -1,0 +1,263 @@
+{
+ "format": 2,
+ "id": "dhakhair-05",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 2,
+   "answer": "متأخر",
+   "verse": {
+    "id": "ot_000289",
+    "poet": "أبو الشيص الخزاعي",
+    "poet_short": "أبو الشيص",
+    "text": "وقف الهوى بي حيث أنت فليس لي * متأخر عنه ولا متقدم",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد، شرح ديوان الحماسة، محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0200AH/master/data/0200AbuShis/0200AbuShis.Diwan/0200AbuShis.Diwan.JK007578-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 3,
+   "answer": "طوعا",
+   "verse": {
+    "id": "ot_000269",
+    "poet": "العباس بن الأحنف",
+    "poet_short": "ابن الأحنف",
+    "text": "إذا ما دعوت الصبر بعدك والبكا * أجاب البكا طوعا ولم يجب الصبر",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0200AH/master/data/0192IbnAhnaf/0192IbnAhnaf.Diwan/0192IbnAhnaf.Diwan.JK007582-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 2,
+   "answer": "أمواله",
+   "verse": {
+    "id": "ot_000367",
+    "poet": "دعبل بن علي",
+    "poet_short": "دعبل",
+    "text": "فتى شقيت أمواله بسماحه * كما شقيت قيس بأرماح تغلب",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0246DicbilKhuzaci/0246DicbilKhuzaci.Diwan/0246DicbilKhuzaci.Diwan.JK007615-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 1,
+   "answer": "عالما",
+   "verse": {
+    "id": "ot_000293",
+    "poet": "الإمام الشافعي",
+    "poet_short": "الشافعي",
+    "text": "تعلم فليس المرء يولد عالما * وليس أخو علم كمن هو جاهل",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0204Shafici/0204Shafici.Diwan/0204Shafici.Diwan.JK007599-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "المثال",
+   "verse": {
+    "id": "ot_000252",
+    "poet": "أبو الشمقمق",
+    "poet_short": "أبو الشمقمق",
+    "text": "لو أرى في الناس حرا * لم أكن في ذا المثال",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0200AH/master/data/0180AbuShamaqmaq/0180AbuShamaqmaq.Diwan/0180AbuShamaqmaq.Diwan.JK007542-ara1"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 3,
+   "col": 1,
+   "answer": "رماحنا",
+   "verse": {
+    "id": "ot_000141",
+    "poet": "الأخطل",
+    "poet_short": "الأخطل",
+    "text": "ولو ببني ذبيان بلت رماحنا * لقرت بهم عيني وباء بهم وتري",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0100AH/master/data/0090AkhtalShacir/0090AkhtalShacir.Diwan/0090AkhtalShacir.Diwan.JK007544-ara1"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 0,
+   "answer": "ريحانة",
+   "verse": {
+    "id": "ot_000068",
+    "poet": "عمرو بن معدي كرب",
+    "poet_short": "ابن معدي كرب",
+    "text": "أمن ريحانة الداعي السميع * يؤرقني وأصحابي هجوع",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب، العقد الفريد، خزانة الأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0021CamrZubaydi/0021CamrZubaydi.Diwan/0021CamrZubaydi.Diwan.JK007536-ara1"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 1,
+   "answer": "طائلا",
+   "verse": {
+    "id": "ot_000109",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "سئلت فلم تبخل ولم تعط طائلا * فسيان لا ذم عليك ولا حمد",
+    "word_index": 5,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد، خزانة الأدب https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0045JarwalIbnAwsHutaya/0045JarwalIbnAwsHutaya.Diwan/0045JarwalIbnAwsHutaya.Diwan.JK007531-ara1"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 4,
+   "col": 4,
+   "answer": "أقل",
+   "verse": {
+    "id": "ot_000091",
+    "poet": "ينسب إلى علي بن أبي طالب",
+    "poet_short": "علي",
+    "text": "ما أكثر الناس لا بل ما أقلهم * الله يعلم أني لم أقل فندا",
+    "word_index": 12,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0040CaliIbnAbiTalib/0040CaliIbnAbiTalib.Diwan/0040CaliIbnAbiTalib.Diwan.JK007540-ara1"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 5,
+   "col": 4,
+   "answer": "يوم",
+   "verse": {
+    "id": "ot_000240",
+    "poet": "السيد الحميري",
+    "poet_short": "السيد الحميري",
+    "text": "فليس بعائد ما فات منه * إلى أحد إلى يوم المآب",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0175AH/master/data/0173SayyidHimyari/0173SayyidHimyari.Diwan/0173SayyidHimyari.Diwan.ShamAY0037888-ara1"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 6,
+   "col": 3,
+   "answer": "عيني",
+   "verse": {
+    "id": "ot_000311",
+    "poet": "محمد بن حازم الباهلي",
+    "poet_short": "ابن حازم",
+    "text": "أهون من منة لقوم * أغض منها جفون عيني",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0215IbnHazimBahili/0215IbnHazimBahili.Diwan/0215IbnHazimBahili.Diwan.JK007628-ara1"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "ناب",
+   "verse": {
+    "id": "ot_000010",
+    "poet": "أوس بن حجر",
+    "poet_short": "أوس",
+    "text": "وإن مقرم منا ذرا حد نابه * تخمط فينا ناب آخر مقرم",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001AwsIbnHajar/0001AwsIbnHajar.Diwan/0001AwsIbnHajar.Diwan.JK007502-ara1"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "شرق",
+   "verse": {
+    "id": "ot_000180",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "فما بين شرق الأرض والغرب كلها * مناد ينادي من فصيح وأعجم",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.JK007558-ara1"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 3,
+   "answer": "نار",
+   "verse": {
+    "id": "ot_000057",
+    "poet": "زهير بن أبي سلمى",
+    "poet_short": "زهير",
+    "text": "نعم الفتى المري أنت إذا هم * حضروا لدى الحجرات نار الموقد",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001ZuhayrIbnAbiSulma/0001ZuhayrIbnAbiSulma.Diwan/0001ZuhayrIbnAbiSulma.Diwan.JK007516-ara1"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 3,
+   "answer": "يبقى",
+   "verse": {
+    "id": "ot_000178",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "تركت الذي يفنى وإن كان مونقا * وآثرت ما يبقى برأي مصمم",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.JK007558-ara1"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 0,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 1,
+   "dir": "A",
+   "poet_short": "أبو الشيص"
+  }
+ ],
+ "dense": true,
+ "group": "dhakhair",
+ "number": 5,
+ "title": "ذخائر الدواوين · 5"
+}

@@ -1,0 +1,254 @@
+{
+ "format": 2,
+ "id": "fakhr-02",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "بيننا",
+   "verse": {
+    "id": "abufiras_sadr",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "ونحن أناس لا توسط بيننا * لنا الصدر دون العالمين أو القبر",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "الضحى",
+   "verse": {
+    "id": "hassan_jafanat",
+    "poet": "حسان بن ثابت",
+    "poet_short": "حسان",
+    "text": "لنا الجفنات الغر يلمعن بالضحى * وأسيافنا يقطرن من نجدة دما",
+    "word_index": 4,
+    "prefix": "ب",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/alm-tsal-alrba-aljdyd-xu2rkw"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "سودد",
+   "verse": {
+    "id": "mihyar_fakhr",
+    "poet": "مهيار الديلمي",
+    "poet_short": "مهيار الديلمي",
+    "text": "وضممت الفخر من أطرافه * سودد الفرس ودين العرب",
+    "word_index": 5,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/aajbt-by-byn-nady-qwmha-8c66aeao"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "يهوى",
+   "verse": {
+    "id": "ibnsana_dahr",
+    "poet": "ابن سناء الملك",
+    "poet_short": "ابن سناء الملك",
+    "text": "سواي يخاف الدهر أو يرهب الردى * وغيري يهوى أن يكون مخلدا",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem2749.html"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 1,
+   "col": 3,
+   "answer": "جليس",
+   "verse": {
+    "id": "mutanabbi_kitab",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أعز مكان في الدنى سرج سابح * وخير جليس في الزمان كتاب",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem9509.html",
+    "text_v": "أَعَزُّ مَكانٍ في الدُنى سَرجُ سابِحٍ * وَخَيرُ جَليسٍ في الزَمانِ كِتابُ"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 2,
+   "col": 2,
+   "answer": "أصلح",
+   "verse": {
+    "id": "wallada_maali",
+    "poet": "ولادة بنت المستكفي",
+    "poet_short": "ولادة",
+    "text": "أنا والله أصلح للمعالي * وأمشي مشيتي وأتيه تيها",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem29566.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "بتحنان",
+   "verse": {
+    "id": "barudi_siwaya",
+    "poet": "محمود سامي البارودي",
+    "poet_short": "البارودي",
+    "text": "سواي بتحنان الأغاريد يطرب * وغيري باللذات يلهو ويعجب",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem71571.html",
+    "text_v": "سِوَايَ بِتَحْنَانِ الأَغَارِيدِ يَطْرَبُ * وَغَيْرِيَ بِاللَّذَّاتِ يَلْهُو وَيُعْجَبُ"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "سألت",
+   "verse": {
+    "id": "antara",
+    "poet": "عنترة بن شداد",
+    "poet_short": "عنترة",
+    "text": "هلا سألت الخيل يا ابنة مالك * إن كنت جاهلة بما لم تعلمي",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem85.html",
+    "text_v": "هَلَّا سَأَلْتِ الخَيْلَ يَا ابْنَةَ مَالِكٍ * إِنْ كُنْتِ جَاهِلَةً بِمَا لَمْ تَعْلَمِي"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 3,
+   "col": 5,
+   "answer": "مجدنا",
+   "verse": {
+    "id": "nabighaj_sama",
+    "poet": "النابغة الجعدي",
+    "poet_short": "النابغة الجعدي",
+    "text": "بلغنا السماء مجدنا وجدودنا * وإنا لنرجو فوق ذلك مظهرا",
+    "word_index": 2,
+    "prefix": "",
+    "source": "OpenITI: خبر شعر النابغة الجعدي لأبي اليمن الكندي (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0625AH/master/data/0613AbuYumnKindi/0613AbuYumnKindi.KhabarShicr/0613AbuYumnKindi.KhabarShicr.Shamela0030750-ara1"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 6,
+   "col": 6,
+   "answer": "جمرة",
+   "verse": {
+    "id": "ibnsana_azm",
+    "poet": "ابن سناء الملك",
+    "poet_short": "ابن سناء الملك",
+    "text": "توقد عزمي يترك الماء جمرة * وحلية حلمي تترك السيف مبردا",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem2749.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "صنت",
+   "verse": {
+    "id": "buhturi_sawn",
+    "poet": "البحتري",
+    "poet_short": "البحتري",
+    "text": "صنت نفسي عما يدنس نفسي * وترفعت عن جدا كل جبس",
+    "word_index": 0,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/snt-nfsy-ama-ydns-kdwe8w",
+    "text_v": "صُنتُ نَفسي عَمّا يُدَنِّسُ نَفسي * وَتَرَفَّعتُ عَن جَدا كُلِّ جِبسِ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 3,
+   "answer": "أنام",
+   "verse": {
+    "id": "mutanabbi_jufun",
+    "poet": "المتنبي",
+    "poet_short": "المتنبي",
+    "text": "أنام ملء جفوني عن شواردها * ويسهر الخلق جراها ويختصم",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quote272.html",
+    "text_v": "أَنامُ مِلءَ جُفوني عَن شَوارِدِها * وَيَسهَرُ الخَلقُ جَرّاها وَيَختَصِمُ"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "الناس",
+   "verse": {
+    "id": "samawal_jahul",
+    "poet": "السموأل",
+    "poet_short": "السموأل",
+    "text": "سلي إن جهلت الناس عنا وعنهم * فليس سواء عالم وجهول",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html",
+    "text_v": "سَلي إِن جَهِلتِ الناسَ عَنّا وَعَنهُمُ * فَلَيسَ سَواءً عالِمٌ وَجَهولُ"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الخلق",
+   "verse": {
+    "id": "hafiz_majd",
+    "poet": "حافظ إبراهيم",
+    "poet_short": "حافظ",
+    "text": "وقف الخلق ينظرون جميعا * كيف أبني قواعد المجد وحدي",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem10675.html",
+    "text_v": "وَقَفَ الخَلقُ يَنظُرونَ جَميعاً * كَيفَ أَبني قَواعِدَ المَجدِ وَحدي"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 6,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "البحتري"
+  }
+ ],
+ "dense": true,
+ "group": "fakhr",
+ "number": 2,
+ "title": "الفخر والحماسة · 2"
+}

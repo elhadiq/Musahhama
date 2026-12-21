@@ -1,0 +1,270 @@
+{
+ "format": 2,
+ "id": "wasf-02",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "الفجاج",
+   "verse": {
+    "id": "shabbi_rih",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "ودمدمت الريح بين الفجاج * وفوق الجبال وتحت الشجر",
+    "word_index": 3,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/idha-alshab-ywma-arad-alhyah-aqlyegrq"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "أثوابها",
+   "verse": {
+    "id": "rusafi_armala",
+    "poet": "معروف الرصافي",
+    "poet_short": "الرصافي",
+    "text": "أثوابها رثة والرجل حافية * والدمع تذرفه في الخد عيناها",
+    "word_index": 0,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/lqytha-lytny-ma-knt-alqaha-2v86pxmc"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "البحر",
+   "verse": {
+    "id": "imru_layl",
+    "poet": "امرؤ القيس",
+    "poet_short": "امرؤ القيس",
+    "text": "وليل كموج البحر أرخى سدوله * علي بأنواع الهموم ليبتلي",
+    "word_index": 2,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%82%D9%81%D8%A7-%D9%86%D8%A8%D9%83-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%AD%D8%A8%D9%8A%D8%A8-%D9%88%D9%85%D9%86%D8%B2%D9%84/",
+    "text_v": "وَلَيلٍ كَمَوجِ البَحرِ أَرخى سُدولَهُ * عَلَيَّ بِأَنواعِ الهُمومِ لِيَبتَلي"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 2,
+   "answer": "سوداء",
+   "verse": {
+    "id": "mutran_shams",
+    "poet": "خليل مطران",
+    "poet_short": "مطران",
+    "text": "والشمس في شفق يسيل نضاره * فوق العقيق على ذرى سوداء",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem631.html",
+    "text_v": "وَالشَّمْسُ في شَفَقٍ يَسِيلُ نُضَارُهُ * فَوْقَ العَقِيقِ عَلَى ذُرَىً سَوْدَاءِ"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 3,
+   "col": 3,
+   "answer": "أهل",
+   "verse": {
+    "id": "khafaja_andalus",
+    "poet": "ابن خفاجة",
+    "poet_short": "ابن خفاجة",
+    "text": "يا أهل أندلس لله دركم * ماء وظل وأنهار وأشجار",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem12943.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 6,
+   "answer": "للغروب",
+   "verse": {
+    "id": "mutran_ghurub",
+    "poet": "خليل مطران",
+    "poet_short": "مطران",
+    "text": "يا للغروب وما به من عبرة * للمستهام وعبرة للرائي",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem631.html",
+    "text_v": "يَا لَلْغُرُوبِ وَمَا بهِ مِنْ عِبْرَةٍ * لِلْمُسْتَهَامِ وَعِبْرَةٍ لِلرَّائي"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "A",
+   "row": 4,
+   "col": 4,
+   "answer": "رمل",
+   "verse": {
+    "id": "emir_sahraa",
+    "poet": "الأمير عبد القادر الجزائري",
+    "poet_short": "الأمير عبد القادر",
+    "text": "أو كنت أصبحت في الصحراء مرتقيا * بساط رمل به الحصباء كالدرر",
+    "word_index": 8,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem47689.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 5,
+   "col": 3,
+   "answer": "بعد",
+   "verse": {
+    "id": "gibran_nay",
+    "poet": "جبران خليل جبران",
+    "poet_short": "جبران",
+    "text": "أعطني الناي وغن فالغنا سر الخلود * وأنين الناي يبقى بعد أن يفنى الوجود",
+    "word_index": 10,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem102221.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "A",
+   "row": 5,
+   "col": 2,
+   "answer": "تبشر",
+   "verse": {
+    "id": "yaziji_atyar",
+    "poet": "إبراهيم اليازجي",
+    "poet_short": "اليازجي",
+    "text": "هتفت تبشر بالضحى الأطيار * فاستيقظت لهتافها الأزهار",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem67069.html",
+    "text_v": "هَتَفَتْ تُبَشِّرُ بِالضُّحى الأَطيارُ * فَاِستَيقَظَت لِهُتافِها الأَزهارُ"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 1,
+   "answer": "عنبر",
+   "verse": {
+    "id": "ibnmutazz_zawraq",
+    "poet": "عبد الله بن المعتز",
+    "poet_short": "ابن المعتز",
+    "text": "وانظر إليه كزورق من فضة * قد أثقلته حمولة من عنبر",
+    "word_index": 10,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/ahla-bftr-qd-anal-cqk31q",
+    "text_v": "وَاِنظُر إِلَيهِ كَزَورَقٍ مِن فِضَّةٍ * قَد أَثقَلَتهُ حُمولَةٌ مِن عَنبَرِ"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 7,
+   "col": 2,
+   "answer": "سنا",
+   "verse": {
+    "id": "ibnkhatib_rawd",
+    "poet": "لسان الدين بن الخطيب",
+    "poet_short": "ابن الخطيب",
+    "text": "والحيا قد جلل الروض سنا * فثغور الزهر فيه تبسم",
+    "word_index": 4,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem35702.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "D",
+   "row": 7,
+   "col": 4,
+   "answer": "جرى",
+   "verse": {
+    "id": "khafaja_asil",
+    "poet": "ابن خفاجة",
+    "poet_short": "ابن خفاجة",
+    "text": "والريح تعبث بالغصون وقد جرى * ذهب الأصيل على لجين الماء",
+    "word_index": 4,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D9%87-%D9%86%D9%87%D8%B1-%D8%B3%D8%A7%D9%84-%D9%81%D9%8A-%D8%A8%D8%B7%D8%AD%D8%A7%D8%A1/",
+    "text_v": "وَالريحُ تَعبَثُ بِالغُصونِ وَقَد جَرى * ذَهَبُ الأَصيلِ عَلى لُجَينِ الماءِ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "D",
+   "row": 7,
+   "col": 5,
+   "answer": "عفت",
+   "verse": {
+    "id": "labid_diyar",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "عفت الديار محلها فمقامها * بمنى تأبد غولها فرجامها",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah",
+    "text_v": "عَفَتِ الدِيارُ مَحَلُّها فَمُقامُها * بِمَنىً تَأَبَّدَ غَولُها فَرِجامُها"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "بنور",
+   "verse": {
+    "id": "jarir_khuzama",
+    "poet": "جرير",
+    "poet_short": "جرير",
+    "text": "تغالى فوق أجرعك الخزامى * بنور واستهل بك الغمام",
+    "word_index": 5,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem5991.html"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "رأى",
+   "verse": {
+    "id": "buhturi_birka",
+    "poet": "البحتري",
+    "poet_short": "البحتري",
+    "text": "يا من رأى البركة الحسناء رؤيتها * والآنسات إذا لاحت مغانيها",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem66851.html"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 3,
+   "col": 1,
+   "h": 2,
+   "w": 2,
+   "n": 4,
+   "dir": "A",
+   "poet_short": "ابن خفاجة"
+  }
+ ],
+ "dense": true,
+ "group": "wasf",
+ "number": 2,
+ "title": "الوصف · 2"
+}

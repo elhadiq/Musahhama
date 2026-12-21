@@ -1,0 +1,279 @@
+{
+ "format": 2,
+ "id": "dhakhair-07",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "أعطافه",
+   "verse": {
+    "id": "ot_000113",
+    "poet": "معاوية بن أبي سفيان",
+    "poet_short": "معاوية",
+    "text": "يصرف بالقول اللسان إذا انتحى * وينظر في أعطافه نظر الصقر",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: عيون الأخبار، العقد الفريد https://raw.githubusercontent.com/OpenITI/0075AH/master/data/0060MucawiyaIbnAbiSufyan/0060MucawiyaIbnAbiSufyan.Diwan/0060MucawiyaIbnAbiSufyan.Diwan.JK007541-ara1"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "تنازعني",
+   "verse": {
+    "id": "ot_000158",
+    "poet": "عمر بن أبي ربيعة",
+    "poet_short": "ابن أبي ربيعة",
+    "text": "تنازعني حرصا على الماء رأسها * ومن دون ما تهوى قليب معور",
+    "word_index": 0,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0100AH/master/data/0093IbnAbiRabica/0093IbnAbiRabica.Diwan/0093IbnAbiRabica.Diwan.JK007556-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "الشيب",
+   "verse": {
+    "id": "ot_000385",
+    "poet": "ابن الرومي",
+    "poet_short": "ابن الرومي",
+    "text": "لسنا نراها حق رؤيتها * إلا زمان الشيب والهرم",
+    "word_index": 7,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0283IbnRumi/0283IbnRumi.Diwan/0283IbnRumi.Diwan.JK007589-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "الجن",
+   "verse": {
+    "id": "ot_000204",
+    "poet": "ذو الرمة",
+    "poet_short": "ذو الرمة",
+    "text": "بلادا يبيت البوم يدعو بناته * بها ومن الأصداء والجن سامر",
+    "word_index": 9,
+    "prefix": "و",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0117DhuRumma/0117DhuRumma.Diwan/0117DhuRumma.Diwan.JK007551-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "رونق",
+   "verse": {
+    "id": "ot_000061",
+    "poet": "الأعشى",
+    "poet_short": "الأعشى",
+    "text": "ترى الجود يجري ظاهرا فوق وجهه * كما زان متن الهندواني رونق",
+    "word_index": 11,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0007MaymunIbnQaysAcsha/0007MaymunIbnQaysAcsha.Diwan/0007MaymunIbnQaysAcsha.Diwan.JK007503-ara1.completed"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "الشعاع",
+   "verse": {
+    "id": "ot_000029",
+    "poet": "قيس بن الخطيم",
+    "poet_short": "ابن الخطيم",
+    "text": "طعنت ابن عبد القيس طعنة ثائر * لها نفذ لولا الشعاع أضاءها",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة، خزانة الأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001QaysIbnKhatim/0001QaysIbnKhatim.Diwan/0001QaysIbnKhatim.Diwan.JK007527-ara1"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 3,
+   "col": 4,
+   "answer": "جلل",
+   "verse": {
+    "id": "ot_000105",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "وأرى أربد قد فارقني * ومن الأرزاء رزء ذو جلل",
+    "word_index": 9,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0041LabidIbnRabica/0041LabidIbnRabica.Diwan/0041LabidIbnRabica.Diwan.JK007538-ara2"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "A",
+   "row": 4,
+   "col": 4,
+   "answer": "نسج",
+   "verse": {
+    "id": "ot_000332",
+    "poet": "أبو تمام",
+    "poet_short": "أبو تمام",
+    "text": "وألبسني ثوبا من الحزن والأسى * هلال عليه نسج ثوب من الترب",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.JK007583-ara1"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 5,
+   "col": 3,
+   "answer": "رمل",
+   "verse": {
+    "id": "ot_000054",
+    "poet": "طفيل الغنوي",
+    "poet_short": "طفيل الغنوي",
+    "text": "فلما بدا دمخ وأعرض دونه * غوارب من رمل تلوح شواكله",
+    "word_index": 8,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001TufaylGhanawi/0001TufaylGhanawi.Diwan/0001TufaylGhanawi.Diwan.JK007519-ara1"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 6,
+   "col": 4,
+   "answer": "رفاق",
+   "verse": {
+    "id": "ot_000200",
+    "poet": "ذو الرمة",
+    "poet_short": "ذو الرمة",
+    "text": "قياما ينظرون إلى بلال * رفاق الحج أبصرت الهلالا",
+    "word_index": 5,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: خزانة الأدب https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0117DhuRumma/0117DhuRumma.Diwan/0117DhuRumma.Diwan.JK007551-ara1"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 6,
+   "col": 5,
+   "answer": "عذر",
+   "verse": {
+    "id": "ot_000358",
+    "poet": "عبد الصمد بن المعذل",
+    "poet_short": "ابن المعذل",
+    "text": "ليس لي عذر وعندي بلغة * إنما العذر لمن لا يستطيع",
+    "word_index": 2,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0240CabdSamadIbnMucadhdhal/0240CabdSamadIbnMucadhdhal.Diwan/0240CabdSamadIbnMucadhdhal.Diwan.JK007619-ara1"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "D",
+   "row": 6,
+   "col": 6,
+   "answer": "غريب",
+   "verse": {
+    "id": "ot_000013",
+    "poet": "علقمة الفحل",
+    "poet_short": "علقمة الفحل",
+    "text": "فلا تحرمني نائلا عن جنابة * فإني امرؤ وسط القباب غريب",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0025AH/master/data/0001CalqamaFahl/0001CalqamaFahl.Diwan/0001CalqamaFahl.Diwan.JK007522-ara1"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 6,
+   "col": 2,
+   "answer": "عمر",
+   "verse": {
+    "id": "ot_000183",
+    "poet": "كثير عزة",
+    "poet_short": "كثير عزة",
+    "text": "ومن عمر برئت ومن عتيق * غداة دعي أمير المؤمنينا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: العقد الفريد https://raw.githubusercontent.com/OpenITI/0125AH/master/data/0105KuthayyirCazza/0105KuthayyirCazza.Diwan/0105KuthayyirCazza.Diwan.JK007558-ara1"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "آلف",
+   "verse": {
+    "id": "ot_000417",
+    "poet": "كشاجم",
+    "poet_short": "كشاجم",
+    "text": "أبعد مصاب الأم آلف مضجعا * وآوى إلى خفض من العيش أو ظل",
+    "word_index": 3,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: محاضرات الأدباء https://raw.githubusercontent.com/OpenITI/0375AH/master/data/0360KushajimShacir/0360KushajimShacir.Diwan/0360KushajimShacir.Diwan.JK007626-ara1"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 8,
+   "col": 2,
+   "answer": "عواري",
+   "verse": {
+    "id": "ot_000277",
+    "poet": "أبو نواس",
+    "poet_short": "أبو نواس",
+    "text": "فأرخ عليها ستر معروفك الذي * سترت به قدما علي عواري",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: الكامل في للغة والأدب https://raw.githubusercontent.com/OpenITI/0200AH/master/data/0198AbuNuwasShacir/0198AbuNuwasShacir.Diwan/0198AbuNuwasShacir.Diwan.JK007604-ara1"
+   }
+  },
+  {
+   "n": 12,
+   "dir": "A",
+   "row": 9,
+   "col": 3,
+   "answer": "ضقت",
+   "verse": {
+    "id": "ot_000266",
+    "poet": "مروان بن أبي حفصة",
+    "poet_short": "ابن أبي حفصة",
+    "text": "بلى قد وسعت الجود والجود ميت * ولو كان حيا ضقت حتى تصدعا",
+    "word_index": 10,
+    "prefix": "",
+    "source": "ديوانه (نص مفتوح، OpenITI)، وشاهده في: شرح ديوان الحماسة، خزانة الأدب https://raw.githubusercontent.com/OpenITI/0200AH/master/data/0182MarwanIbnAbiHafsa/0182MarwanIbnAbiHafsa.Diwan/0182MarwanIbnAbiHafsa.Diwan.JK007561-ara1"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 8,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 11,
+   "dir": "A",
+   "poet_short": "أبو نواس"
+  }
+ ],
+ "dense": true,
+ "group": "dhakhair",
+ "number": 7,
+ "title": "ذخائر الدواوين · 7"
+}

@@ -1,0 +1,221 @@
+{
+ "format": 2,
+ "id": "fakhr-05",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "تنبهوا",
+   "verse": {
+    "id": "yaziji_tanabbahu",
+    "poet": "إبراهيم اليازجي",
+    "poet_short": "اليازجي",
+    "text": "تنبهوا واستفيقوا أيها العرب * فقد طمى الخطب حتى غاصت الركب",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem67087.html",
+    "text_v": "تَنَبَهوا وَاستَفيقوا أَيُّها العَرَب * فَقَد طَمى الخَطبُ حَتّى غاصَتِ الرُّكَبُ"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "ساجدينا",
+   "verse": {
+    "id": "amr_kulthum",
+    "poet": "عمرو بن كلثوم",
+    "poet_short": "ابن كلثوم",
+    "text": "إذا بلغ الفطام لنا صبي * تخر له الجبابر ساجدينا",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem311.html",
+    "text_v": "إِذَا بَلَغَ الفِطَامَ لَنَا صَبِيٌّ * تَخِرُّ لَهُ الجَبَابِرُ سَاجِديْنَا"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "الأرض",
+   "verse": {
+    "id": "shanfara_manan",
+    "poet": "الشنفرى",
+    "poet_short": "الشنفرى",
+    "text": "وفي الأرض منأى للكريم عن الأذى * وفيها لمن خاف القلى متعزل",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1219.html",
+    "text_v": "وَفي الأَرضِ مَنأى لِلكَريمِ عَنِ الأَذى * وَفيها لِمَن خافَ القِلى مُتَعَزَّلُ"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "أنني",
+   "verse": {
+    "id": "tirimmah_baghid",
+    "poet": "الطرماح",
+    "poet_short": "الطرماح",
+    "text": "وقد زادني حبا لنفسي أنني * بغيض إلى كل امرئ غير طائل",
+    "word_index": 4,
+    "prefix": "",
+    "source": "OpenITI: حماسة البحتري (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0300AH/master/data/0284Buhturi/0284Buhturi.Hamasa/0284Buhturi.Hamasa.Sham19Y0148535-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "سمك",
+   "verse": {
+    "id": "farazdaq_samak",
+    "poet": "الفرزدق",
+    "poet_short": "الفرزدق",
+    "text": "إن الذي سمك السماء بنى لنا * بيتا دعائمه أعز وأطول",
+    "word_index": 2,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/in-aldhy-smk-alsma-3y98wv"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 3,
+   "answer": "للمعالي",
+   "verse": {
+    "id": "wallada_maali",
+    "poet": "ولادة بنت المستكفي",
+    "poet_short": "ولادة",
+    "text": "أنا والله أصلح للمعالي * وأمشي مشيتي وأتيه تيها",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem29566.html"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 3,
+   "col": 4,
+   "answer": "الجزائر",
+   "verse": {
+    "id": "ibnbadis_shaab",
+    "poet": "عبد الحميد بن باديس",
+    "poet_short": "ابن باديس",
+    "text": "شعب الجزائر مسلم * وإلى العروبة ينتسب",
+    "word_index": 1,
+    "prefix": "",
+    "source": "شبكة الألوكة (alukah.net) https://www.alukah.net/culture/0/99346/%d9%87%d9%83%d8%b0%d8%a7-%d8%aa%d9%83%d9%84%d9%85-%d8%a7%d8%a8%d9%86-%d8%a8%d8%a7%d8%af%d9%8a%d8%b3/",
+    "text_v": "شعبُ الجزائرِ مسلمٌ * وإلى العُروبةِ يَنْتَسِبْ"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 3,
+   "col": 5,
+   "answer": "مكرمة",
+   "verse": {
+    "id": "emir_makrama",
+    "poet": "الأمير عبد القادر الجزائري",
+    "poet_short": "الأمير عبد القادر",
+    "text": "لنا في كل مكرمة مجال * ومن فوق السماك لنا رجال",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem47692.html"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 3,
+   "col": 6,
+   "answer": "سأعيش",
+   "verse": {
+    "id": "shabbi_nasr",
+    "poet": "أبو القاسم الشابي",
+    "poet_short": "الشابي",
+    "text": "سأعيش رغم الداء والأعداء * كالنسر فوق القمة الشماء",
+    "word_index": 0,
+    "prefix": "",
+    "source": "عالم الأدب (adabworld.com) https://adabworld.com/poems/saaysh-rghm-alda-walaada-e1fa8wj8"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 6,
+   "col": 3,
+   "answer": "عزمي",
+   "verse": {
+    "id": "ibnsana_azm",
+    "poet": "ابن سناء الملك",
+    "poet_short": "ابن سناء الملك",
+    "text": "توقد عزمي يترك الماء جمرة * وحلية حلمي تترك السيف مبردا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem2749.html"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 8,
+   "col": 1,
+   "answer": "الليلة",
+   "verse": {
+    "id": "abufiras",
+    "poet": "أبو فراس الحمداني",
+    "poet_short": "أبو فراس",
+    "text": "سيذكرني قومي إذا جد جدهم * وفي الليلة الظلماء يفتقد البدر",
+    "word_index": 7,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) https://www.diwanalarab.com/%D8%A3%D8%B1%D8%A7%D9%83-%D8%B9%D8%B5%D9%8A-%D8%A7%D9%84%D8%AF%D9%85%D8%B9.html",
+    "text_v": "سَيَذكُرُني قَومي إِذا جَدَّ جِدُّهُم * وَفي اللَيلَةِ الظَلماءِ يُفتَقَدُ البَدرُ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "تعيرنا",
+   "verse": {
+    "id": "samawal_kiram",
+    "poet": "السموأل",
+    "poet_short": "السموأل",
+    "text": "تعيرنا أنا قليل عديدنا * فقلت لها إن الكرام قليل",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem1201.html",
+    "text_v": "تُعَيِّرُنا أَنّا قَليلٌ عَديدُنا * فَقُلتُ لَها إِنَّ الكِرامَ قَليلُ"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 6,
+   "col": 1,
+   "h": 2,
+   "w": 2,
+   "n": 8,
+   "dir": "A",
+   "poet_short": "ابن سناء الملك"
+  }
+ ],
+ "dense": true,
+ "group": "fakhr",
+ "number": 5,
+ "title": "الفخر والحماسة · 5"
+}

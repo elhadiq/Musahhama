@@ -1,0 +1,253 @@
+{
+ "format": 2,
+ "id": "mukhadram-06",
+ "width": 7,
+ "height": 10,
+ "words": [
+  {
+   "n": 1,
+   "dir": "A",
+   "row": 0,
+   "col": 1,
+   "answer": "مكبول",
+   "verse": {
+    "id": "kaab",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "بانت سعاد فقلبي اليوم متبول * متيم إثرها لم يفد مكبول",
+    "word_index": 10,
+    "prefix": "",
+    "source": "إسلام أونلاين (islamonline.net) https://islamonline.net/31918"
+   }
+  },
+  {
+   "n": 1,
+   "dir": "D",
+   "row": 1,
+   "col": 0,
+   "answer": "الذين",
+   "verse": {
+    "id": "labid_akhnaf",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "ذهب الذين يعاش في أكنافهم * وبقيت في خلف كجلد الأجرب",
+    "word_index": 1,
+    "prefix": "",
+    "source": "OpenITI: ديوان لبيد بن ربيعة (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0050AH/master/data/0041LabidIbnRabica/0041LabidIbnRabica.Diwan/0041LabidIbnRabica.Diwan.Shamela0035077-ara1"
+   }
+  },
+  {
+   "n": 2,
+   "dir": "D",
+   "row": 1,
+   "col": 6,
+   "answer": "السماء",
+   "verse": {
+    "id": "nabighaj_sama",
+    "poet": "النابغة الجعدي",
+    "poet_short": "النابغة الجعدي",
+    "text": "بلغنا السماء مجدنا وجدودنا * وإنا لنرجو فوق ذلك مظهرا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "OpenITI: خبر شعر النابغة الجعدي لأبي اليمن الكندي (نص المكتبة الشاملة) https://raw.githubusercontent.com/OpenITI/0625AH/master/data/0613AbuYumnKindi/0613AbuYumnKindi.KhabarShicr/0613AbuYumnKindi.KhabarShicr.Shamela0030750-ara1"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "A",
+   "row": 1,
+   "col": 2,
+   "answer": "عقدوا",
+   "verse": {
+    "id": "hutayaa_inaj",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "قوم إذا عقدوا عقدا لجارهم * شدوا العناج وشدوا فوقه الكربا",
+    "word_index": 2,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21638.html"
+   }
+  },
+  {
+   "n": 3,
+   "dir": "D",
+   "row": 2,
+   "col": 1,
+   "answer": "غاديا",
+   "verse": {
+    "id": "suhaym_shayb",
+    "poet": "سحيم عبد بني الحسحاس",
+    "poet_short": "سحيم",
+    "text": "عميرة ودع إن تجهزت غاديا * كفى الشيب والإسلام للمرء ناهيا",
+    "word_index": 4,
+    "prefix": "",
+    "source": "ديوان العرب (diwanalarab.com) نقلا عن أمالي المرزوقي https://diwanalarab.com/%d8%b4%d8%b9%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d8%b3%d8%ad%d9%8a%d9%85-%d8%b9%d8%a8%d8%af-%d8%a8%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d8%b3%d8%ad%d8%a7%d8%b3"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "A",
+   "row": 2,
+   "col": 3,
+   "answer": "قوم",
+   "verse": {
+    "id": "hutayaa_awfaw",
+    "poet": "الحطيئة",
+    "poet_short": "الحطيئة",
+    "text": "أولئك قوم إن بنوا أحسنوا البنى * وإن عاهدوا أوفوا وإن عقدوا شدوا",
+    "word_index": 1,
+    "prefix": "",
+    "source": "المعرفة (marefa.org) https://www.marefa.org/%D8%A7%D9%84%D8%AD%D8%B7%D9%8A%D8%A6%D8%A9"
+   }
+  },
+  {
+   "n": 4,
+   "dir": "D",
+   "row": 3,
+   "col": 2,
+   "answer": "النساء",
+   "verse": {
+    "id": "hassan_ajmal",
+    "poet": "حسان بن ثابت",
+    "poet_short": "حسان",
+    "text": "وأحسن منك لم تر قط عيني * وأجمل منك لم تلد النساء",
+    "word_index": 11,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hassan-ibn-thabit",
+    "text_v": "وَأَحسَنُ مِنكَ لَم تَرَ قَطُّ عَيني * وَأَجمَلُ مِنكَ لَم تَلِدِ النِساءُ"
+   }
+  },
+  {
+   "n": 5,
+   "dir": "D",
+   "row": 4,
+   "col": 3,
+   "answer": "رسم",
+   "verse": {
+    "id": "hassan_tayba",
+    "poet": "حسان بن ثابت",
+    "poet_short": "حسان",
+    "text": "بطيبة رسم للرسول ومعهد * منير وقد تعفو الرسوم وتهمد",
+    "word_index": 1,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21547.html"
+   }
+  },
+  {
+   "n": 6,
+   "dir": "D",
+   "row": 4,
+   "col": 4,
+   "answer": "الهداة",
+   "verse": {
+    "id": "khansa_alam",
+    "poet": "الخنساء",
+    "poet_short": "الخنساء",
+    "text": "وإن صخرا لتأتم الهداة به * كأنه علم في رأسه نار",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21079.html",
+    "text_v": "وإنّ صَخراً لَتَأتَمّ الهُداة بِهِ * كَأنّهُ عَلَمٌ في رأسِهِ نارُ"
+   }
+  },
+  {
+   "n": 7,
+   "dir": "D",
+   "row": 4,
+   "col": 5,
+   "answer": "عفت",
+   "verse": {
+    "id": "labid_diyar",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "عفت الديار محلها فمقامها * بمنى تأبد غولها فرجامها",
+    "word_index": 0,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah",
+    "text_v": "عَفَتِ الدِيارُ مَحَلُّها فَمُقامُها * بِمَنىً تَأَبَّدَ غَولُها فَرِجامُها"
+   }
+  },
+  {
+   "n": 8,
+   "dir": "A",
+   "row": 6,
+   "col": 1,
+   "answer": "اسمه",
+   "verse": {
+    "id": "hassan_ism",
+    "poet": "ينسب إلى حسان بن ثابت",
+    "poet_short": "حسان",
+    "text": "وشق له من اسمه ليجله * فذو العرش محمود وهذا محمد",
+    "word_index": 3,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-hassan-ibn-thabit"
+   }
+  },
+  {
+   "n": 9,
+   "dir": "A",
+   "row": 7,
+   "col": 2,
+   "answer": "الدهر",
+   "verse": {
+    "id": "abudhuayb_tajallud",
+    "poet": "أبو ذؤيب الهذلي",
+    "poet_short": "أبو ذؤيب",
+    "text": "وتجلدي للشامتين أريهم * أني لريب الدهر لا أتضعضع",
+    "word_index": 6,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem24106.html",
+    "text_v": "وَتَجَلُّدي لِلشامِتينَ أُريهِمُ * أَنّي لَرَيبِ الدَهرِ لا أَتَضَعضَعُ"
+   }
+  },
+  {
+   "n": 10,
+   "dir": "A",
+   "row": 8,
+   "col": 4,
+   "answer": "آلة",
+   "verse": {
+    "id": "kaab_hadba",
+    "poet": "كعب بن زهير",
+    "poet_short": "كعب",
+    "text": "كل ابن أنثى وإن طالت سلامته * يوما على آلة حدباء محمول",
+    "word_index": 9,
+    "prefix": "",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/poem21877.html",
+    "text_v": "كُلُ اِبنِ أُنثى وَإِن طالَت سَلامَتُهُ * يَوماً عَلى آلَةٍ حَدباءَ مَحمولُ"
+   }
+  },
+  {
+   "n": 11,
+   "dir": "A",
+   "row": 9,
+   "col": 1,
+   "answer": "الشهاب",
+   "verse": {
+    "id": "labid_shihab",
+    "poet": "لبيد بن ربيعة",
+    "poet_short": "لبيد",
+    "text": "وما المرء إلا كالشهاب وضوئه * يحور رمادا بعد إذ هو ساطع",
+    "word_index": 3,
+    "prefix": "ك",
+    "source": "الديوان (aldiwan.net) https://www.aldiwan.net/quotes-poet-labid-ibn-rabiah",
+    "text_v": "وَما المَرءُ إِلّا كَالشِهابِ وَضَوئِهِ * يَحورُ رَماداً بَعدَ إِذ هُوَ ساطِعُ"
+   }
+  }
+ ],
+ "images": [
+  {
+   "row": 7,
+   "col": 0,
+   "h": 2,
+   "w": 2,
+   "n": 9,
+   "dir": "A",
+   "poet_short": "أبو ذؤيب"
+  }
+ ],
+ "dense": true,
+ "group": "mukhadram",
+ "number": 6,
+ "title": "صدر الإسلام · 6"
+}
