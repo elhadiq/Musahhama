@@ -514,6 +514,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden && cur
 let listsReady;
 (async function boot() {
   if (native) { try { const st = await Host.settings(); IMG_BASE = st.base || ''; } catch (e) {} }
+  else $('dlApp').hidden = false;  // زر تنزيل التطبيق في نسخة المتصفح فقط
   const c = await Host.get('config.json', 'remote'); CFG = c ? c.data : {};
   listsReady = loadLists();
   const q = new URLSearchParams(location.search);
