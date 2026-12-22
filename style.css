@@ -203,3 +203,8 @@ button.say.on{opacity:.6}
 .c.mine{box-shadow:inset 0 -4px 0 #2e9d5b}
 .c.theirs{box-shadow:inset 0 -4px 0 #d2683a}
 body.live #tLetter,body.live #tWord,body.live #tCheck{display:none}
+.c.C .q.A.b .ar{top:auto;bottom:0;transform:none}
+.c.C .q.D.b .ar{bottom:auto;left:auto;inset-inline-end:1px;top:50%;transform:translateY(-50%)}
+.c.C .ar svg{display:block}
+.lvcode{user-select:all;-webkit-user-select:all;cursor:text}
+.lvshare{justify-content:center;flex-wrap:wrap}
