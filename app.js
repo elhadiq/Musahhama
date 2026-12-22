@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.4.0';
+const VERSION = '0.5.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -199,7 +199,7 @@ async function renderHome() {
   const past = INDEX.filter(d => d < TODAY).slice(-10).reverse();
   $('pastDays').innerHTML = past.length ? past.map(d => { const e = Object.values(h).find(x => x.kind === 'daily' && x.date === d); return `<button class="chip ${e && e.done ? 'done' : ''}" data-d="${d}"><b>${dailyNo(d)}</b><span>${e && e.done ? 'محلولة ✓' : 'شبكة'}</span></button>`; }).join('') : '<p class="note">لا شبكات سابقة بعد.</p>';
   $('pastDays').querySelectorAll('[data-d]').forEach(b => b.onclick = () => openDaily(b.dataset.d));
-  $('homeGroups').innerHTML = GROUPS.slice(0, 4).map(groupCard).join('') || '<p class="note">لا مجموعات بعد.</p>';
+  $('homeGroups').innerHTML = groupedHTML('h3') || '<p class="note">لا مجموعات بعد.</p>';
   bindGroups($('homeGroups'));
 }
 const dailyNo = d => { const i = INDEX.indexOf(d); return i < 0 ? '' : i + 1; };
@@ -211,11 +211,14 @@ function groupCard(g) {
 }
 function bindGroups(el) { el.querySelectorAll('[data-g]').forEach(c => c.onclick = () => openGroup(c.dataset.g)); }
 const KINDS = [['عام', 'من كل العصور'], ['عصر', 'حسب العصر'], ['غرض', 'حسب الغرض'], ['ذخائر', 'ذخائر الدواوين']];
+// كل المجموعات مقسومة على أقسامها (في الرئيسية وفي شاشة المجموعات)
+function groupedHTML(tag) {
+  const known = KINDS.map(k => k[0]), sec = (title, gs) => gs.length ? `<${tag} class="gsec">${esc(title)}</${tag}><div class="cards">${gs.map(groupCard).join('')}</div>` : '';
+  return KINDS.map(([k, t]) => sec(t, GROUPS.filter(g => (g.kind || 'عصر') === k))).join('') + sec('مجموعات أخرى', GROUPS.filter(g => g.kind && !known.includes(g.kind)));
+}
 async function renderGroups() {
   await listsReady;
-  const known = KINDS.map(k => k[0]), sec = (title, gs) => gs.length ? `<h2 class="gsec">${esc(title)}</h2><div class="cards">${gs.map(groupCard).join('')}</div>` : '';
-  const html = KINDS.map(([k, t]) => sec(t, GROUPS.filter(g => (g.kind || 'عصر') === k))).join('') + sec('مجموعات أخرى', GROUPS.filter(g => g.kind && !known.includes(g.kind)));
-  $('groupList').innerHTML = html || '<p class="note">لا مجموعات بعد.</p>'; bindGroups($('groupList'));
+  $('groupList').innerHTML = groupedHTML('h2') || '<p class="note">لا مجموعات بعد.</p>'; bindGroups($('groupList'));
 }
 let curGroup = null;
 function openGroup(gid) {
