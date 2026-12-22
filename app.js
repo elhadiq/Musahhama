@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.15.0';
+const VERSION = '0.16.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -88,8 +88,10 @@ applyTheme();
 // تكسب نقاطاً بحل الشبكات، وتصرفها على كشف حرف أو كلمة.
 const PTS = { start: 30, solve: 50, clean: 20, letter: 5, word: 15 };
 // نقاط الشبكة (هي نفسها في الخادم): نقطة لكل حرف، و10 للإتمام، ومكافأة سرعة حتى 15 تنقص نقطة كل دقيقة، و3 تُخصم عن كل مساعدة
-const SCORE_RULES = 'نقطة لكل حرف في الشبكة، و10 نقاط لإتمامها، ومكافأة سرعة حتى 15 نقطة تنقص نقطة كل دقيقة، وتُخصم 3 نقاط عن كل مساعدة. لوحة المجموعة تجمع أحسن نقاطك في كل شبكة منها.';
-const gridScore = (cells, secs, hints) => Math.max(0, cells + 10 + Math.max(0, 15 - Math.floor(secs / 60)) - 3 * (hints || 0));
+const SCORE_RULES = 'نقطة لكل حرف في الشبكة، و10 نقاط لإتمامها، ومكافأة سرعة حتى 15 نقطة تنقص نقطة كل دقيقة، وتُخصم 3 نقاط عن كل مساعدة. ثم تُضرب النقاط في 1.5 للشبكة المتوسطة وفي 2 للصعبة. لوحة المجموعة تجمع أحسن نقاطك في كل شبكة منها.';
+const LEVELS = { 1: ['سهل', 1], 2: ['متوسط', 1.5], 3: ['صعب', 2] };
+const lvOf = lv => LEVELS[lv] || LEVELS[1];
+const gridScore = (cells, secs, hints, lv) => Math.round(lvOf(lv)[1] * Math.max(0, cells + 10 + Math.max(0, 15 - Math.floor(secs / 60)) - 3 * (hints || 0)));
 const wallet = () => store.get('mh-pts', { bal: PTS.start, earned: 0, spent: 0 });
 function addPts(n) { const w = wallet(); w.bal += n; if (n > 0) w.earned += n; else w.spent -= n; store.set('mh-pts', w); showPts(); return w.bal; }
 function showPts() { const b = wallet().bal; if ($('pts')) $('pts').textContent = b; }
@@ -287,10 +289,16 @@ function renderGroup() {
   const g = curGroup, h = hist();
   const d = groupDone(g.id);
   $('gProg').firstElementChild.style.width = Math.round(100 * d / Math.max(1, g.count)) + '%';
-  $('gTiles').innerHTML = Array.from({ length: g.count }, (_, i) => {
+  const tile = i => {
     const e = h[g.id + '-' + pad2(i + 1)];
     return `<button class="tile ${e && e.done ? 'done' : e ? 'part' : ''}" data-n="${i + 1}">${i + 1}<span>${e && e.done ? fmtTime(e.t) + ' ✓' : e ? (e.pct || 0) + '٪' : ''}</span></button>`;
-  }).join('');
+  };
+  const idx = Array.from({ length: g.count }, (_, i) => i);
+  // الشبكات مرتبة: سهل ثم متوسط ثم صعب (إن عرف الفهرس مستوى كل شبكة)
+  $('gTiles').innerHTML = Array.isArray(g.lv) ? [1, 2, 3].map(l => {
+    const t = idx.filter(i => (g.lv[i] || 1) === l); if (!t.length) return '';
+    return `<div class="lvh lv${l}">${lvOf(l)[0]} <small>(${t.length}) · النقاط ×${lvOf(l)[1]}</small></div>` + t.map(tile).join('');
+  }).join('') : idx.map(tile).join('');
   $('gTiles').querySelectorAll('[data-n]').forEach(b => b.onclick = () => openGroupPuzzle(g.id, +b.dataset.n));
   $('gBoard').hidden = !Auth.on();
   const dl = DL.st()[g.id];
@@ -528,6 +536,7 @@ function startGame(r, live) {
   S = Object.assign({ v: {}, shown: {}, sel: 0, pos: 0, t: 0, hints: 0, done: false, sig }, old.sig === sig ? old : {});
   if (S.sel >= W.length) S.sel = 0;
   $('pTitle').textContent = r.kind === 'daily' ? dailyName(r.date) : P.title || P.id;
+  if (P.level) $('pTitle').textContent += ' · ' + lvOf(P.level)[0];
   $('pInfo').textContent = W.length + ' بيتاً' + (r.kind === 'group' ? ' · ' + (GROUPS.find(g => g.id === r.group) || {}).title : '');
   document.body.classList.toggle('live', !!live);
   buildGrid(); showPts(); showLock(); applyKb();
@@ -692,7 +701,7 @@ function finish() {
   S.eras = {}; W.forEach(w => { const e = w.verse.era; if (e) S.eras[e] = (S.eras[e] || 0) + 1; });
   if (LV) { Live.finishLocal(); return; }
   let won = 0;
-  if (!S.paid) { won = gridScore(Object.keys(letterAt).length, S.t, S.hints); S.paid = won; addPts(won); }
+  if (!S.paid) { won = gridScore(Object.keys(letterAt).length, S.t, S.hints, P.level); S.paid = won; addPts(won); }
   save(); touchHist(); paint(); sound('done'); buzz([30, 60, 30]);
   if (Auth.on() && Auth.sess()) Auth.sync();
   $('doneTxt').textContent = `حللت ${W.length} بيتاً في ${fmtTime(S.t)}` + (S.hints ? ` مستعيناً ${S.hints} مرة.` : ' دون أي مساعدة.') + (won ? ` ربحت ${won} نقطة، ورصيدك الآن ${wallet().bal}.` : '');
@@ -736,7 +745,8 @@ $('grid').addEventListener('click', e => {
   const ce = e.target.closest('.c.L'); if (!ce) return;
   const k = ce.dataset.k, ws = wordsAt[k], cur = key(...W[S.sel].cells[S.pos]);
   if (cur === k && ws.length > 1) { toggleDir(); return; }
-  const ch = ws.find(([i]) => i === S.sel) || ws[0]; select(ch[0], ch[1]);
+  // الكلمة التي حرفها الأول أقرب إلى الخانة، وعند التساوي تبقى الكلمة الحالية
+  const ch = ws.reduce((x, y) => y[1] < x[1] || (y[1] === x[1] && y[0] === S.sel) ? y : x); select(ch[0], ch[1]);
 });
 $('grid').addEventListener('click', focusSys);
 $('clue').addEventListener('click', focusSys);

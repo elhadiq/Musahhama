@@ -213,3 +213,7 @@ body.live #tLetter,body.live #tWord,body.live #tCheck{display:none}
 .rooms li{display:flex;align-items:center;justify-content:space-between;gap:8px}
 body.live .tools::after{content:'لا مساعدة بالنقاط في التحدي';font-size:.8em;opacity:.7;align-self:center}
 .panel.week{cursor:pointer;margin:12px 0}.panel.week ol{margin:6px 0}
+/* مستويات الشبكات */
+.lvh{grid-column:1/-1;margin:.7rem 0 .2rem;font-weight:700;font-size:.95rem;color:var(--ink)}
+.lvh small{font-weight:400;color:var(--mute,#999)}
+.lvh.lv1::before{content:"● ";color:#5aa36b}.lvh.lv2::before{content:"● ";color:#d4a73b}.lvh.lv3::before{content:"● ";color:#c4553f}
