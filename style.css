@@ -212,3 +212,4 @@ body.live #tLetter,body.live #tWord,body.live #tCheck{display:none}
 #gBoard{margin:10px 0}
 .rooms li{display:flex;align-items:center;justify-content:space-between;gap:8px}
 body.live .tools::after{content:'لا مساعدة بالنقاط في التحدي';font-size:.8em;opacity:.7;align-self:center}
+.panel.week{cursor:pointer;margin:12px 0}.panel.week ol{margin:6px 0}

@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1b1d">
 <title>كلمات مسهمة شعرية</title>
 <meta name="claude:search" content="لعبة كلمات مسهمة عربية يومية، تعريفاتها أبيات مشهورة من الشعر العربي نقصت من كل بيت كلمة واحدة. شبكة كبيرة فيها خانات تعريف بأسماء الشعراء وبطاقات لهم، ولوحة مفاتيح عربية، ومجموعات من الشبكات، وسجل لما لعبته. تشبه الكلمات المتقاطعة والأسهم (arrowword، mots fléchés).">
-<link rel="stylesheet" href="style.css?v=0.13">
+<link rel="stylesheet" href="style.css?v=0.14">
 </head>
 <body>
 
@@ -16,11 +16,16 @@
  <header class="top"><h1>كلمات مسهمة شعرية</h1><div id="hello" class="sub"></div></header>
  <div class="pad">
   <article id="todayCard" class="hero"></article>
-  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.13)</span></a>
+  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.14)</span></a>
   <div id="liveCard" class="panel live" hidden>
    <b>تحدَّ صديقاً</b>
    <p class="note">شبكة اليوم نفسها على هاتف كل منكما: كل كلمة يجدها أحدكما تظهر فوراً عند الآخر، والفائز صاحب الحروف الأكثر.</p>
    <div class="btnrow"><button id="lvNew" class="pri" type="button">أنشئ غرفة</button><button id="lvJoin" type="button">ادخل برمز</button><button id="lvMine" type="button">غرفي</button></div>
+  </div>
+  <div id="weekCard" class="panel week" hidden role="button" tabindex="0">
+   <b>صدارة الأسبوع</b><span class="note" id="weekSub"></span>
+   <ol id="weekList" class="list board"></ol>
+   <span class="note">انقر لترى اللوحة كاملة</span>
   </div>
   <div id="stats" class="statrow"></div>
   <p id="streakHint" class="note streak"></p>
@@ -42,19 +47,15 @@
  <div class="pad"><div id="gProg" class="bar"><i></i></div><button id="gBoard" class="dedicBtn" type="button" hidden>لوحة صدارة المجموعة ‹</button><button id="gDl" class="dedicBtn" type="button"></button><div id="gTiles" class="tiles"></div></div>
 </section>
 
-<section id="sHistory" class="screen" hidden>
- <header class="top"><h1>سجلّي</h1><div class="sub">كل شبكة فتحتها، تكملها من حيث توقفت</div></header>
- <div class="pad">
-  <div class="seg" id="hFilter"><button data-f="all" class="on">الكل</button><button data-f="open">لم تكتمل</button><button data-f="done">مكتملة</button></div>
-  <ol id="hList" class="list"></ol>
- </div>
-</section>
 
 <section id="sMe" class="screen" hidden>
  <header class="top"><h1>حسابي</h1><div id="meSub" class="sub"></div></header>
  <div class="pad">
   <div id="account" class="panel"></div>
   <h2>إحصاءاتي</h2><div id="meStats" class="statrow"></div>
+  <h2>سجلّي</h2><p class="note">كل شبكة فتحتها، تكملها من حيث توقفت.</p>
+  <div class="seg" id="hFilter"><button data-f="all" class="on">الكل</button><button data-f="open">لم تكتمل</button><button data-f="done">مكتملة</button></div>
+  <ol id="hList" class="list"></ol>
   <h2>الأوسمة</h2><div id="badges" class="badges"></div>
   <h2>أوسمة العصور</h2><p class="note">تنال وسام كل عصر حين تحلّ 50 بيتاً من شعره.</p><div id="eraBadges" class="badges"></div>
   <div id="boardWrap" hidden><h2>لوحة الصدارة</h2><ol id="board" class="list"></ol></div>
@@ -64,7 +65,7 @@
    <p>بطاقات الشعراء مكتوبة بالخط العربي، لأن أكثر الشعراء القدامى لا صورة لهم.</p>
    <p>الخطوط: Amiri و Noto Naskh Arabic و Reem Kufi (رخصة SIL OFL).</p>
    <p><button class="link" data-dedic>إهداء إلى أبي سلمى، عبد القادر وساط</button></p>
-   <p>© 2026 زهير الحديق. جميع الحقوق محفوظة.</p>
+   <p>جميع الحقوق محفوظة © زهير الحاذق</p>
    <p id="ver"></p>
   </div>
  </div>
@@ -144,7 +145,6 @@
 <nav id="tabs">
  <button data-tab="sHome" class="on"><span class="ic">◈</span>اليوم</button>
  <button data-tab="sGroups"><span class="ic">▦</span>المجموعات</button>
- <button data-tab="sHistory"><span class="ic">↺</span>سجلّي</button>
  <button data-tab="sMe"><span class="ic">◉</span>حسابي</button>
  <button data-tab="sSettings"><span class="ic">⚙</span>الإعدادات</button>
 </nav>
@@ -181,6 +181,6 @@
 </dialog>
 
 <div id="toast" role="status"></div>
-<script src="app.js?v=0.13"></script>
+<script src="app.js?v=0.14"></script>
 </body>
 </html>

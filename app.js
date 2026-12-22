@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.13.0';
+const VERSION = '0.14.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -203,7 +203,7 @@ function poetCard(name) {
 }
 
 // ---------------- التنقل ----------------
-const SCREENS = ['sHome', 'sGroups', 'sGroup', 'sHistory', 'sMe', 'sSettings', 'sDedic', 'sGame'];
+const SCREENS = ['sHome', 'sGroups', 'sGroup', 'sMe', 'sSettings', 'sDedic', 'sGame'];
 let current = 'sHome';
 function show(id, push) {
   if (current === 'sGame' && id !== 'sGame') leaveGame();
@@ -213,7 +213,7 @@ function show(id, push) {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === id || (id === 'sGroup' && b.dataset.tab === 'sGroups')));
   if (push) history.pushState({ s: id }, ''); else history.replaceState({ s: id }, '');
   window.scrollTo(0, 0);
-  if (id === 'sHome') renderHome(); else if (id === 'sGroups') renderGroups(); else if (id === 'sHistory') renderHistory(); else if (id === 'sMe') renderMe(); else if (id === 'sSettings') renderSettings();
+  if (id === 'sHome') renderHome(); else if (id === 'sGroups') renderGroups(); else if (id === 'sMe') renderMe(); else if (id === 'sSettings') renderSettings();
 }
 window.addEventListener('popstate', e => {
   const s = e.state && e.state.s;
@@ -233,6 +233,7 @@ async function renderHome() {
   const st = stats();
   $('stats').innerHTML = [[st.streak, 'أيام متتالية'], [st.done, 'شبكة محلولة'], [st.clean, 'دون مساعدة']].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
   $('liveCard').hidden = !Auth.on();
+  Board.home();
   $('streakHint').textContent = st.streak && !st.today ? `حلّ شبكة اليوم لتصير سلسلتك ${st.streak + 1} أيام.` : st.today ? `سلسلتك ${st.streak} ${st.streak === 1 ? 'يوم' : 'أيام'}، وأطولها ${st.bestStreak}.` : '';
   const h = hist(), todayH = Object.values(h).find(e => e.kind === 'daily' && e.date === TODAY);
   const mini = '<div class="mini" aria-hidden="true">' + Array.from({ length: 25 }, (_, i) => `<i class="${[0, 6, 7, 12, 18, 13, 14].includes(i) ? 'f' : i === 3 ? 'r' : ''}"></i>`).join('') + '</div>';
@@ -340,6 +341,7 @@ function renderMe() {
   $('eraBadges').innerHTML = ERA_BADGES.map(([eras, t, sub]) => { const n = eras.reduce((a, e) => a + (s.eras[e] || 0), 0); return `<div class="badge era ${n >= ERA_GOAL ? 'on' : ''}"><b>${Math.min(n, ERA_GOAL)}/${ERA_GOAL}</b>${t}<span>${sub}</span></div>`; }).join('');
   $('ver').textContent = 'الإصدار ' + VERSION + (native ? ' · تطبيق أندرويد' : ' · نسخة المتصفح');
   renderAccount();
+  renderHistory();
 }
 function renderSettings() {
   $('sSound').checked = prefs.sound; $('sVib').checked = prefs.vib; $('sSys').checked = prefs.syskb; $('sLock').checked = prefs.lock; $('sAuto').checked = prefs.auto;
@@ -1086,8 +1088,23 @@ const Board = {
     for (const it of q) { const r = await Live.rpc('submit_grid', it); if (!r.status) left.push(it); }
     store.set('mh-subq', left);
   },
+  async week(full) {
+    if (!Auth.on()) return null;
+    if (Auth.sess()) await Auth.fresh();
+    const r = await Auth.req('/rest/v1/rpc/board_week', 'POST', {}, !!Auth.sess());
+    return r.status === 200 && Array.isArray(r.data) ? r.data : null;
+  },
+  async home() {
+    const rows = await this.week();
+    if (!rows || !rows.length) { $('weekCard').hidden = true; return; }
+    const top = rows.slice(0, 3), me = rows.find(x => x.me);
+    const show = me && !top.includes(me) ? top.concat([me]) : top;
+    $('weekSub').textContent = ' · ' + rows.length + ' لاعب';
+    $('weekList').innerHTML = show.map(x => `<li class="${x.me ? 'me' : ''}"><b>${x.rank}. ${esc(x.name)}</b><span class="s">${x.score} نقطة · ${x.grids} شبكة</span></li>`).join('');
+    $('weekCard').hidden = false;
+  },
   async show(kind, id, title) {
-    const fn = kind === 'grid' ? 'board_grid' : 'board_collection', arg = kind === 'grid' ? { p_puzzle: id } : { p_collection: id };
+    const fn = kind === 'grid' ? 'board_grid' : kind === 'week' ? 'board_week' : 'board_collection', arg = kind === 'grid' ? { p_puzzle: id } : kind === 'week' ? {} : { p_collection: id };
     $('bTitle').textContent = title; $('bList').innerHTML = '<li class="note">…</li>'; $('bRules').textContent = SCORE_RULES;
     if (!$('dBoard').open) $('dBoard').showModal();
     if (Auth.sess()) await Auth.fresh();
@@ -1095,11 +1112,13 @@ const Board = {
     const rows = r.status === 200 && Array.isArray(r.data) ? r.data : null;
     $('bList').innerHTML = !rows ? `<li class="note">${esc(rpcMsg(r))}</li>` : !rows.length ? '<li class="note">لا أحد بعد. كن الأول!</li>'
       : rows.map(x => `<li class="${x.me ? 'me' : ''}"><b>${x.rank}. ${esc(x.name)}</b><span class="s">${x.score} نقطة${kind === 'grid' ? ' · ' + fmtTime(x.seconds) : ' · ' + x.grids + ' شبكة'}</span></li>`).join('');
+    if (kind === 'week') $('bRules').textContent = 'مجموع نقاطك في كل الشبكات التي حللتها هذا الأسبوع، ويبدأ الأسبوع يوم الإثنين. ' + SCORE_RULES;
   },
 };
 $('dBGrid').onclick = () => Board.show('grid', META.pid, 'لوحة صدارة: ' + (META.kind === 'daily' ? dailyName(META.date) : P.title || META.pid));
 $('gBoard').onclick = () => Board.show('coll', curGroup.id, 'لوحة صدارة: ' + curGroup.title);
 $('bClose').onclick = () => $('dBoard').close();
+$('weekCard').onclick = () => Board.show('week', null, 'صدارة الأسبوع');
 
 // ---------------- البدء ----------------
 let listsReady;
