@@ -16,8 +16,14 @@
  <header class="top"><h1>كلمات مسهمة شعرية</h1><div id="hello" class="sub"></div></header>
  <div class="pad">
   <article id="todayCard" class="hero"></article>
-  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.9.1)</span></a>
+  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.10)</span></a>
+  <div id="liveCard" class="panel live" hidden>
+   <b>تحدَّ صديقاً</b>
+   <p class="note">شبكة اليوم نفسها على هاتف كل منكما: كل كلمة يجدها أحدكما تظهر فوراً عند الآخر، والفائز صاحب الحروف الأكثر.</p>
+   <div class="btnrow"><button id="lvNew" class="pri" type="button">أنشئ غرفة</button><button id="lvJoin" type="button">ادخل برمز</button></div>
+  </div>
   <div id="stats" class="statrow"></div>
+  <p id="streakHint" class="note streak"></p>
   <div id="continue"></div>
   <h2>الشبكات السابقة</h2>
   <div id="pastDays" class="chips"></div>
@@ -50,6 +56,7 @@
   <div id="account" class="panel"></div>
   <h2>إحصاءاتي</h2><div id="meStats" class="statrow"></div>
   <h2>الأوسمة</h2><div id="badges" class="badges"></div>
+  <h2>أوسمة العصور</h2><p class="note">تنال وسام كل عصر حين تحلّ 50 بيتاً من شعره.</p><div id="eraBadges" class="badges"></div>
   <div id="boardWrap" hidden><h2>لوحة الصدارة</h2><ol id="board" class="list"></ol></div>
   <h2>عن اللعبة</h2>
   <div class="panel note">
@@ -115,6 +122,7 @@
   <button id="tVerses" class="ghost" aria-label="أبيات الشبكة">الأبيات</button>
   <span id="timer" class="timer">00:00</span>
  </header>
+ <div id="liveBar" class="livebar" hidden></div>
  <div id="clue" class="clue" aria-live="polite"></div>
  <input id="sysIn" class="sysin" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" dir="rtl" aria-label="الكتابة بلوحة مفاتيح الجهاز">
  <div id="gridWrap" class="gridwrap"><div id="grid" role="grid" aria-label="الشبكة"></div></div>
@@ -144,6 +152,9 @@
  <div class="done">
   <div class="big">أحسنت!</div>
   <p id="doneTxt"></p>
+  <p id="doneStreak" class="streak"></p>
+  <h3>الأبيات كاملة</h3>
+  <ol id="doneList" class="list vfull"></ol>
   <div class="btnrow"><button class="pri" id="dNext">التالية</button><button id="dStay">راجع الأبيات</button></div>
  </div>
 </dialog>
@@ -152,6 +163,11 @@
  <h2>أبيات الشبكة</h2>
  <ol id="vList" class="list"></ol>
  <button id="dVClose">إغلاق</button>
+</dialog>
+
+<dialog id="dLive">
+ <div id="lvBody"></div>
+ <button id="lvClose" type="button">إغلاق</button>
 </dialog>
 
 <div id="toast" role="status"></div>

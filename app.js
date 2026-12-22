@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.9.1';
+const VERSION = '0.10.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -29,7 +29,17 @@ const Host = native ? {
   http: o => call('http', o),
   settings: () => call('getSettings'),
   saveSettings: s => call('setSettings', s),
+  speak: text => call('speak', { text }),
+  hush: () => call('hush'),
 } : {
+  async speak(text) {
+    const ss = window.speechSynthesis; if (!ss || !window.SpeechSynthesisUtterance) return { error: 'nospeech' };
+    const vs = ss.getVoices(), v = vs.find(x => /^ar/i.test(x.lang));
+    if (vs.length && !v) return { error: 'nolang' };
+    ss.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = v ? v.lang : 'ar'; if (v) u.voice = v; u.rate = 0.85;
+    ss.speak(u); return { ok: true };
+  },
+  async hush() { try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} return { ok: true }; },
   settings: async () => ({}),
   async get(path) { try { const r = await fetch(path, { cache: 'no-store', redirect: 'error' }); if (!r.ok) return null; return { data: await r.json(), origin: 'remote' }; } catch (e) { return null; } },
   async http(o) { try { const r = await fetch(o.url, { method: o.method, headers: o.headers, body: o.body }); return { status: r.status, text: await r.text() }; } catch (e) { return { status: 0, text: '' }; } },
@@ -88,12 +98,18 @@ function buzz(ms) { if (prefs.vib && navigator.vibrate) try { navigator.vibrate(
 
 function stats() {
   const h = Object.values(hist()), done = h.filter(e => e.done);
-  const days = new Set(done.filter(e => e.kind === 'daily').map(e => e.date));
+  // السلسلة: أيام متتالية حُلّت فيها شبكة واحدة على الأقل (يومية أو من مجموعة)
+  const dayOf = e => e.dd || (e.kind === 'daily' && e.date) || isoLocal(new Date(e.last || 0));
+  const days = new Set(done.map(dayOf));
   let streak = 0; const d = new Date();
-  if (!days.has(isoLocal(d))) d.setDate(d.getDate() - 1);
+  const today = days.has(isoLocal(d));
+  if (!today) d.setDate(d.getDate() - 1);
   while (days.has(isoLocal(d))) { streak++; d.setDate(d.getDate() - 1); }
+  let bestStreak = 0, run = 0, prev = null;
+  [...days].sort().forEach(x => { const t = Date.parse(x + 'T12:00:00'); run = prev !== null && Math.round((t - prev) / 864e5) === 1 ? run + 1 : 1; prev = t; bestStreak = Math.max(bestStreak, run); });
+  const eras = {}; done.forEach(e => { for (const k in (e.eras || {})) eras[k] = (eras[k] || 0) + (+e.eras[k] || 0); });
   const times = done.map(e => e.t).filter(Boolean);
-  return { played: h.length, done: done.length, clean: done.filter(e => !e.hints).length, streak, best: times.length ? Math.min(...times) : 0 };
+  return { played: h.length, done: done.length, clean: done.filter(e => !e.hints).length, streak, today, bestStreak, eras, best: times.length ? Math.min(...times) : 0 };
 }
 
 // ---------------- الشبكات ----------------
@@ -189,6 +205,8 @@ async function renderHome() {
   $('hello').textContent = 'رصيدك ' + wallet().bal + ' نقطة';
   const st = stats();
   $('stats').innerHTML = [[st.streak, 'أيام متتالية'], [st.done, 'شبكة محلولة'], [st.clean, 'دون مساعدة']].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+  $('liveCard').hidden = !Auth.on();
+  $('streakHint').textContent = st.streak && !st.today ? `حلّ شبكة اليوم لتصير سلسلتك ${st.streak + 1} أيام.` : st.today ? `سلسلتك ${st.streak} ${st.streak === 1 ? 'يوم' : 'أيام'}، وأطولها ${st.bestStreak}.` : '';
   const h = hist(), todayH = Object.values(h).find(e => e.kind === 'daily' && e.date === TODAY);
   const mini = '<div class="mini" aria-hidden="true">' + Array.from({ length: 25 }, (_, i) => `<i class="${[0, 6, 7, 12, 18, 13, 14].includes(i) ? 'f' : i === 3 ? 'r' : ''}"></i>`).join('') + '</div>';
   const btn = todayH && todayH.done ? `حُلّت في ${fmtTime(todayH.t)} ✓ · راجعها` : todayH ? `أكمل (${todayH.pct || 0}٪)` : 'العب شبكة اليوم';
@@ -272,11 +290,23 @@ const BADGES = [
   ['1', 'أول شبكة', s => s.done >= 1], ['10', 'عشر شبكات', s => s.done >= 10], ['50', 'خمسون شبكة', s => s.done >= 50],
   ['✦', 'حلّ دون مساعدة', s => s.clean >= 1], ['3', 'ثلاثة أيام متتالية', s => s.streak >= 3], ['7', 'أسبوع كامل', s => s.streak >= 7],
   ['⏱', 'أقل من 5 دقائق', s => s.best && s.best < 300], ['▦', 'مجموعة كاملة', () => GROUPS.some(g => groupDone(g.id) >= g.count)],
+  ['30', 'شهر كامل', s => s.bestStreak >= 30],
+];
+// أوسمة العصور: تُنال بعدد الأبيات المحلولة من كل عصر
+const ERA_GOAL = 50;
+const ERA_BADGES = [
+  [['جاهلي', 'مخضرم'], 'صاحب المعلقات', 'الجاهلية وصدر الإسلام'],
+  [['أموي'], 'راوية بني أمية', 'العصر الأموي'],
+  [['عباسي'], 'نديم بغداد', 'العصر العباسي'],
+  [['أندلسي', 'مغربي'], 'وشّاح الأندلس', 'الأندلس والمغرب'],
+  [['مملوكي'], 'أديب الدول المتتابعة', 'عصر الدول المتتابعة'],
+  [['حديث'], 'صوت النهضة', 'العصر الحديث'],
 ];
 function renderMe() {
   const s = stats();
   $('meStats').innerHTML = [[s.done, 'محلولة'], [s.streak, 'أيام متتالية'], [s.best ? fmtTime(s.best) : '—', 'أفضل وقت']].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
   $('badges').innerHTML = BADGES.map(([ic, t, f]) => `<div class="badge ${f(s) ? 'on' : ''}"><b>${ic}</b>${t}</div>`).join('');
+  $('eraBadges').innerHTML = ERA_BADGES.map(([eras, t, sub]) => { const n = eras.reduce((a, e) => a + (s.eras[e] || 0), 0); return `<div class="badge era ${n >= ERA_GOAL ? 'on' : ''}"><b>${Math.min(n, ERA_GOAL)}/${ERA_GOAL}</b>${t}<span>${sub}</span></div>`; }).join('');
   $('ver').textContent = 'الإصدار ' + VERSION + (native ? ' · تطبيق أندرويد' : ' · نسخة المتصفح');
   renderAccount();
 }
@@ -433,6 +463,7 @@ function renderAccount() {
 }
 
 // ---------------- اللعب ----------------
+let LV = null;  // التحدي المباشر الجاري، إن وُجد
 let P = null, META = null, W = [], S = null, letterAt = {}, wordsAt = {}, clueOf = {}, tick = null;
 const key = (r, c) => r + '_' + c;
 const cellsOf = w => [...w.answer].map((_, k) => w.dir === 'A' ? [w.row, w.col + k] : [w.row + k, w.col]);
@@ -441,7 +472,7 @@ const clueCell = w => w.dir === 'A' ? [w.row, w.col - 1] : [w.row - 1, w.col];
 async function openDaily(date) { const r = await loadDaily(date); if (!r) { toast('لا توجد شبكة متاحة الآن. تأكد من الاتصال.'); return; } if (r.origin === 'latest' && r.date !== date) toast('شبكة هذا اليوم لم تُنشر بعد، فهذه آخر شبكة منشورة.'); startGame(r); }
 async function openGroupPuzzle(gid, n) { const r = await loadGroupPuzzle(gid, n); if (!r) { toast('تعذّر تحميل هذه الشبكة. تأكد من الاتصال.'); return; } startGame(r); }
 
-function startGame(r) {
+function startGame(r, live) {
   if (current !== 'sGame') lastScreen = current;
   P = r.p; META = r;
   const pid = r.kind === 'daily' ? r.date : P.id;
@@ -453,16 +484,17 @@ function startGame(r) {
     const ck = key(...clueCell(w)); (clueOf[ck] = clueOf[ck] || []).push(i);
   });
   const sig = W.map(w => w.n + w.dir + w.row + '_' + w.col + w.answer).join('|');
-  const old = store.get(stKey(pid), {});
+  const old = live ? {} : store.get(stKey(pid), {});
   // إن تغيّرت الشبكة نفسها (أعيد نشرها) نبدأ من جديد بدل حروف لا تناسبها
   S = Object.assign({ v: {}, shown: {}, sel: 0, pos: 0, t: 0, hints: 0, done: false, sig }, old.sig === sig ? old : {});
   if (S.sel >= W.length) S.sel = 0;
   $('pTitle').textContent = r.kind === 'daily' ? dailyName(r.date) : P.title || P.id;
   $('pInfo').textContent = W.length + ' بيتاً' + (r.kind === 'group' ? ' · ' + (GROUPS.find(g => g.id === r.group) || {}).title : '');
+  document.body.classList.toggle('live', !!live);
   buildGrid(); showPts(); showLock(); applyKb();
   show('sGame', true);
   layout(); paint(); focusCur(); focusSys();
-  touchHist();
+  if (live) Live.bar(); else touchHist();
   $('timer').textContent = fmtTime(S.t);
   startTick();
 }
@@ -473,7 +505,7 @@ function startTick() {
   if (current === 'sGame' && P && !S.done && !document.hidden)
     tick = setInterval(() => { S.t++; $('timer').textContent = fmtTime(S.t); if (S.t % 10 === 0) save(); }, 1000);
 }
-function leaveGame() { stopTick(); if (P) { save(); touchHist(); Auth.on() && Auth.sess() && Auth.sync(); } hidePop(); }
+function leaveGame() { stopTick(); if (LV) { Live.leave(); hidePop(); return; } if (P) { save(); touchHist(); Auth.on() && Auth.sess() && Auth.sync(); } hidePop(); }
 
 function buildGrid() {
   const g = $('grid'), Wd = P.width, Ht = P.height, imgAt = {}, imgCover = {};
@@ -533,6 +565,7 @@ function drawCell(k) {
   const e = CE[k]; if (!e) return;
   const v = S.v[k] || ''; if (e.textContent !== v) e.textContent = v;
   e.classList.toggle('shown', !!S.shown[k]); e.classList.toggle('ok', cellOk(k) && !S.shown[k]);
+  if (LV) { const o = Live.owner(k); e.classList.toggle('mine', o === LV.me); e.classList.toggle('theirs', !!o && o !== LV.me); }
 }
 function paint(keys) {
   if (!keys) {
@@ -564,11 +597,13 @@ function drawClue() {
   clueSig = sig;
   $('clue').innerHTML = `<div class="pcard">${poetCard(w.verse.poet_short)}</div><div><div class="lab">${w.n} ${w.dir === 'A' ? 'أفقياً ←' : 'عمودياً ↓'} · ${w.answer.length} أحرف</div><div class="verse">${verseHTML(w, !!WS[S.sel], true)}</div><div class="poet">${esc(w.verse.poet)}</div></div>`;
 }
-function save() { if (P) store.set(stKey(META.pid), S); }
+function save() { if (P && !LV) store.set(stKey(META.pid), S); }
 function pct() { const ks = Object.keys(letterAt); return Math.round(100 * ks.filter(k => norm(S.v[k]) === norm(letterAt[k])).length / ks.length); }
 function touchHist() {
+  if (LV) return;
   putHist({ pid: META.pid, kind: META.kind, date: META.date || null, group: META.group || null, number: META.number || null,
-    title: META.kind === 'daily' ? 'شبكة اليوم' : P.title, last: Date.now(), pct: pct(), done: S.done, t: S.t, hints: S.hints });
+    title: META.kind === 'daily' ? 'شبكة اليوم' : P.title, last: Date.now(), pct: pct(), done: S.done, t: S.t, hints: S.hints,
+    dd: S.done ? isoLocal(new Date(S.doneAt || Date.now())) : undefined, eras: S.done ? S.eras : undefined });
 }
 function focusCur() { const e = $('c' + key(...W[S.sel].cells[S.pos])); if (e) e.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
 function select(i, p) { S.sel = i; S.pos = p || 0; paint([]); focusCur(); }
@@ -578,6 +613,7 @@ function nextOpen(from) {
 }
 function afterChange(keys) {
   paint(keys || []);
+  if (LV) Live.tryClaims();
   if (WS.every(Boolean)) { finish(); return; }
   if (WS[S.sel] && prefs.auto) { const n = nextOpen(S.sel); if (n) { select(n[0], n[1]); save(); return; } }
   focusCur(); save();
@@ -586,6 +622,7 @@ function type(ch) {
   if (S.done) { toast('الشبكة محلولة. ارجع لتختار غيرها.'); return; }
   const w = W[S.sel], k = key(...w.cells[S.pos]);
   const e = $('c' + k);
+  if (LV && Live.owner(k)) { if (S.pos < w.cells.length - 1) S.pos++; afterChange([]); return; }  // حرف وُجد، لا يُغيَّر
   if (prefs.lock && norm(ch) !== norm(w.answer[S.pos])) {
     // القفل: يبقى المؤشر هنا حتى يُكتب الحرف الصحيح
     S.v[k] = ch; delete S.shown[k]; paint([k]); const e2 = $('c' + k); e2 && e2.classList.add('bad'); sound('bad'); buzz(40); save(); return;
@@ -602,6 +639,7 @@ function back() {
   if (S.done) return;
   const w = W[S.sel]; let k = key(...w.cells[S.pos]);
   if (!S.v[k] && S.pos > 0) { S.pos--; k = key(...w.cells[S.pos]); }
+  if (LV && Live.owner(k)) return;
   delete S.v[k]; delete S.shown[k]; paint([k]); save();
 }
 function toggleDir() {
@@ -610,12 +648,17 @@ function toggleDir() {
 }
 function finish() {
   S.done = true; S.doneAt = Date.now(); stopTick();
+  S.eras = {}; W.forEach(w => { const e = w.verse.era; if (e) S.eras[e] = (S.eras[e] || 0) + 1; });
+  if (LV) { Live.finishLocal(); return; }
   let won = 0;
   if (!S.paid) { won = PTS.solve + (S.hints ? 0 : PTS.clean); S.paid = won; addPts(won); }
   save(); touchHist(); paint(); sound('done'); buzz([30, 60, 30]);
   if (Auth.on() && Auth.sess()) Auth.sync();
   $('doneTxt').textContent = `حللت ${W.length} بيتاً في ${fmtTime(S.t)}` + (S.hints ? ` مستعيناً ${S.hints} مرة.` : ' دون أي مساعدة.') + (won ? ` ربحت ${won} نقطة، ورصيدك الآن ${wallet().bal}.` : '');
   $('dNext').textContent = META.kind === 'group' ? 'الشبكة التالية' : 'الرئيسية';
+  const st = stats();
+  $('doneStreak').textContent = st.streak > 1 ? `سلسلتك: ${st.streak} أيام متتالية. عد غداً لتطول.` : 'بدأت سلسلتك اليوم. حلّ شبكة غداً لتصير يومين.';
+  $('doneList').innerHTML = fullVerses();
   $('dDone').showModal();
 }
 $('dNext').onclick = () => {
@@ -624,12 +667,25 @@ $('dNext').onclick = () => {
   history.back();
 };
 $('dStay').onclick = () => { $('dDone').close(); showVerses(); };
+function verseMeta(v) { return [v.poet, v.era && v.era !== 'مجهول' ? 'العصر ' + v.era : '', v.theme ? 'في ' + v.theme : ''].filter(Boolean).map(esc).join(' · '); }
+function fullVerses() {
+  return W.map((w, i) => `<li><span class="verse">${verseHTML(w, true)}</span><div class="s">${verseMeta(w.verse)}</div>${w.verse.meaning ? `<div class="mean">${esc(w.verse.meaning)}</div>` : ''}<button class="say" data-say="${i}" type="button">▷ استمع</button></li>`).join('');
+}
 function showVerses() {
-  $('vList').innerHTML = W.map(w => `<li><b>${w.n} ${w.dir === 'A' ? '←' : '↓'}</b> <span class="verse">${verseHTML(w, S.done || solved(w))}</span><div class="s">${esc(w.verse.poet)}</div><div class="src">${esc(w.verse.source)}</div></li>`).join('');
+  $('vList').innerHTML = W.map((w, i) => { const ok = S.done || solved(w); return `<li><b>${w.n} ${w.dir === 'A' ? '←' : '↓'}</b> <span class="verse">${verseHTML(w, ok)}</span><div class="s">${ok ? verseMeta(w.verse) : esc(w.verse.poet)}</div>${ok && w.verse.meaning ? `<div class="mean">${esc(w.verse.meaning)}</div>` : ''}<div class="src">${esc(w.verse.source)}</div>${ok ? `<button class="say" data-say="${i}" type="button">▷ استمع</button>` : ''}</li>`; }).join('');
   $('dVerses').showModal();
 }
+// الإلقاء: بصوت الجهاز (قراءة آلية، لا إلقاء شاعر)
+function verseText(w) { return (w.verse.text_v || w.verse.text).replace(/\s*\*\s*/, '، '); }
+async function recite(i, btn) {
+  const w = W[i]; if (!w) return;
+  const r = await Host.speak(verseText(w));
+  if (r && r.error) toast(r.error === 'nolang' ? 'لا يوجد صوت عربي في هذا الجهاز. ثبّت العربية في إعدادات «تحويل النص إلى كلام».' : 'الإلقاء غير متاح في هذا الجهاز.');
+  else if (btn) { btn.classList.add('on'); setTimeout(() => btn.classList.remove('on'), 1500); }
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) recite(+b.dataset.say, b); });
 $('tVerses').onclick = showVerses;
-$('dVClose').onclick = () => $('dVerses').close();
+$('dVClose').onclick = () => { $('dVerses').close(); Host.hush(); };
 
 $('grid').addEventListener('click', e => {
   const q = e.target.closest('[data-w]');
@@ -723,6 +779,167 @@ document.addEventListener('visibilitychange', () => {
   if (current !== 'sGame' || !P) return;
   if (document.hidden) { stopTick(); save(); touchHist(); } else startTick();
 });
+
+
+// ---------------- التحدي المباشر ----------------
+// كل لاعب على هاتفه والشبكة نفسها؛ الخادم يفحص كل كلمة، وأول من يجدها يأخذ حروفها، وتظهر عند الآخرين.
+const wkey = w => w.n + w.dir;
+function rpcMsg(r) { const m = r && r.data && (r.data.message || r.data.msg) || ''; return /[\u0600-\u06FF]/.test(m) ? m : !r || !r.status ? 'لا اتصال بالإنترنت.' : 'تعذّر ذلك الآن، حاول بعد قليل.'; }
+const Live = {
+  async rpc(fn, args) { if (!(await Auth.fresh())) return { status: 401, data: null }; return Auth.req('/rest/v1/rpc/' + fn, 'POST', args, true); },
+  async get(path) { if (!(await Auth.fresh())) return null; const r = await Auth.req('/rest/v1/' + path, 'GET', null, true); return r.status === 200 && Array.isArray(r.data) ? r.data : null; },
+  ready() {
+    if (!Auth.on()) { toast('اللعب مع صديق غير متاح في هذه النسخة.'); return false; }
+    if (!Auth.sess()) { toast('سجّل الدخول أولاً من «حسابي» لتلعب مع صديق.'); show('sMe', false); return false; }
+    return true;
+  },
+  dlg(html) { $('lvBody').innerHTML = html; if (!$('dLive').open) $('dLive').showModal(); },
+  close() { clearInterval(this.lobbyT); this.lobbyT = null; if ($('dLive').open) $('dLive').close(); },
+  async create() {
+    if (!this.ready()) return;
+    this.dlg('<p class="note">أُنشئ الغرفة…</p>');
+    const d = await loadDaily(TODAY); if (!d) { this.dlg('<p>تعذّر تحميل شبكة اليوم. تأكد من الاتصال.</p>'); return; }
+    const r = await this.rpc('create_room', { p_puzzle: d.date });
+    const row = r.status === 200 && Array.isArray(r.data) && r.data[0];
+    if (!row) { this.dlg(`<p>${esc(rpcMsg(r))}</p>`); return; }
+    this.lobby(row.room_id, row.code, d);
+  },
+  askCode() {
+    if (!this.ready()) return;
+    this.dlg(`<h2>ادخل برمز صديقك</h2><form id="lvForm" class="form"><input id="lvCode" dir="ltr" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="ABC123" required><button class="pri">ادخل</button><p class="note" id="lvMsg"></p></form>`);
+    $('lvForm').onsubmit = async e => {
+      e.preventDefault(); const code = $('lvCode').value.trim().toUpperCase();
+      if (!/^[A-Z0-9]{6}$/.test(code)) { $('lvMsg').textContent = 'الرمز ستة أحرف وأرقام لاتينية.'; return; }
+      $('lvMsg').textContent = '…';
+      const r = await this.rpc('join_room', { p_code: code });
+      const row = r.status === 200 && Array.isArray(r.data) && r.data[0];
+      if (!row) { $('lvMsg').textContent = rpcMsg(r); return; }
+      const d = await this.loadPid(row.puzzle_id);
+      if (!d) { $('lvMsg').textContent = 'تعذّر تحميل شبكة الغرفة.'; return; }
+      this.lobby(row.room_id, code, d);
+    };
+  },
+  async loadPid(pid) {
+    let m;
+    if (/^\d{4}-\d\d-\d\d$/.test(pid)) { const d = await loadDaily(pid); return d && d.date === pid ? d : null; }
+    if ((m = /^([a-z0-9_]+)-(\d{1,2})$/.exec(pid))) return loadGroupPuzzle(m[1], +m[2]);
+    return null;
+  },
+  async names(ids) {
+    const need = ids.filter(id => !(id in this.nameOf));
+    if (need.length && /^[0-9a-f,-]+$/.test(need.join(','))) {
+      const rows = await this.get('profiles?select=id,name&id=in.(' + need.join(',') + ')') || [];
+      rows.forEach(x => { this.nameOf[x.id] = x.name; });
+    }
+    return ids.map(id => this.nameOf[id] || 'لاعب');
+  },
+  nameOf: {},
+  async lobby(room, code, d) {
+    const me = Auth.sess().user.id;
+    const draw = async () => {
+      const rm = await this.get('rooms?select=status&id=eq.' + room), pl = await this.get('room_players?select=user_id&room_id=eq.' + room);
+      if (!rm || !rm[0]) return;
+      if (rm[0].status === 'done') { this.dlg('<p>انتهت هذه اللعبة.</p>'); clearInterval(this.lobbyT); return; }
+      if (rm[0].status === 'playing') { this.close(); this.start(room, code, d, me); return; }
+      const ns = await this.names((pl || []).map(x => x.user_id));
+      if (!$('dLive').open) return;
+      this.dlg(`<h2>غرفة التحدي</h2><p class="note">أرسل هذا الرمز إلى صديقك ليدخل به من «تحدَّ صديقاً ← ادخل برمز». تبدأ اللعبة حين يدخل.</p><div class="lvcode" dir="ltr">${esc(code)}</div><p class="note">في الغرفة: ${ns.map(esc).join('، ') || '…'}</p>`);
+    };
+    clearInterval(this.lobbyT); await draw(); if (!LV) this.lobbyT = setInterval(draw, 2500);
+  },
+  start(room, code, d, me) {
+    LV = { room, code, me, claims: {}, letters: {}, tried: {}, status: 'playing', ended: false };
+    startGame(d, true);
+    this.connect(); this.poll(); LV.pollT = setInterval(() => this.poll(), 3000);
+    toast('بدأ التحدي: أول من يجد الكلمة يأخذ حروفها.');
+  },
+  owner(k) { if (!LV) return null; for (const [i] of wordsAt[k] || []) { const o = LV.claims[wkey(W[i])]; if (o) return o; } return null; },
+  // كل كلمة اكتملت عندي ولم يأخذها أحد: أرسلها إلى الخادم ليفحصها
+  tryClaims() {
+    if (!LV || LV.ended) return;
+    W.forEach(w => {
+      const wk = wkey(w);
+      if (LV.claims[wk] || LV.tried[wk] || !solved(w)) return;
+      const guess = w.cells.map(([r, c]) => S.v[key(r, c)] || '').join('');
+      LV.tried[wk] = guess;
+      this.rpc('claim_word', { p_room: LV.room, p_word: wk, p_guess: guess }).then(r => {
+        if (!LV) return;
+        const row = r.status === 200 && Array.isArray(r.data) && r.data[0];
+        if (row && row.ok) { LV.claims[wk] = LV.me; sound('word'); this.repaint(); }
+        else { delete LV.tried[wk]; this.poll(); }
+      });
+    });
+  },
+  apply(claims, players, status) {
+    if (!LV) return;
+    let changed = false;
+    (claims || []).forEach(c => {
+      if (LV.claims[c.word_key] === c.user_id) return;
+      LV.claims[c.word_key] = c.user_id; changed = true;
+      const w = W.find(x => wkey(x) === c.word_key);
+      if (w && c.user_id !== LV.me) w.cells.forEach(([r, cc], j) => { S.v[key(r, cc)] = w.answer[j]; delete S.shown[key(r, cc)]; });
+    });
+    (players || []).forEach(p => { if (LV.letters[p.user_id] !== p.letters) { LV.letters[p.user_id] = p.letters; changed = true; } });
+    if (status) LV.status = status;
+    if (changed) { this.repaint(); this.bar(); }
+    if (LV.status === 'done' || Object.keys(LV.claims).length >= W.length) this.end();
+  },
+  repaint() { if (!LV || current !== 'sGame') return; paint(); },
+  async poll() {
+    if (!LV) return;
+    const room = LV.room;
+    const [c, p, rm] = await Promise.all([this.get('room_claims?select=word_key,user_id,letters&room_id=eq.' + room), this.get('room_players?select=user_id,letters&room_id=eq.' + room), this.get('rooms?select=status&id=eq.' + room)]);
+    if (LV && LV.room === room) this.apply(c, p, rm && rm[0] && rm[0].status);
+  },
+  connect() {
+    const s = Auth.sess(); if (!s || !window.WebSocket || !/^https:\/\//.test(CFG.supabase_url)) return;
+    let ws; try { ws = new WebSocket(CFG.supabase_url.replace(/^https/, 'wss').replace(/\/$/, '') + '/realtime/v1/websocket?apikey=' + encodeURIComponent(CFG.supabase_anon_key) + '&vsn=1.0.0'); } catch (e) { return; }
+    LV.ws = ws; let ref = 0; const room = LV.room, topic = 'realtime:room-' + room;
+    const send = (t, ev, payload) => { if (ws.readyState === 1) ws.send(JSON.stringify({ topic: t, event: ev, payload, ref: String(++ref), join_ref: '1' })); };
+    ws.onopen = () => {
+      send(topic, 'phx_join', { config: { broadcast: { self: false }, presence: { key: '' }, postgres_changes: [
+        { event: '*', schema: 'public', table: 'room_claims', filter: 'room_id=eq.' + room },
+        { event: '*', schema: 'public', table: 'room_players', filter: 'room_id=eq.' + room },
+        { event: '*', schema: 'public', table: 'rooms', filter: 'id=eq.' + room }] }, access_token: s.access_token });
+      LV && (LV.hb = setInterval(() => send('phoenix', 'heartbeat', {}), 25000));
+    };
+    ws.onmessage = m => {
+      let d; try { d = JSON.parse(m.data); } catch (e) { return; }
+      if (!LV || LV.room !== room || d.event !== 'postgres_changes' || !d.payload || !d.payload.data) return;
+      const x = d.payload.data, rec = x.record || {};
+      if (x.table === 'room_claims') this.apply([rec], null, null);
+      else if (x.table === 'room_players') this.apply(null, [rec], null);
+      else if (x.table === 'rooms') this.apply(null, null, rec.status);
+    };
+    ws.onerror = () => {};
+  },
+  async bar() {
+    if (!LV) return;
+    const ids = Object.keys(LV.letters); const ns = await this.names(ids);
+    const rows = ids.map((id, i) => ({ id, n: id === LV.me ? 'أنت' : ns[i], l: LV.letters[id] || 0 })).sort((a, b) => b.l - a.l);
+    $('liveBar').hidden = false;
+    $('liveBar').innerHTML = `<span class="lvc" dir="ltr">${esc(LV.code)}</span>` + rows.map(r => `<span class="${r.id === LV.me ? 'me' : 'op'}"><b>${r.l}</b> ${esc(r.n)}</span>`).join('');
+  },
+  finishLocal() { if (LV) this.poll(); },
+  async end() {
+    if (!LV || LV.ended) return;
+    LV.ended = true; stopTick();
+    const ids = Object.keys(LV.letters), ns = await this.names(ids);
+    const rows = ids.map((id, i) => ({ id, n: id === LV.me ? 'أنت' : ns[i], l: LV.letters[id] || 0 })).sort((a, b) => b.l - a.l);
+    const top = rows[0], tie = rows[1] && rows[1].l === top.l;
+    const head = tie ? 'تعادل!' : top.id === LV.me ? 'فزت!' : 'فاز ' + top.n;
+    this.dlg(`<h2>${esc(head)}</h2><ol class="list">${rows.map(r => `<li><b>${esc(r.n)}</b><span class="s">${r.l} حرفاً</span></li>`).join('')}</ol><h3>الأبيات كاملة</h3><ol class="list vfull">${fullVerses()}</ol>`);
+  },
+  leave() {
+    if (!LV) return;
+    clearInterval(LV.pollT); clearInterval(LV.hb);
+    try { LV.ws && LV.ws.close(); } catch (e) {}
+    LV = null; document.body.classList.remove('live'); $('liveBar').hidden = true;
+  },
+};
+$('lvNew').onclick = () => Live.create();
+$('lvJoin').onclick = () => Live.askCode();
+$('lvClose').onclick = () => { Live.close(); Host.hush(); };
 
 // ---------------- البدء ----------------
 let listsReady;
