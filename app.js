@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.6.0';
+const VERSION = '0.7.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -306,8 +306,8 @@ const Auth = {
   sess: () => store.get('mh-auth', null),
   async req(path, method, body, useToken, extra) {
     const s = this.sess();
-    const headers = Object.assign({ apikey: CFG.supabase_anon_key, 'Content-Type': 'application/json',
-      Authorization: 'Bearer ' + (useToken && s ? s.access_token : CFG.supabase_anon_key) }, extra || {});
+    const headers = Object.assign({ apikey: CFG.supabase_anon_key, 'Content-Type': 'application/json' }, extra || {});
+    if (useToken && s && s.access_token) headers.Authorization = 'Bearer ' + s.access_token; // المفتاح العام ليس JWT
     const r = await Host.http({ method, url: CFG.supabase_url.replace(/\/$/, '') + path, headers, body: body ? JSON.stringify(body) : null });
     let data = null; try { data = r.text ? JSON.parse(r.text) : null; } catch (e) {}
     return { status: r.status, data };
@@ -353,7 +353,7 @@ const Auth = {
     const up = Object.values(h).filter(e => e.last > since).map(e => ({ puzzle_id: e.pid, data: { h: e, s: store.get(stKey(e.pid), null) }, updated_at: new Date(e.last).toISOString() }));
     if (up.length) { const w = await this.req('/rest/v1/progress', 'POST', up, true, { Prefer: 'resolution=merge-duplicates' }); if (w.status < 300) store.set('mh-synced', Date.now()); }
   },
-  async board() { const r = await this.req('/rest/v1/rpc/leaderboard', 'POST', {}, true); return r.status === 200 && Array.isArray(r.data) ? r.data : []; },
+  async board() { if (!(await this.fresh())) return []; const r = await this.req('/rest/v1/rpc/leaderboard', 'POST', {}, true); return r.status === 200 && Array.isArray(r.data) ? r.data : []; },
 };
 function errMsg(r) {
   const m = r.data && (r.data.msg || r.data.error_description || r.data.message || r.data.error) || '';
