@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.5.0';
+const VERSION = '0.6.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -179,6 +179,7 @@ window.addEventListener('popstate', e => {
   show(SCREENS.includes(s) && s !== 'sGame' ? s : 'sHome', false);
 });
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => show(b.dataset.tab, false));
+$('homeAll').onclick = () => show('sGroups', false);
 document.querySelectorAll('[data-back]').forEach(b => b.onclick = () => history.back());
 let lastScreen = 'sHome';
 
@@ -199,11 +200,19 @@ async function renderHome() {
   const past = INDEX.filter(d => d < TODAY).slice(-10).reverse();
   $('pastDays').innerHTML = past.length ? past.map(d => { const e = Object.values(h).find(x => x.kind === 'daily' && x.date === d); return `<button class="chip ${e && e.done ? 'done' : ''}" data-d="${d}"><b>${dailyNo(d)}</b><span>${e && e.done ? 'محلولة ✓' : 'شبكة'}</span></button>`; }).join('') : '<p class="note">لا شبكات سابقة بعد.</p>';
   $('pastDays').querySelectorAll('[data-d]').forEach(b => b.onclick = () => openDaily(b.dataset.d));
-  $('homeGroups').innerHTML = groupedHTML('h3') || '<p class="note">لا مجموعات بعد.</p>';
+  // في الرئيسية أربع مجموعات فقط: الأكثر إنجازاً عند اللاعب، ثم الأحدث لعباً، ثم ترتيب الموقع
+  $('gCount').textContent = GROUPS.length;
+  $('homeGroups').innerHTML = topGroups(h, 4).map(groupCard).join('') || '<p class="note">لا مجموعات بعد.</p>';
   bindGroups($('homeGroups'));
 }
 const dailyNo = d => { const i = INDEX.indexOf(d); return i < 0 ? '' : i + 1; };
 const dailyName = d => d === TODAY ? 'شبكة اليوم' : 'الشبكة اليومية ' + dailyNo(d);
+function topGroups(h, n) {
+  const sc = {};
+  for (const e of Object.values(h)) if (e.group) { const x = sc[e.group] = sc[e.group] || { done: 0, part: 0, last: 0 }; if (e.done) x.done++; else x.part++; x.last = Math.max(x.last, e.last || 0); }
+  const z = { done: 0, part: 0, last: 0 };
+  return GROUPS.map((g, i) => [g, sc[g.id] || z, i]).sort((a, b) => b[1].done - a[1].done || b[1].part - a[1].part || b[1].last - a[1].last || a[2] - b[2]).slice(0, n).map(x => x[0]);
+}
 function groupDone(gid) { return Object.values(hist()).filter(e => e.group === gid && e.done).length; }
 function groupCard(g) {
   const d = groupDone(g.id);
