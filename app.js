@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.8.0';
+const VERSION = '0.9.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -160,7 +160,7 @@ function poetCard(name) {
 }
 
 // ---------------- التنقل ----------------
-const SCREENS = ['sHome', 'sGroups', 'sGroup', 'sHistory', 'sMe', 'sSettings', 'sGame'];
+const SCREENS = ['sHome', 'sGroups', 'sGroup', 'sHistory', 'sMe', 'sSettings', 'sDedic', 'sGame'];
 let current = 'sHome';
 function show(id, push) {
   if (current === 'sGame' && id !== 'sGame') leaveGame();
@@ -181,6 +181,7 @@ window.addEventListener('popstate', e => {
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => show(b.dataset.tab, false));
 $('homeAll').onclick = () => show('sGroups', false);
 document.querySelectorAll('[data-back]').forEach(b => b.onclick = () => history.back());
+document.querySelectorAll('[data-dedic]').forEach(b => b.onclick = () => show('sDedic', true));
 let lastScreen = 'sHome';
 
 // ---------------- الشاشة الرئيسية ----------------
