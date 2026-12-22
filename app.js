@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.14.0';
+const VERSION = '0.15.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -266,7 +266,7 @@ function groupCard(g) {
   return `<div class="gcard" data-g="${esc(g.id)}" role="button" tabindex="0"><span class="orn" aria-hidden="true">${esc(g.title.slice(0, 1))}</span><div><b>${esc(g.title)}</b><br><span>${esc(g.subtitle || '')}</span></div><div><span>${d} / ${g.count}</span><div class="bar"><i style="width:${Math.round(100 * d / Math.max(1, g.count))}%"></i></div></div></div>`;
 }
 function bindGroups(el) { el.querySelectorAll('[data-g]').forEach(c => c.onclick = () => openGroup(c.dataset.g)); }
-const KINDS = [['عام', 'من كل العصور'], ['عصر', 'حسب العصر'], ['غرض', 'حسب الغرض'], ['ذخائر', 'ذخائر الدواوين']];
+const KINDS = [['عام', 'من كل العصور والأنواع'], ['نوع', 'حسب النوع'], ['عصر', 'حسب العصر'], ['غرض', 'حسب الغرض']];
 // كل المجموعات مقسومة على أقسامها (في الرئيسية وفي شاشة المجموعات)
 function groupedHTML(tag) {
   const known = KINDS.map(k => k[0]), sec = (title, gs) => gs.length ? `<${tag} class="gsec">${esc(title)}</${tag}><div class="cards">${gs.map(groupCard).join('')}</div>` : '';
