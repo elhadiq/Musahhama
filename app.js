@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.7.0';
+const VERSION = '0.8.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -325,15 +325,42 @@ const Auth = {
     if (r.status === 200 && this.keep(r.data, s.name)) return true;
     return false;
   },
+  site() { return CFG.site_url || (native ? '' : location.origin + location.pathname); },
+  back() { const u = this.site(); return u ? '?redirect_to=' + encodeURIComponent(u) : ''; },
   async signup(email, password, name) {
-    const r = await this.req('/auth/v1/signup', 'POST', { email, password, data: { name } });
+    const r = await this.req('/auth/v1/signup' + this.back(), 'POST', { email, password, data: { name } });
     if (r.status >= 400 || !r.data) return { err: errMsg(r) };
     if (this.keep(r.data, name)) { await this.profile(); return { ok: true }; }
-    return { info: 'أرسلنا رسالة تأكيد إلى بريدك. افتحها ثم سجّل الدخول.' };
+    return { info: native ? 'أرسلنا رسالة تأكيد إلى بريدك. اضغط الرابط فيها، ثم عد إلى التطبيق وسجّل الدخول.'
+                          : 'أرسلنا رسالة تأكيد إلى بريدك. اضغط الرابط فيها، فيعيدك إلى اللعبة وقد دخلت حسابك.' };
+  },
+  async resend(email) {
+    const r = await this.req('/auth/v1/resend' + this.back(), 'POST', { type: 'signup', email });
+    return r.status < 300 ? 'أعدنا إرسال رسالة التأكيد. انظر في البريد، وفي الرسائل غير المرغوبة أيضاً.' : errMsg(r);
+  },
+  // العودة من رابط التأكيد: الخادم يضع الرمز بعد # في العنوان
+  async fromLink() {
+    if (native || !location.hash || location.hash.length < 10) return false;
+    const h = new URLSearchParams(location.hash.slice(1));
+    if (!h.get('access_token') && !h.get('error') && !h.get('error_code')) return false;
+    history.replaceState(null, '', location.pathname + location.search);
+    if (!h.get('access_token')) {
+      toast(/expired/i.test(h.get('error_code') + ' ' + h.get('error_description')) ? 'انتهت صلاحية رابط التأكيد. سجّل الدخول لنرسل لك رابطاً جديداً.' : 'تعذّر تأكيد البريد بهذا الرابط. جرّب تسجيل الدخول.');
+      return true;
+    }
+    const tok = h.get('access_token');
+    const u = await Host.http({ method: 'GET', url: CFG.supabase_url.replace(/\/$/, '') + '/auth/v1/user', headers: { apikey: CFG.supabase_anon_key, Authorization: 'Bearer ' + tok }, body: null });
+    let user = null; try { user = JSON.parse(u.text); } catch (e) {}
+    if (u.status !== 200 || !user || !user.id) { toast('تأكّد بريدك. سجّل الدخول الآن.'); return true; }
+    this.keep({ access_token: tok, refresh_token: h.get('refresh_token'), expires_in: +h.get('expires_in') || 3600, user });
+    await this.profile(); await this.sync();
+    toast('تأكّد بريدك. مرحباً ' + this.sess().name);
+    return true;
   },
   async login(email, password) {
     const r = await this.req('/auth/v1/token?grant_type=password', 'POST', { email, password });
-    if (r.status !== 200 || !this.keep(r.data)) return { err: errMsg(r) };
+    if (r.status !== 200 || !this.keep(r.data)) return { err: errMsg(r), unconfirmed: /not.?confirmed/i.test(JSON.stringify(r.data || '')) };
+    await this.profile();  // يضمن ظهور الاسم في لوحة الصدارة بعد التأكيد
     return { ok: true };
   },
   async logout() { await this.req('/auth/v1/logout', 'POST', null, true); localStorage.removeItem('mh-auth'); },
@@ -357,6 +384,8 @@ const Auth = {
 };
 function errMsg(r) {
   const m = r.data && (r.data.msg || r.data.error_description || r.data.message || r.data.error) || '';
+  if (/not.?confirmed/i.test(m)) return 'لم يُؤكَّد بريدك بعد. افتح رسالة التأكيد واضغط الرابط فيها، ثم سجّل الدخول.';
+  if (/rate.?limit|too many/i.test(m) || r.status === 429) return 'أُرسل عدد كبير من الرسائل في هذه الساعة. حاول بعد قليل.';
   if (/invalid login/i.test(m)) return 'البريد أو كلمة السر غير صحيحين.';
   if (/already registered/i.test(m)) return 'هذا البريد مسجّل من قبل. سجّل الدخول.';
   if (/password/i.test(m)) return 'كلمة السر قصيرة: 6 أحرف على الأقل.';
@@ -392,7 +421,13 @@ function renderAccount() {
     e.preventDefault(); $('aMsg').textContent = '…';
     const em = $('aEmail').value.trim(), pw = $('aPass').value, nm = $('aName').value.trim() || em.split('@')[0];
     const r = mode === 'up' ? await Auth.signup(em, pw, nm) : await Auth.login(em, pw);
-    if (r.ok) { await Auth.sync(); toast('مرحباً ' + Auth.sess().name); renderMe(); } else $('aMsg').textContent = r.err || r.info;
+    if (r.ok) { await Auth.sync(); toast('مرحباً ' + Auth.sess().name); renderMe(); return; }
+    $('aMsg').textContent = r.err || r.info;
+    if (r.unconfirmed) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'link'; b.id = 'aResend'; b.textContent = 'أعد إرسال رسالة التأكيد';
+      b.onclick = async () => { b.disabled = true; $('aMsg').textContent = await Auth.resend(em); };
+      $('aMsg').append(' ', b);
+    }
   };
 }
 
@@ -700,6 +735,7 @@ let listsReady;
   show('sHome', false);
   if (q.get('d') && /^\d{4}-\d\d-\d\d$/.test(q.get('d'))) openDaily(q.get('d'));
   else if (q.get('play') === 'today') openDaily(TODAY);
+  if (Auth.on() && await Auth.fromLink()) { document.querySelector('#tabs [data-tab="sMe"]').click(); return; }
   if (Auth.on() && Auth.sess()) Auth.sync().then(() => { if (current === 'sHome') renderHome(); });
 })();
 })();
