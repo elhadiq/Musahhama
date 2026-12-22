@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.11.0';
+const VERSION = '0.12.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -78,6 +78,9 @@ applyTheme();
 // ---------------- النقاط ----------------
 // تكسب نقاطاً بحل الشبكات، وتصرفها على كشف حرف أو كلمة.
 const PTS = { start: 30, solve: 50, clean: 20, letter: 5, word: 15 };
+// نقاط الشبكة (هي نفسها في الخادم): نقطة لكل حرف، و10 للإتمام، ومكافأة سرعة حتى 15 تنقص نقطة كل دقيقة، و3 تُخصم عن كل مساعدة
+const SCORE_RULES = 'نقطة لكل حرف في الشبكة، و10 نقاط لإتمامها، ومكافأة سرعة حتى 15 نقطة تنقص نقطة كل دقيقة، وتُخصم 3 نقاط عن كل مساعدة. لوحة المجموعة تجمع أحسن نقاطك في كل شبكة منها.';
+const gridScore = (cells, secs, hints) => Math.max(0, cells + 10 + Math.max(0, 15 - Math.floor(secs / 60)) - 3 * (hints || 0));
 const wallet = () => store.get('mh-pts', { bal: PTS.start, earned: 0, spent: 0 });
 function addPts(n) { const w = wallet(); w.bal += n; if (n > 0) w.earned += n; else w.spent -= n; store.set('mh-pts', w); showPts(); return w.bal; }
 function showPts() { const b = wallet().bal; if ($('pts')) $('pts').textContent = b; }
@@ -278,6 +281,7 @@ function renderGroup() {
     return `<button class="tile ${e && e.done ? 'done' : e ? 'part' : ''}" data-n="${i + 1}">${i + 1}<span>${e && e.done ? fmtTime(e.t) + ' ✓' : e ? (e.pct || 0) + '٪' : ''}</span></button>`;
   }).join('');
   $('gTiles').querySelectorAll('[data-n]').forEach(b => b.onclick = () => openGroupPuzzle(g.id, +b.dataset.n));
+  $('gBoard').hidden = !Auth.on();
 }
 
 // ---------------- السجل ----------------
@@ -330,7 +334,7 @@ function renderSettings() {
   $('sThemes').querySelectorAll('[data-t]').forEach(b => { const on = b.dataset.t === prefs.theme; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
   $('sThemeNote').textContent = !prefs.theme && powerSave ? 'هاتفك في وضع توفير البطارية، فاللعبة الآن على القنديل.' : '';
   const w = wallet();
-  $('ptsInfo').innerHTML = `<p>رصيدك <b>${w.bal}</b> نقطة. جمعت ${w.earned} وصرفت ${w.spent}.</p><p>حل الشبكة: +${PTS.solve}، وإن حللتها دون أي مساعدة: +${PTS.clean} أخرى.<br>كشف حرف: ${PTS.letter} نقاط. كشف كلمة كاملة: ${PTS.word} نقطة.</p>`;
+  $('ptsInfo').innerHTML = `<p>رصيدك <b>${w.bal}</b> نقطة. جمعت ${w.earned} وصرفت ${w.spent}.</p><p>نقاط كل شبكة تحلّها: ${SCORE_RULES}<br>كشف حرف: ${PTS.letter} نقاط من رصيدك. كشف كلمة كاملة: ${PTS.word} نقطة.</p>`;
   if (native) {
     $('notifWrap').hidden = false;
     $('sHour').innerHTML = Array.from({ length: 17 }, (_, i) => i + 6).map(h => `<option value="${h}">${pad2(h)}:00</option>`).join('');
@@ -515,7 +519,7 @@ function startGame(r, live) {
   buildGrid(); showPts(); showLock(); applyKb();
   show('sGame', true);
   layout(); paint(); focusCur(); focusSys();
-  if (live) Live.bar(); else touchHist();
+  if (live) Live.bar(); else { touchHist(); if (!S.done && Auth.on() && Auth.sess()) Live.rpc('start_grid', { p_puzzle: pid }); }
   $('timer').textContent = fmtTime(S.t);
   startTick();
 }
@@ -674,7 +678,7 @@ function finish() {
   S.eras = {}; W.forEach(w => { const e = w.verse.era; if (e) S.eras[e] = (S.eras[e] || 0) + 1; });
   if (LV) { Live.finishLocal(); return; }
   let won = 0;
-  if (!S.paid) { won = PTS.solve + (S.hints ? 0 : PTS.clean); S.paid = won; addPts(won); }
+  if (!S.paid) { won = gridScore(Object.keys(letterAt).length, S.t, S.hints); S.paid = won; addPts(won); }
   save(); touchHist(); paint(); sound('done'); buzz([30, 60, 30]);
   if (Auth.on() && Auth.sess()) Auth.sync();
   $('doneTxt').textContent = `حللت ${W.length} بيتاً في ${fmtTime(S.t)}` + (S.hints ? ` مستعيناً ${S.hints} مرة.` : ' دون أي مساعدة.') + (won ? ` ربحت ${won} نقطة، ورصيدك الآن ${wallet().bal}.` : '');
@@ -682,7 +686,9 @@ function finish() {
   const st = stats();
   $('doneStreak').textContent = st.streak > 1 ? `سلسلتك: ${st.streak} أيام متتالية. عد غداً لتطول.` : 'بدأت سلسلتك اليوم. حلّ شبكة غداً لتصير يومين.';
   $('doneList').innerHTML = fullVerses();
+  $('doneScore').textContent = '';
   $('dDone').showModal();
+  Board.submit();
 }
 $('dNext').onclick = () => {
   $('dDone').close();
@@ -823,6 +829,7 @@ const Live = {
   ready() {
     if (!Auth.on()) { toast('اللعب مع صديق غير متاح في هذه النسخة.'); return false; }
     if (!Auth.sess()) { toast('سجّل الدخول أولاً من «حسابي» لتلعب مع صديق.'); show('sMe', false); return false; }
+    if (!this.named) { this.named = true; Auth.profile(); }   // يضمن ظهور اسمك عند صديقك
     return true;
   },
   dlg(html) { $('lvBody').innerHTML = html; if (!$('dLive').open) $('dLive').showModal(); },
@@ -978,6 +985,34 @@ const Live = {
 $('lvNew').onclick = () => Live.create();
 $('lvJoin').onclick = () => Live.askCode();
 $('lvClose').onclick = () => { Live.close(); Host.hush(); };
+
+
+// ---------------- لوحات الصدارة ----------------
+const Board = {
+  answers() { const o = {}; W.forEach(w => { o[wkey(w)] = w.cells.map(([r, c]) => S.v[key(r, c)] || '').join(''); }); return o; },
+  async submit() {
+    if (!Auth.on() || LV) return;
+    if (!Auth.sess()) { $('doneScore').textContent = `نقاطك ${S.paid || 0}. سجّل الدخول لتظهر في لوحة الصدارة.`; return; }
+    const pid = META.pid;
+    const r = await Live.rpc('submit_grid', { p_puzzle: pid, p_answers: this.answers(), p_hints: S.hints || 0 });
+    const row = r.status === 200 && Array.isArray(r.data) && r.data[0];
+    if (!META || META.pid !== pid) return;
+    $('doneScore').textContent = row ? `نقاطك في لوحة هذه الشبكة ${row.score}، وترتيبك ${row.rank} من ${row.players}.` : rpcMsg(r);
+  },
+  async show(kind, id, title) {
+    const fn = kind === 'grid' ? 'board_grid' : 'board_collection', arg = kind === 'grid' ? { p_puzzle: id } : { p_collection: id };
+    $('bTitle').textContent = title; $('bList').innerHTML = '<li class="note">…</li>'; $('bRules').textContent = SCORE_RULES;
+    if (!$('dBoard').open) $('dBoard').showModal();
+    if (Auth.sess()) await Auth.fresh();
+    const r = await Auth.req('/rest/v1/rpc/' + fn, 'POST', arg, !!Auth.sess());
+    const rows = r.status === 200 && Array.isArray(r.data) ? r.data : null;
+    $('bList').innerHTML = !rows ? `<li class="note">${esc(rpcMsg(r))}</li>` : !rows.length ? '<li class="note">لا أحد بعد. كن الأول!</li>'
+      : rows.map(x => `<li class="${x.me ? 'me' : ''}"><b>${x.rank}. ${esc(x.name)}</b><span class="s">${x.score} نقطة${kind === 'grid' ? ' · ' + fmtTime(x.seconds) : ' · ' + x.grids + ' شبكة'}</span></li>`).join('');
+  },
+};
+$('dBGrid').onclick = () => Board.show('grid', META.pid, 'لوحة صدارة: ' + (META.kind === 'daily' ? dailyName(META.date) : P.title || META.pid));
+$('gBoard').onclick = () => Board.show('coll', curGroup.id, 'لوحة صدارة: ' + curGroup.title);
+$('bClose').onclick = () => $('dBoard').close();
 
 // ---------------- البدء ----------------
 let listsReady;

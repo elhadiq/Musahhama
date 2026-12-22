@@ -208,3 +208,5 @@ body.live #tLetter,body.live #tWord,body.live #tCheck{display:none}
 .c.C .ar svg{display:block}
 .lvcode{user-select:all;-webkit-user-select:all;cursor:text}
 .lvshare{justify-content:center;flex-wrap:wrap}
+.board li.me{background:var(--sel);border-radius:8px}
+#gBoard{margin:10px 0}
