@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.12.0';
+const VERSION = '0.13.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -51,7 +51,16 @@ const Host = native ? {
   },
   async hush() { try { window.speechSynthesis && speechSynthesis.cancel(); } catch (e) {} return { ok: true }; },
   settings: async () => ({}),
-  async get(path) { try { const r = await fetch(path, { cache: 'no-store', redirect: 'error' }); if (!r.ok) return null; return { data: await r.json(), origin: 'remote' }; } catch (e) { return null; } },
+  // الشبكات تُحفظ في المتصفح بعد كل جلب، فتُلعب إن انقطع الاتصال
+  async get(path) {
+    const ck = 'mh-c:' + path, keep = /^puzzles\//.test(path);
+    try {
+      const r = await fetch(path, { cache: 'no-store', redirect: 'error' });
+      if (r.ok) { const data = await r.json(); if (keep) try { localStorage.setItem(ck, JSON.stringify(data)); } catch (e) {} return { data, origin: 'remote' }; }
+    } catch (e) {}
+    if (keep) try { const t = localStorage.getItem(ck); if (t) return { data: JSON.parse(t), origin: 'cache' }; } catch (e) {}
+    return null;
+  },
   async http(o) { try { const r = await fetch(o.url, { method: o.method, headers: o.headers, body: o.body }); return { status: r.status, text: await r.text() }; } catch (e) { return { status: 0, text: '' }; } },
 };
 let IMG_BASE = '', POETS = {}, CFG = {};
@@ -264,6 +273,7 @@ function groupedHTML(tag) {
 }
 async function renderGroups() {
   await listsReady;
+  { const st = DL.st(), all = GROUPS.every(g => st[g.id] >= g.count) && st.daily >= INDEX.length; $('dlAll').textContent = all ? 'كل الشبكات محمّلة في جهازك ✓ (حدّثها)' : '⬇ حمّل كل الشبكات للعب دون إنترنت'; }
   $('groupList').innerHTML = groupedHTML('h2') || '<p class="note">لا مجموعات بعد.</p>'; bindGroups($('groupList'));
 }
 let curGroup = null;
@@ -282,6 +292,8 @@ function renderGroup() {
   }).join('');
   $('gTiles').querySelectorAll('[data-n]').forEach(b => b.onclick = () => openGroupPuzzle(g.id, +b.dataset.n));
   $('gBoard').hidden = !Auth.on();
+  const dl = DL.st()[g.id];
+  $('gDl').textContent = dl >= g.count ? `محمّلة في جهازك ✓ (${dl} شبكة)، تُلعب دون إنترنت` : '⬇ حمّل المجموعة للعب دون إنترنت';
 }
 
 // ---------------- السجل ----------------
@@ -509,7 +521,7 @@ function startGame(r, live) {
     const ck = key(...clueCell(w)); (clueOf[ck] = clueOf[ck] || []).push(i);
   });
   const sig = W.map(w => w.n + w.dir + w.row + '_' + w.col + w.answer).join('|');
-  const old = live ? {} : store.get(stKey(pid), {});
+  const old = store.get(live ? 'mh-s-live-' + live : stKey(pid), {});
   // إن تغيّرت الشبكة نفسها (أعيد نشرها) نبدأ من جديد بدل حروف لا تناسبها
   S = Object.assign({ v: {}, shown: {}, sel: 0, pos: 0, t: 0, hints: 0, done: false, sig }, old.sig === sig ? old : {});
   if (S.sel >= W.length) S.sel = 0;
@@ -624,7 +636,7 @@ function drawClue() {
   clueSig = sig;
   $('clue').innerHTML = `<div class="pcard">${poetCard(w.verse.poet_short)}</div><div><div class="lab">${w.n} ${w.dir === 'A' ? 'أفقياً ←' : 'عمودياً ↓'} · ${w.answer.length} أحرف</div><div class="verse">${verseHTML(w, !!WS[S.sel], true)}</div><div class="poet">${esc(w.verse.poet)}</div></div>`;
 }
-function save() { if (P && !LV) store.set(stKey(META.pid), S); }
+function save() { if (P) store.set(LV ? 'mh-s-live-' + LV.room : stKey(META.pid), S); }
 function pct() { const ks = Object.keys(letterAt); return Math.round(100 * ks.filter(k => norm(S.v[k]) === norm(letterAt[k])).length / ks.length); }
 function touchHist() {
   if (LV) return;
@@ -649,7 +661,7 @@ function type(ch) {
   if (S.done) { toast('الشبكة محلولة. ارجع لتختار غيرها.'); return; }
   const w = W[S.sel], k = key(...w.cells[S.pos]);
   const e = $('c' + k);
-  if (LV && Live.owner(k)) { if (S.pos < w.cells.length - 1) S.pos++; afterChange([]); return; }  // حرف وُجد، لا يُغيَّر
+  if (S.v[k] && ((LV && Live.owner(k)) || cellOk(k))) { if (S.pos < w.cells.length - 1) S.pos++; afterChange([]); return; }  // حرف في كلمة صحيحة لا يُغيَّر، والخانة الفارغة تقبل الكتابة دائماً
   if (prefs.lock && norm(ch) !== norm(w.answer[S.pos])) {
     // القفل: يبقى المؤشر هنا حتى يُكتب الحرف الصحيح
     S.v[k] = ch; delete S.shown[k]; paint([k]); const e2 = $('c' + k); e2 && e2.classList.add('bad'); sound('bad'); buzz(40); save(); return;
@@ -666,7 +678,7 @@ function back() {
   if (S.done) return;
   const w = W[S.sel]; let k = key(...w.cells[S.pos]);
   if (!S.v[k] && S.pos > 0) { S.pos--; k = key(...w.cells[S.pos]); }
-  if (LV && Live.owner(k)) return;
+  if ((LV && Live.owner(k)) || cellOk(k)) { if (S.pos > 0) { S.pos--; paint([]); } return; }   // حرف في كلمة صحيحة لا يُمسح
   delete S.v[k]; delete S.shown[k]; paint([k]); save();
 }
 function toggleDir() {
@@ -727,6 +739,7 @@ $('grid').addEventListener('click', e => {
 $('grid').addEventListener('click', focusSys);
 $('clue').addEventListener('click', focusSys);
 $('tCheck').onclick = () => {
+  if (LV) { toast('لا مساعدة بالنقاط في التحدي: كل كلمة تجدها بنفسك.'); return; } 
   let bad = 0, empty = 0;
   document.querySelectorAll('#grid .c.L').forEach(e => {
     const k = e.dataset.k, v = S.v[k]; e.classList.remove('bad', 'good');
@@ -736,7 +749,7 @@ $('tCheck').onclick = () => {
   toast(bad ? `${bad} من الحروف تحتاج مراجعة، وهي بالأحمر.` : empty ? 'كل ما كتبته صحيح.' : 'كل الحروف صحيحة.');
 };
 $('tLetter').onclick = () => {
-  if (S.done) return;
+  if (LV) { toast('لا مساعدة بالنقاط في التحدي: كل كلمة تجدها بنفسك.'); return; } if (S.done) return;
   const w = W[S.sel]; let p = S.pos;
   if (norm(S.v[key(...w.cells[p])]) === norm(w.answer[p])) { const q = w.cells.findIndex(([r, c], k) => norm(S.v[key(r, c)]) !== norm(w.answer[k])); if (q < 0) return; p = q; }
   if (!pay(PTS.letter, 'كشف الحرف')) return;
@@ -744,6 +757,7 @@ $('tLetter').onclick = () => {
   afterChange([k]);
 };
 $('tWord').onclick = () => {
+  if (LV) { toast('لا مساعدة بالنقاط في التحدي: كل كلمة تجدها بنفسك.'); return; } 
   if (S.done) return;
   const w = W[S.sel]; let n = 0;
   if (solved(w)) return;
@@ -752,7 +766,14 @@ $('tWord').onclick = () => {
   w.cells.forEach(([r, c], k) => { const kk = key(r, c); if (norm(S.v[kk]) !== norm(w.answer[k])) { S.v[kk] = w.answer[k]; S.shown[kk] = 1; n++; ch.push(kk); } });
   if (n) S.hints++; afterChange(ch);
 };
-$('tClear').onclick = () => { if (S.done) return; const ks = W[S.sel].cells.map(([r, c]) => key(r, c)); ks.forEach(k => { if (!S.shown[k]) delete S.v[k]; CE[k] && CE[k].classList.remove('bad', 'good'); }); S.pos = 0; paint(ks); save(); };
+// المسح لا يمسّ حرفاً في كلمة صحيحة (ولا حرفاً كُشف، ولا كلمة أخذها لاعب في التحدي)
+$('tClear').onclick = () => {
+  if (S.done) return;
+  const w = W[S.sel], ks = w.cells.map(([r, c]) => key(r, c));
+  if (WS[S.sel]) { toast('هذه الكلمة صحيحة، فلا تُمسح.'); return; }
+  ks.forEach(k => { if (!S.shown[k] && !cellOk(k) && !(LV && Live.owner(k))) delete S.v[k]; CE[k] && CE[k].classList.remove('bad', 'good'); });
+  S.pos = Math.max(0, ks.findIndex(k => !cellOk(k))); paint(ks); save();
+};
 const LOCK_SVG = on => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="currentColor"/><path d="${on ? 'M8 10.5V7.5a4 4 0 0 1 8 0v3' : 'M8 10.5V7.5a4 4 0 0 1 7.6-1.7'}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`;
 function showLock() { const b = $('tLock'); b.innerHTML = LOCK_SVG(prefs.lock); b.setAttribute('aria-pressed', prefs.lock); b.classList.toggle('on', prefs.lock); b.title = prefs.lock ? 'القفل مفعّل' : 'القفل معطّل'; }
 $('tLock').onclick = () => { prefs.lock = !prefs.lock; savePrefs(); showLock(); toast(prefs.lock ? 'القفل مفعّل: لا يتقدّم المؤشر حتى تكتب الحرف الصحيح.' : 'القفل معطّل.'); };
@@ -881,7 +902,7 @@ const Live = {
     const draw = async () => {
       const rm = await this.get('rooms?select=status&id=eq.' + room), pl = await this.get('room_players?select=user_id&room_id=eq.' + room);
       if (!rm || !rm[0]) return;
-      if (rm[0].status === 'done') { this.dlg('<p>انتهت هذه اللعبة.</p>'); clearInterval(this.lobbyT); return; }
+      if (rm[0].status === 'done') { this.close(); this.start(room, code, d, me); return; }
       if (rm[0].status === 'playing') { this.close(); this.start(room, code, d, me); return; }
       const ns = await this.names((pl || []).map(x => x.user_id));
       if (!$('dLive').open) return;
@@ -894,7 +915,7 @@ const Live = {
   },
   start(room, code, d, me) {
     LV = { room, code, me, claims: {}, letters: {}, tried: {}, status: 'playing', ended: false };
-    startGame(d, true);
+    startGame(d, room);
     this.connect(); this.poll(); LV.pollT = setInterval(() => this.poll(), 3000);
     toast('بدأ التحدي: أول من يجد الكلمة يأخذ حروفها.');
   },
@@ -922,7 +943,7 @@ const Live = {
       if (LV.claims[c.word_key] === c.user_id) return;
       LV.claims[c.word_key] = c.user_id; changed = true;
       const w = W.find(x => wkey(x) === c.word_key);
-      if (w && c.user_id !== LV.me) w.cells.forEach(([r, cc], j) => { S.v[key(r, cc)] = w.answer[j]; delete S.shown[key(r, cc)]; });
+      if (w) w.cells.forEach(([r, cc], j) => { S.v[key(r, cc)] = w.answer[j]; delete S.shown[key(r, cc)]; });
     });
     (players || []).forEach(p => { if (LV.letters[p.user_id] !== p.letters) { LV.letters[p.user_id] = p.letters; changed = true; } });
     if (status) LV.status = status;
@@ -979,13 +1000,70 @@ const Live = {
     if (!LV) return;
     clearInterval(LV.pollT); clearInterval(LV.hb);
     try { LV.ws && LV.ws.close(); } catch (e) {}
+    if (!LV.ended) toast('خرجت من الغرفة ' + LV.code + '، وتعود إليها من «غرفي»');
     LV = null; document.body.classList.remove('live'); $('liveBar').hidden = true;
   },
 };
+Live.mine = async function () {
+  if (!this.ready()) return;
+  this.dlg('<h2>غرفي</h2><p class="note">…</p>');
+  const since = new Date(Date.now() - 7 * 864e5).toISOString();
+  const rows = await this.get('rooms?select=id,code,puzzle_id,status,created_at&order=created_at.desc&limit=30&created_at=gte.' + encodeURIComponent(since));
+  if (!rows) { this.dlg('<h2>غرفي</h2><p>تعذّر جلب غرفك. تأكد من الاتصال.</p>'); return; }
+  await listsReady;
+  const ST = { waiting: 'تنتظر صديقك', playing: 'جارية', done: 'انتهت' };
+  const name = pid => /^\d{4}-/.test(pid) ? dailyName(pid) : ((GROUPS.find(g => pid.startsWith(g.id + '-')) || {}).title || '') + ' ' + +pid.split('-').pop();
+  this.dlg(`<h2>غرفي</h2><p class="note">غرف الأيام السبعة الأخيرة. ادخل أيّها شئت، وتجد فيها ما وُجد من الكلمات.</p>` + (rows.length
+    ? `<ol class="list rooms">${rows.map(x => `<li><div><b dir="ltr">${esc(x.code)}</b><div class="s">${esc(name(x.puzzle_id))} · ${ST[x.status] || ''}</div></div><button type="button" data-room="${esc(x.id)}">${x.status === 'done' ? 'النتيجة' : 'ادخل'}</button></li>`).join('')}</ol>`
+    : '<p>لا غرف لك بعد. أنشئ غرفة أو ادخل برمز صديقك.</p>'));
+  $('lvBody').querySelectorAll('[data-room]').forEach(b => b.onclick = async () => {
+    const x = rows.find(y => y.id === b.dataset.room); if (!x) return;
+    b.disabled = true;
+    const d = await this.loadPid(x.puzzle_id);
+    if (!d) { toast('تعذّر تحميل شبكة الغرفة.'); b.disabled = false; return; }
+    this.lobby(x.id, x.code, d);
+  });
+};
+$('lvMine').onclick = () => Live.mine();
 $('lvNew').onclick = () => Live.create();
 $('lvJoin').onclick = () => Live.askCode();
 $('lvClose').onclick = () => { Live.close(); Host.hush(); };
 
+
+
+// ---------------- التحميل للعب دون إنترنت ----------------
+const DL = {
+  st: () => store.get('mh-dl', {}),
+  mark(k, n) { const s = this.st(); s[k] = n; store.set('mh-dl', s); },
+  async fetchAll(paths, label) {
+    let ok = 0, i = 0;
+    for (const p of paths) { i++; const r = await Host.get(p, 'remote'); if (r && valid(r.data)) ok++; if (i % 5 === 0) toast(`${label}: ${i} من ${paths.length}`); }
+    return ok;
+  },
+  async group(g) {
+    const ok = await this.fetchAll(Array.from({ length: g.count }, (_, k) => `puzzles/groups/${g.id}/${pad2(k + 1)}.json`), g.title);
+    this.mark(g.id, ok); return ok;
+  },
+  async all() {
+    await listsReady;
+    let ok = 0, total = INDEX.length;
+    const d = await this.fetchAll(INDEX.map(x => `puzzles/${x}.json`), 'الشبكات اليومية'); this.mark('daily', d); ok += d;
+    for (const g of GROUPS) { total += g.count; ok += await this.group(g); }
+    return [ok, total];
+  },
+};
+$('gDl').onclick = async () => {
+  const g = curGroup; $('gDl').disabled = true; $('gDl').textContent = 'جارٍ التحميل…';
+  const ok = await DL.group(g); $('gDl').disabled = false;
+  toast(ok >= g.count ? `حُمّلت «${g.title}» كاملة: ${ok} شبكة` : `حُمّل ${ok} من ${g.count}. تأكد من الاتصال وأعد المحاولة.`);
+  if (curGroup === g) renderGroup();
+};
+$('dlAll').onclick = async () => {
+  $('dlAll').disabled = true; $('dlAll').textContent = 'جارٍ تحميل كل الشبكات…';
+  const [ok, total] = await DL.all(); $('dlAll').disabled = false;
+  toast(ok >= total ? `حُمّلت كل الشبكات (${ok})، وتُلعب الآن دون إنترنت` : `حُمّل ${ok} من ${total}. تأكد من الاتصال وأعد المحاولة.`);
+  renderGroups();
+};
 
 // ---------------- لوحات الصدارة ----------------
 const Board = {
@@ -993,11 +1071,20 @@ const Board = {
   async submit() {
     if (!Auth.on() || LV) return;
     if (!Auth.sess()) { $('doneScore').textContent = `نقاطك ${S.paid || 0}. سجّل الدخول لتظهر في لوحة الصدارة.`; return; }
-    const pid = META.pid;
-    const r = await Live.rpc('submit_grid', { p_puzzle: pid, p_answers: this.answers(), p_hints: S.hints || 0 });
+    const pid = META.pid, item = { p_puzzle: pid, p_answers: this.answers(), p_hints: S.hints || 0 };
+    const r = await Live.rpc('submit_grid', item);
     const row = r.status === 200 && Array.isArray(r.data) && r.data[0];
+    if (!row && !r.status) this.queue(item);   // دون إنترنت: تُرسل حين يعود الاتصال
     if (!META || META.pid !== pid) return;
-    $('doneScore').textContent = row ? `نقاطك في لوحة هذه الشبكة ${row.score}، وترتيبك ${row.rank} من ${row.players}.` : rpcMsg(r);
+    $('doneScore').textContent = row ? `نقاطك في لوحة هذه الشبكة ${row.score}، وترتيبك ${row.rank} من ${row.players}.` : !r.status ? `نقاطك ${S.paid || 0}. تُرسل إلى لوحة الصدارة حين يعود الاتصال.` : rpcMsg(r);
+  },
+  queue(item) { const q = store.get('mh-subq', []).filter(x => x.p_puzzle !== item.p_puzzle); q.push(item); store.set('mh-subq', q.slice(-200)); },
+  async flush() {
+    if (!Auth.on() || !Auth.sess()) return;
+    const q = store.get('mh-subq', []); if (!q.length) return;
+    const left = [];
+    for (const it of q) { const r = await Live.rpc('submit_grid', it); if (!r.status) left.push(it); }
+    store.set('mh-subq', left);
   },
   async show(kind, id, title) {
     const fn = kind === 'grid' ? 'board_grid' : 'board_collection', arg = kind === 'grid' ? { p_puzzle: id } : { p_collection: id };
@@ -1029,6 +1116,7 @@ let listsReady;
   const rc = roomCode(q.get('room') ? '?room=' + q.get('room') : '');
   if (rc && Auth.on()) { history.replaceState(null, '', location.pathname); if (Auth.sess()) Live.joinCode(rc); else { toast('سجّل الدخول ثم ادخل الغرفة ' + rc); show('sMe', false); store.set('mh-room', rc); } return; }
   if (Auth.on() && await Auth.fromLink()) { document.querySelector('#tabs [data-tab="sMe"]').click(); const pr = store.get('mh-room', null); if (pr && Auth.sess()) { store.set('mh-room', null); Live.askCode(pr); } return; }
-  if (Auth.on() && Auth.sess()) Auth.sync().then(() => { if (current === 'sHome') renderHome(); });
+  if (Auth.on() && Auth.sess()) Auth.sync().then(() => { if (current === 'sHome') renderHome(); Board.flush(); });
+  window.addEventListener('online', () => { if (Auth.on() && Auth.sess()) { Auth.sync(); Board.flush(); } });
 })();
 })();

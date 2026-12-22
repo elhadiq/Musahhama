@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1b1d">
 <title>كلمات مسهمة شعرية</title>
 <meta name="claude:search" content="لعبة كلمات مسهمة عربية يومية، تعريفاتها أبيات مشهورة من الشعر العربي نقصت من كل بيت كلمة واحدة. شبكة كبيرة فيها خانات تعريف بأسماء الشعراء وبطاقات لهم، ولوحة مفاتيح عربية، ومجموعات من الشبكات، وسجل لما لعبته. تشبه الكلمات المتقاطعة والأسهم (arrowword، mots fléchés).">
-<link rel="stylesheet" href="style.css?v=0.12">
+<link rel="stylesheet" href="style.css?v=0.13">
 </head>
 <body>
 
@@ -16,11 +16,11 @@
  <header class="top"><h1>كلمات مسهمة شعرية</h1><div id="hello" class="sub"></div></header>
  <div class="pad">
   <article id="todayCard" class="hero"></article>
-  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.12)</span></a>
+  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.13)</span></a>
   <div id="liveCard" class="panel live" hidden>
    <b>تحدَّ صديقاً</b>
    <p class="note">شبكة اليوم نفسها على هاتف كل منكما: كل كلمة يجدها أحدكما تظهر فوراً عند الآخر، والفائز صاحب الحروف الأكثر.</p>
-   <div class="btnrow"><button id="lvNew" class="pri" type="button">أنشئ غرفة</button><button id="lvJoin" type="button">ادخل برمز</button></div>
+   <div class="btnrow"><button id="lvNew" class="pri" type="button">أنشئ غرفة</button><button id="lvJoin" type="button">ادخل برمز</button><button id="lvMine" type="button">غرفي</button></div>
   </div>
   <div id="stats" class="statrow"></div>
   <p id="streakHint" class="note streak"></p>
@@ -34,12 +34,12 @@
 
 <section id="sGroups" class="screen" hidden>
  <header class="top"><h1>المجموعات</h1><div class="sub">شبكات مرتّبة في مجموعات، العب منها ما شئت</div></header>
- <div class="pad"><div id="groupList"></div></div>
+ <div class="pad"><button id="dlAll" class="dedicBtn" type="button"></button><div id="groupList"></div></div>
 </section>
 
 <section id="sGroup" class="screen" hidden>
  <header class="top"><button class="back" data-back aria-label="رجوع">→</button><h1 id="gTitle"></h1><div id="gSub" class="sub"></div></header>
- <div class="pad"><div id="gProg" class="bar"><i></i></div><button id="gBoard" class="dedicBtn" type="button" hidden>لوحة صدارة المجموعة ‹</button><div id="gTiles" class="tiles"></div></div>
+ <div class="pad"><div id="gProg" class="bar"><i></i></div><button id="gBoard" class="dedicBtn" type="button" hidden>لوحة صدارة المجموعة ‹</button><button id="gDl" class="dedicBtn" type="button"></button><div id="gTiles" class="tiles"></div></div>
 </section>
 
 <section id="sHistory" class="screen" hidden>
@@ -181,6 +181,6 @@
 </dialog>
 
 <div id="toast" role="status"></div>
-<script src="app.js?v=0.12"></script>
+<script src="app.js?v=0.13"></script>
 </body>
 </html>

@@ -210,3 +210,5 @@ body.live #tLetter,body.live #tWord,body.live #tCheck{display:none}
 .lvshare{justify-content:center;flex-wrap:wrap}
 .board li.me{background:var(--sel);border-radius:8px}
 #gBoard{margin:10px 0}
+.rooms li{display:flex;align-items:center;justify-content:space-between;gap:8px}
+body.live .tools::after{content:'لا مساعدة بالنقاط في التحدي';font-size:.8em;opacity:.7;align-self:center}
