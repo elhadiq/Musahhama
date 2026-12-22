@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.16.0';
+const VERSION = '0.17.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -187,7 +187,7 @@ async function loadGroupPuzzle(gid, n) {
 let GROUPS = [], INDEX = [];
 async function loadLists() {
   const [g, i, pj] = await Promise.all([Host.get('puzzles/groups.json', 'remote'), Host.get('puzzles/index.json', 'remote'), Host.get('poets/poets.json', 'remote')]);
-  const okG = x => x && typeof x.id === 'string' && /^[a-z0-9_-]+$/.test(x.id) && typeof x.title === 'string' && INT(x.count) && x.count > 0 && x.count < 100;
+  const okG = x => x && typeof x.id === 'string' && /^[a-z0-9_-]+$/.test(x.id) && typeof x.title === 'string' && INT(x.count) && x.count > 0 && x.count < 1000;
   const okD = x => x && typeof x.date === 'string' && /^\d{4}-\d\d-\d\d$/.test(x.date);
   GROUPS = g && g.data && Array.isArray(g.data.groups) ? g.data.groups.filter(okG) : [];
   const items = i && i.data && Array.isArray(i.data.puzzles) ? i.data.puzzles.filter(okD) : [];
@@ -265,7 +265,7 @@ function topGroups(h, n) {
 function groupDone(gid) { return Object.values(hist()).filter(e => e.group === gid && e.done).length; }
 function groupCard(g) {
   const d = groupDone(g.id);
-  return `<div class="gcard" data-g="${esc(g.id)}" role="button" tabindex="0"><span class="orn" aria-hidden="true">${esc(g.title.slice(0, 1))}</span><div><b>${esc(g.title)}</b><br><span>${esc(g.subtitle || '')}</span></div><div><span>${d} / ${g.count}</span><div class="bar"><i style="width:${Math.round(100 * d / Math.max(1, g.count))}%"></i></div></div></div>`;
+  return `<div class="gcard" data-g="${esc(g.id)}" role="button" tabindex="0"><span class="orn" aria-hidden="true">${esc(g.title.replace(/^ال/, "").slice(0, 1))}</span><div><b>${esc(g.title)}</b><br><span>${esc(g.subtitle || '')}</span></div><div><span>${d} / ${g.count}</span><div class="bar"><i style="width:${Math.round(100 * d / Math.max(1, g.count))}%"></i></div></div></div>`;
 }
 function bindGroups(el) { el.querySelectorAll('[data-g]').forEach(c => c.onclick = () => openGroup(c.dataset.g)); }
 const KINDS = [['عام', 'من كل العصور والأنواع'], ['نوع', 'حسب النوع'], ['عصر', 'حسب العصر'], ['غرض', 'حسب الغرض']];
@@ -897,7 +897,7 @@ const Live = {
   async loadPid(pid) {
     let m;
     if (/^\d{4}-\d\d-\d\d$/.test(pid)) { const d = await loadDaily(pid); return d && d.date === pid ? d : null; }
-    if ((m = /^([a-z0-9_]+)-(\d{1,2})$/.exec(pid))) return loadGroupPuzzle(m[1], +m[2]);
+    if ((m = /^([a-z0-9_]+)-(\d{1,3})$/.exec(pid))) return loadGroupPuzzle(m[1], +m[2]);
     return null;
   },
   async names(ids) {
