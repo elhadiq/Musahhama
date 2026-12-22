@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.18.0';
+const VERSION = '0.19.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
