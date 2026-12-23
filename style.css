@@ -221,3 +221,11 @@ body.live .tools::after{content:'لا مساعدة بالنقاط في التح�
 .gloss{margin:.35em 0;padding:.4em .6em;border-inline-start:3px solid var(--acc,#c9a45c);font-size:.88em;opacity:.92;line-height:1.7}
 .gloss b{display:block;font-size:.85em;opacity:.75;margin-bottom:.15em}
 .gloss .gw{font-weight:700}
+
+.tteach{flex-wrap:wrap;gap:.5em;margin-bottom:.6em}
+#sTeacher input,#sTeacher textarea,#dLive textarea,#dLive input#tCode{width:100%;box-sizing:border-box;margin:.35em 0;padding:.6em;border-radius:10px;border:1px solid var(--line,#8884);background:var(--card,transparent);color:inherit;font:inherit}
+.tverses .tv{line-height:2.2}
+.tw{border:0;background:none;color:inherit;font:inherit;padding:.05em .2em;border-radius:6px;cursor:pointer}
+.tw.on{background:var(--acc,#c9a45c);color:#1b1206;font-weight:700}
+.tw:disabled{opacity:.55;cursor:default}
+.tsep{opacity:.5;margin:0 .3em}

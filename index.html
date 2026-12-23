@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1b1d">
 <title>كلمات مسهمة شعرية</title>
 <meta name="claude:search" content="لعبة كلمات مسهمة عربية يومية، تعريفاتها أبيات مشهورة من الشعر العربي نقصت من كل بيت كلمة واحدة. شبكة كبيرة فيها خانات تعريف بأسماء الشعراء وبطاقات لهم، ولوحة مفاتيح عربية، ومجموعات من الشبكات، وسجل لما لعبته. تشبه الكلمات المتقاطعة والأسهم (arrowword، mots fléchés).">
-<link rel="stylesheet" href="style.css?v=0.21.0">
+<link rel="stylesheet" href="style.css?v=0.22.0">
 </head>
 <body>
 
@@ -16,7 +16,7 @@
  <header class="top"><h1>كلمات مسهمة شعرية</h1><div id="hello" class="sub"></div></header>
  <div class="pad">
   <article id="todayCard" class="hero"></article>
-  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.21.0)</span></a>
+  <a id="dlApp" class="dl" href="download/musahhama.apk" download hidden>⬇ نزّل تطبيق أندرويد <span>(نسخة تجريبية 0.22.0)</span></a>
   <div id="liveCard" class="panel live" hidden>
    <b>تحدَّ صديقاً</b>
    <p class="note">شبكة اليوم نفسها على هاتف كل منكما: كل كلمة يجدها أحدكما تظهر فوراً عند الآخر، والفائز صاحب الحروف الأكثر.</p>
@@ -39,7 +39,7 @@
 
 <section id="sGroups" class="screen" hidden>
  <header class="top"><h1>المجموعات</h1><div class="sub">شبكات مرتّبة في مجموعات، العب منها ما شئت</div></header>
- <div class="pad"><button id="dlAll" class="dedicBtn" type="button"></button><div id="groupList"></div></div>
+ <div class="pad"><div class="btnrow tteach"><button type="button" class="dedicBtn" data-tcode>شبكة من أستاذك؟ أدخل رمزها</button><button type="button" class="dedicBtn" data-teacher>أنا مدرّس: أبني شبكة لتلامذتي</button></div><button id="dlAll" class="dedicBtn" type="button"></button><div id="groupList"></div></div>
 </section>
 
 <section id="sGroup" class="screen" hidden>
@@ -117,6 +117,21 @@
  </div>
 </section>
 
+<section id="sTeacher" class="screen" hidden>
+ <header class="top"><button class="back" data-back type="button" aria-label="رجوع">→</button><h1>شبكة المدرّس</h1><div class="sub">شبكة من أبيات مقرّرك، لتلامذتك وحدهم</div></header>
+ <div class="pad">
+  <p class="note">اكتب كل بيت في سطر، وافصل الصدر عن العجز بنجمة *، ثم اسم الشاعر بعد خط عمودي |. مثال:<br>قفا نبك من ذكرى حبيب ومنزل * بسقط اللوى بين الدخول فحومل | امرؤ القيس</p>
+  <input id="tTitle" maxlength="80" placeholder="عنوان الشبكة، مثل: المعلقات، الأولى باك">
+  <textarea id="tText" rows="8" placeholder="الأبيات، بيت في كل سطر"></textarea>
+  <p id="tCount" class="note"></p>
+  <ol id="tVerses" class="list tverses"></ol>
+  <div class="btnrow"><button type="button" class="pri" id="tBuild">ابنِ الشبكة</button></div>
+  <div id="tResult"></div>
+  <h2>شبكاتي</h2>
+  <div id="tMine"></div>
+  <p class="note">الشبكة التي تحفظها لا يراها إلا من أعطيته رمزها، ولا تُراجَع. أما «اقترح للنشر» فيعرض أبياتها على صاحب التطبيق، ولا يُنشر منها شيء في المجموعات العامة إلا بموافقته.</p>
+ </div>
+</section>
 <section id="sGame" class="screen game" hidden>
  <header class="gtop">
   <button class="back" data-back aria-label="رجوع">→</button>
@@ -181,6 +196,6 @@
 </dialog>
 
 <div id="toast" role="status"></div>
-<script src="app.js?v=0.21.0"></script>
+<script src="app.js?v=0.22.0"></script>
 </body>
 </html>

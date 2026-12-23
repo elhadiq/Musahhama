@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.21.0.0';
+const VERSION = '0.22.0.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -205,7 +205,7 @@ function poetCard(name) {
 }
 
 // ---------------- التنقل ----------------
-const SCREENS = ['sHome', 'sGroups', 'sGroup', 'sMe', 'sSettings', 'sDedic', 'sGame'];
+const SCREENS = ['sHome', 'sGroups', 'sGroup', 'sMe', 'sSettings', 'sDedic', 'sTeacher', 'sGame'];
 let current = 'sHome';
 function show(id, push) {
   if (current === 'sGame' && id !== 'sGame') leaveGame();
@@ -315,7 +315,7 @@ function histItem(e) {
 function bindHist(el) {
   el.querySelectorAll('li[data-pid]').forEach(li => li.onclick = () => {
     const e = hist()[li.dataset.pid]; if (!e) return;
-    if (e.kind === 'daily') openDaily(e.date); else openGroupPuzzle(e.group, e.number);
+    if (e.kind === 'daily') openDaily(e.date); else if (e.kind === 'teacher') T.open(e.code); else openGroupPuzzle(e.group, e.number);
   });
 }
 function renderHistory() {
@@ -537,12 +537,12 @@ function startGame(r, live) {
   if (S.sel >= W.length) S.sel = 0;
   $('pTitle').textContent = r.kind === 'daily' ? dailyName(r.date) : P.title || P.id;
   if (P.level) $('pTitle').textContent += ' · ' + lvOf(P.level)[0];
-  $('pInfo').textContent = W.length + ' بيتاً' + (r.kind === 'group' ? ' · ' + (GROUPS.find(g => g.id === r.group) || {}).title : '');
+  $('pInfo').textContent = W.length + ' بيتاً' + (r.kind === 'teacher' ? ' · شبكة المدرّس' : r.kind === 'group' ? ' · ' + (GROUPS.find(g => g.id === r.group) || {}).title : '');
   document.body.classList.toggle('live', !!live);
   buildGrid(); showPts(); showLock(); applyKb();
   show('sGame', true);
   layout(); paint(); focusCur(); focusSys();
-  if (live) Live.bar(); else { touchHist(); if (!S.done && Auth.on() && Auth.sess()) Live.rpc('start_grid', { p_puzzle: pid }); }
+  if (live) Live.bar(); else { touchHist(); if (!S.done && r.kind !== 'teacher' && Auth.on() && Auth.sess()) Live.rpc('start_grid', { p_puzzle: pid }); }
   $('timer').textContent = fmtTime(S.t);
   startTick();
 }
@@ -651,7 +651,8 @@ function save() { if (P) store.set(LV ? 'mh-s-live-' + LV.room : stKey(META.pid)
 function pct() { const ks = Object.keys(letterAt); return Math.round(100 * ks.filter(k => norm(S.v[k]) === norm(letterAt[k])).length / ks.length); }
 function touchHist() {
   if (LV) return;
-  putHist({ pid: META.pid, kind: META.kind, date: META.date || null, group: META.group || null, number: META.number || null,
+  if (META.kind === 'teacher' && META.code === 'draft') return;
+  putHist({ pid: META.pid, kind: META.kind, code: META.code || null, date: META.date || null, group: META.group || null, number: META.number || null,
     title: META.kind === 'daily' ? 'شبكة اليوم' : P.title, last: Date.now(), pct: pct(), done: S.done, t: S.t, hints: S.hints,
     dd: S.done ? isoLocal(new Date(S.doneAt || Date.now())) : undefined, eras: S.done ? S.eras : undefined });
 }
@@ -1082,7 +1083,7 @@ $('dlAll').onclick = async () => {
 const Board = {
   answers() { const o = {}; W.forEach(w => { o[wkey(w)] = w.cells.map(([r, c]) => S.v[key(r, c)] || '').join(''); }); return o; },
   async submit() {
-    if (!Auth.on() || LV) return;
+    if (!Auth.on() || LV || META.kind === 'teacher') return;
     if (!Auth.sess()) { $('doneScore').textContent = `نقاطك ${S.paid || 0}. سجّل الدخول لتظهر في لوحة الصدارة.`; return; }
     const pid = META.pid, item = { p_puzzle: pid, p_answers: this.answers(), p_hints: S.hints || 0 };
     const r = await Live.rpc('submit_grid', item);
@@ -1131,6 +1132,174 @@ $('gBoard').onclick = () => Board.show('coll', curGroup.id, 'لوحة صدارة
 $('bClose').onclick = () => $('dBoard').close();
 $('weekCard').onclick = () => Board.show('week', null, 'صدارة الأسبوع');
 
+// ---------------- شبكة المدرّس ----------------
+// يكتب المدرّس أبياتاً ويختار من كل بيت كلمة، فتُبنى منها شبكة تتقاطع كلماتها حيث أمكن.
+// تبقى الشبكة خاصة به وبتلامذته عبر رمز، ولا تدخل المجموعات العامة إلا باقتراح يوافق عليه صاحب التطبيق.
+const TAR = /[\u064B-\u0652\u0670\u0640]/g, PUNC = /[،؛.!؟?:"«»()\[\]{}…,]/g;
+const T = {
+  rows: store.get('mh-tdraft', null) || { title: '', text: '', pick: {}, poet: {} },
+  built: null,
+  save() { store.set('mh-tdraft', this.rows); },
+  // سطر لكل بيت: الصدر * العجز | الشاعر
+  parse(text) {
+    return text.split('\n').map(l => l.trim()).filter(Boolean).slice(0, 40).map(l => {
+      let [v, poet] = l.split('|'); poet = (poet || '').trim();
+      v = v.replace(PUNC, ' ').replace(/\s*(\*|\t|\s{3,}|-{2,})\s*/, ' * ').replace(/\*(?=.*\*)/g, ' ').replace(/\s+/g, ' ').trim();
+      if (!v.includes(' * ')) v = v.replace(/^(.*?\S)\s*$/, '$1');
+      return { v, poet };
+    });
+  },
+  toks: v => v.split(' '),
+  okTok: t => AR.test(t.replace(TAR, '')),
+  defPick(v) { // أطول كلمة صالحة في العجز، ثم في البيت كله
+    const t = this.toks(v), star = t.indexOf('*'); let best = -1, bl = 0;
+    t.forEach((x, i) => { const L = x.replace(TAR, '').length; if (x !== '*' && this.okTok(x) && L <= 8 && (L > bl || (L === bl && i > star))) { best = i; bl = L; } });
+    return best;
+  },
+  render() {
+    const R = this.rows, V = this.parse(R.text);
+    $('tTitle').value = R.title; if ($('tText').value !== R.text) $('tText').value = R.text;
+    $('tVerses').innerHTML = V.length ? V.map((x, i) => {
+      const t = this.toks(x.v); let p = R.pick[x.v]; if (!(p >= 0 && p < t.length && this.okTok(t[p]))) p = this.defPick(x.v);
+      return `<li><div class="tv">${t.map((w, j) => w === '*' ? '<span class="tsep">*</span>' : `<button type="button" class="tw${j === p ? ' on' : ''}" data-i="${i}" data-j="${j}"${this.okTok(w) ? '' : ' disabled'}>${esc(w)}</button>`).join(' ')}</div><div class="s">${esc(x.poet || 'دون اسم شاعر')}</div></li>`;
+    }).join('') : '<li class="note">اكتب الأبيات أعلاه، بيتاً في كل سطر.</li>';
+    $('tVerses').querySelectorAll('.tw').forEach(b => b.onclick = () => { const x = V[+b.dataset.i]; R.pick[x.v] = +b.dataset.j; this.save(); this.render(); });
+    $('tCount').textContent = V.length ? `${V.length} بيتاً. الكلمة المظلّلة هي التي تُخفى، والمس غيرها لتغييرها.` : '';
+  },
+  entries() {
+    const V = this.parse(this.rows.text);
+    return V.map((x, i) => {
+      const t = this.toks(x.v); let p = this.rows.pick[x.v]; if (!(p >= 0 && p < t.length && this.okTok(t[p]))) p = this.defPick(x.v);
+      if (p < 0) return null;
+      const plain = x.v.replace(TAR, ''), vowelled = plain !== x.v;
+      return { answer: t[p].replace(TAR, ''), verse: { id: 't' + i, poet: x.poet || 'بيت من اختيار المدرّس', poet_short: (x.poet || 'المدرّس').split(' ').slice(0, 2).join(' '), text: plain, text_v: vowelled ? x.v : undefined, word_index: p, prefix: '', source: 'من اختيار المدرّس', era: '', theme: '' } };
+    }).filter(Boolean);
+  },
+  // بناء الشبكة: نضع الكلمات الأطول أولاً، وكل كلمة تقطع ما وُضع قبلها إن أمكن، ونجرّب ترتيبات كثيرة ونأخذ أحسنها.
+  build(E, tries) {
+    const N = 15, best = { placed: [], score: -1 };
+    for (let t = 0; t < (tries || 300); t++) {
+      const order = E.map((e, i) => i).sort((a, b) => (E[b].answer.length - E[a].answer.length) + (t ? (Math.random() - .5) * 6 : 0));
+      const L = {}, C = {}, D = {}, placed = [];
+      const at = (r, c) => r + ',' + c;
+      const fits = (w, r, c, d) => {
+        const n = w.length, dr = d === 'D' ? 1 : 0, dc = d === 'A' ? 1 : 0, cr = r - dr, cc = c - dc, er = r + dr * n, ec = c + dc * n;
+        if (cr < 0 || cc < 0 || r + dr * (n - 1) >= N || c + dc * (n - 1) >= N) return -1;
+        const ck = at(cr, cc); if (ck in L || (C[ck] || 0) >= 2) return -1;
+        if (er < N && ec < N && at(er, ec) in L) return -1;
+        let x = 0;
+        for (let k = 0; k < n; k++) {
+          const q = at(r + dr * k, c + dc * k);
+          if (q in C) return -1;
+          if (q in L) { if (norm(L[q]) !== norm(w[k]) || (D[q] || '').includes(d)) return -1; x++; }
+        }
+        return x;
+      };
+      const put = (e, r, c, d) => {
+        const w = e.answer, dr = d === 'D' ? 1 : 0, dc = d === 'A' ? 1 : 0, ck = at(r - dr, c - dc);
+        C[ck] = (C[ck] || 0) + 1;
+        for (let k = 0; k < w.length; k++) { const q = at(r + dr * k, c + dc * k); L[q] = L[q] || w[k]; D[q] = (D[q] || '') + d; }
+        placed.push({ e, r, c, d });
+      };
+      let bb = null;
+      const box = (r, c, d, n) => { const r2 = d === 'D' ? r + n - 1 : r, c2 = d === 'A' ? c + n - 1 : c, r1 = d === 'D' ? r - 1 : r, c1 = d === 'A' ? c - 1 : c;
+        return bb ? [Math.min(bb[0], r1), Math.min(bb[1], c1), Math.max(bb[2], r2), Math.max(bb[3], c2)] : [r1, c1, r2, c2]; };
+      for (const i of order) {
+        const w = E[i].answer; let cand = null;
+        for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) for (const d of ['A', 'D']) {
+          const x = fits(w, r, c, d); if (x < 0 || (placed.length && !x && cand && cand.x > 0)) continue;
+          const b = box(r, c, d, w.length), area = (b[2] - b[0] + 1) * (b[3] - b[1] + 1);
+          const s = (placed.length ? x * 1000 : 0) - area - Math.abs((b[2] - b[0]) - (b[3] - b[1])) * 3 + Math.random();
+          if (!cand || s > cand.s) cand = { r, c, d, s, x };
+        }
+        if (cand && (cand.x > 0 || !placed.length || t > 0)) { put(E[i], cand.r, cand.c, cand.d); bb = box(cand.r, cand.c, cand.d, w.length); }
+      }
+      const cross = Object.values(D).filter(s => s.length > 1).length;
+      const area = bb ? (bb[2] - bb[0] + 1) * (bb[3] - bb[1] + 1) : 0;
+      const score = placed.length * 1e6 + cross * 1e3 - area;
+      if (score > best.score) Object.assign(best, { placed, score, bb, cross });
+    }
+    if (!best.placed.length) return null;
+    const [r0, c0, r1, c1] = best.bb, Wd = Math.max(3, c1 - c0 + 1), Ht = Math.max(3, r1 - r0 + 1);
+    const ws = best.placed.map(p => ({ dir: p.d, row: p.r - r0, col: p.c - c0, answer: p.e.answer, verse: p.e.verse }))
+      .sort((a, b) => a.row - b.row || a.col - b.col || (a.dir > b.dir ? 1 : -1));
+    let n = 0, last = ''; ws.forEach(w => { const k = w.row + ',' + w.col; if (k !== last) n++; last = k; w.n = n; w.clue = w.dir === 'A' ? [w.row, w.col - 1] : [w.row - 1, w.col]; });
+    const left = E.filter(e => !best.placed.some(p => p.e === e)).map(e => e.answer);
+    return { p: { format: 2, width: Wd, height: Ht, words: ws, images: [] }, left, cross: best.cross };
+  },
+  doBuild() {
+    const E = this.entries();
+    if (E.length < 2) { toast('اكتب بيتين على الأقل.'); return; }
+    const b = this.build(E);
+    if (!b || !valid(b.p)) { $('tResult').innerHTML = '<p class="note">تعذّر بناء شبكة من هذه الأبيات. جرّب اختيار كلمات أخرى.</p>'; return; }
+    b.p.title = (this.rows.title || 'شبكة المدرّس').slice(0, 80); b.p.id = 't-draft';
+    this.built = b;
+    $('tResult').innerHTML = `<p class="note">شبكة ${b.p.width}×${b.p.height} فيها ${b.p.words.length} كلمة، تتقاطع في ${b.cross} خانة.${b.left.length ? ` لم تتسع لـ: ${b.left.map(esc).join('، ')}. اختر من أبياتها كلمات أخرى أو احذفها.` : ''}</p>
+      <div class="btnrow"><button type="button" id="tTry">جرّبها</button><button type="button" class="pri" id="tSave">احفظها وأعطني الرمز</button></div>`;
+    $('tTry').onclick = () => startGame({ p: upgrade(JSON.parse(JSON.stringify(b.p))), kind: 'teacher', code: 'draft' });
+    $('tSave').onclick = () => this.saveGrid();
+  },
+  async saveGrid() {
+    if (!Auth.on() || !Auth.sess()) { toast('سجّل الدخول من «حسابي» لتحفظ الشبكة.'); return; }
+    const p = JSON.parse(JSON.stringify(this.built.p)); delete p.id;
+    const r = await Live.rpc('save_teacher_grid', { p_title: p.title, p_puzzle: p });
+    if (r.status !== 200 || typeof r.data !== 'string') { toast(rpcMsg(r)); return; }
+    this.showCode(r.data, p.title); this.mine();
+  },
+  link: code => (CFG.site_url || 'https://elhadiq.github.io/Musahhama/') + '?t=' + code,
+  showCode(code, title) {
+    Live.dlg(`<h2>${esc(title)}</h2><p class="note">أعطِ تلامذتك هذا الرمز، فيفتحونها من «المجموعات ← شبكة من أستاذك». لا يراها غيرهم.</p><div class="lvcode" dir="ltr">${esc(code)}</div><div class="btnrow"><button type="button" class="pri" id="tShare">مشاركة</button><button type="button" id="tCopy">نسخ الرمز</button></div>`);
+    const msg = `شبكة «${title}» في الكلمات المسهمة الشعرية.\nرمزها: ${code}\n${this.link(code)}`;
+    $('tShare').onclick = () => Host.share(msg); $('tCopy').onclick = () => Host.copy(code).then(x => toast(x.ok ? 'نُسخ الرمز' : 'تعذّر النسخ'));
+  },
+  async mine() {
+    const el = $('tMine'); if (!Auth.on() || !Auth.sess()) { el.innerHTML = '<p class="note">سجّل الدخول من «حسابي» لتحفظ شبكاتك وتعطي تلامذتك رموزها.</p>'; return; }
+    if (!(await Auth.fresh())) return;
+    const [g, pr] = await Promise.all([Auth.req('/rest/v1/teacher_grids?select=id,code,title,created_at&order=created_at.desc&limit=50', 'GET', null, true), Auth.req('/rest/v1/grid_proposals?select=grid,status', 'GET', null, true)]);
+    if (g.status !== 200 || !Array.isArray(g.data)) { el.innerHTML = '<p class="note">تعذّر تحميل شبكاتك الآن.</p>'; return; }
+    const ST = { pending: 'مقترحة، بانتظار المراجعة', accepted: 'قُبلت للنشر', rejected: 'لم تُقبل للنشر' }, P2 = {};
+    (Array.isArray(pr.data) ? pr.data : []).forEach(x => { P2[x.grid] = x.status; });
+    el.innerHTML = g.data.length ? `<ol class="list">${g.data.map(x => `<li><div><b>${esc(x.title)}</b><div class="s"><span dir="ltr">${esc(x.code)}</span>${P2[x.id] ? ' · ' + ST[P2[x.id]] : ''}</div></div><div class="btnrow"><button type="button" data-to="${esc(x.code)}">افتح</button><button type="button" data-tc="${esc(x.code)}" data-tt="${esc(x.title)}">الرمز</button>${P2[x.id] ? '' : `<button type="button" data-tp="${esc(x.id)}">اقترح للنشر</button>`}<button type="button" data-td="${esc(x.id)}">احذف</button></div></li>`).join('')}</ol>` : '<p class="note">لم تحفظ شبكة بعد.</p>';
+    el.querySelectorAll('[data-to]').forEach(b => b.onclick = () => this.open(b.dataset.to));
+    el.querySelectorAll('[data-tc]').forEach(b => b.onclick = () => this.showCode(b.dataset.tc, b.dataset.tt));
+    el.querySelectorAll('[data-tp]').forEach(b => b.onclick = () => this.propose(b.dataset.tp));
+    el.querySelectorAll('[data-td]').forEach(b => b.onclick = async () => {
+      if (!confirm('تُحذف الشبكة ولا يفتحها تلامذتك بعد الآن. أتحذفها؟')) return;
+      const r = await Auth.req('/rest/v1/teacher_grids?id=eq.' + encodeURIComponent(b.dataset.td), 'DELETE', null, true);
+      toast(r.status < 300 ? 'حُذفت' : rpcMsg(r)); this.mine();
+    });
+  },
+  propose(id) {
+    Live.dlg(`<h2>اقتراح للنشر</h2><p class="note">تُعرض أبيات الشبكة على صاحب التطبيق. إن وافق دخلت أبياتها المجموعات العامة بعد مراجعتها في مصادرها، وتُبنى منها شبكات متقاطعة. تبقى شبكتك عند تلامذتك كما هي.</p><textarea id="tNote" maxlength="500" rows="3" placeholder="ملاحظة اختيارية: مصدر الأبيات، المستوى الدراسي…"></textarea><div class="btnrow"><button type="button" class="pri" id="tSend">أرسل الاقتراح</button></div>`);
+    $('tSend').onclick = async () => {
+      const r = await Auth.req('/rest/v1/grid_proposals', 'POST', { grid: id, note: $('tNote').value.trim() || null }, true, { Prefer: 'return=minimal' });
+      $('dLive').close(); toast(r.status < 300 ? 'أُرسل الاقتراح، وهو بانتظار المراجعة' : rpcMsg(r)); this.mine();
+    };
+  },
+  // التلميذ: يفتح الشبكة بالرمز، وتُحفظ في الجهاز ليلعبها دون اتصال
+  async open(code) {
+    code = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (code.length !== 6) { toast('الرمز ستة أحرف وأرقام.'); return; }
+    let d = store.get('mh-t-' + code, null);
+    if (Auth.on()) { const r = await Auth.req('/rest/v1/rpc/get_teacher_grid', 'POST', { p_code: code }, !!Auth.sess()); if (r.status === 200 && r.data && r.data.puzzle) { d = r.data; store.set('mh-t-' + code, d); } else if (r.status === 200) { store.set('mh-t-' + code, null); d = null; } }
+    if (!d || !valid(d.puzzle)) { toast(d === null ? 'لا شبكة بهذا الرمز. تأكد منه، أو اتصل بالإنترنت.' : 'تعذّر فتح هذه الشبكة.'); return; }
+    const p = upgrade(Object.assign({}, d.puzzle, { id: 't-' + code, title: d.title }));
+    startGame({ p, kind: 'teacher', code });
+  },
+  ask() {
+    Live.dlg(`<h2>شبكة من أستاذك</h2><p class="note">اكتب الرمز الذي أعطاك إياه أستاذك.</p><input id="tCode" dir="ltr" maxlength="9" autocomplete="off" autocapitalize="characters" placeholder="ABC123"><div class="btnrow"><button type="button" class="pri" id="tGo">افتحها</button></div>`);
+    $('tGo').onclick = () => { const c = $('tCode').value; $('dLive').close(); this.open(c); };
+  },
+  show() {
+    show('sTeacher', true); this.render(); this.mine();
+  },
+};
+$('tText').oninput = () => { T.rows.text = $('tText').value; T.save(); clearTimeout(T._t); T._t = setTimeout(() => T.render(), 400); };
+$('tTitle').oninput = () => { T.rows.title = $('tTitle').value; T.save(); };
+$('tBuild').onclick = () => T.doBuild();
+document.querySelectorAll('[data-teacher]').forEach(b => b.onclick = () => T.show());
+document.querySelectorAll('[data-tcode]').forEach(b => b.onclick = () => T.ask());
+
 // ---------------- البدء ----------------
 let listsReady;
 (async function boot() {
@@ -1144,6 +1313,8 @@ let listsReady;
   if (q.get('d') && /^\d{4}-\d\d-\d\d$/.test(q.get('d'))) openDaily(q.get('d'));
   else if (q.get('play') === 'today') openDaily(TODAY);
   const rc = roomCode(q.get('room') ? '?room=' + q.get('room') : '');
+  const tc = (q.get('t') || '').toUpperCase();
+  if (/^[A-Z0-9]{6}$/.test(tc)) { history.replaceState(null, '', location.pathname); T.open(tc); return; }
   if (rc && Auth.on()) { history.replaceState(null, '', location.pathname); if (Auth.sess()) Live.joinCode(rc); else { toast('سجّل الدخول ثم ادخل الغرفة ' + rc); show('sMe', false); store.set('mh-room', rc); } return; }
   if (Auth.on() && await Auth.fromLink()) { document.querySelector('#tabs [data-tab="sMe"]').click(); const pr = store.get('mh-room', null); if (pr && Auth.sess()) { store.set('mh-room', null); Live.askCode(pr); } return; }
   if (Auth.on() && Auth.sess()) Auth.sync().then(() => { if (current === 'sHome') renderHome(); Board.flush(); });
