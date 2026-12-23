@@ -217,3 +217,7 @@ body.live .tools::after{content:'لا مساعدة بالنقاط في التح�
 .lvh{grid-column:1/-1;margin:.7rem 0 .2rem;font-weight:700;font-size:.95rem;color:var(--ink)}
 .lvh small{font-weight:400;color:var(--mute,#999)}
 .lvh.lv1::before{content:"● ";color:#5aa36b}.lvh.lv2::before{content:"● ";color:#d4a73b}.lvh.lv3::before{content:"● ";color:#c4553f}
+
+.gloss{margin:.35em 0;padding:.4em .6em;border-inline-start:3px solid var(--acc,#c9a45c);font-size:.88em;opacity:.92;line-height:1.7}
+.gloss b{display:block;font-size:.85em;opacity:.75;margin-bottom:.15em}
+.gloss .gw{font-weight:700}

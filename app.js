@@ -1,7 +1,7 @@
 // كلمات مسهمة شعرية — الصيغة 2. يعمل في المتصفح وداخل تطبيق أندرويد (جسر window.Android).
 (function () {
 'use strict';
-const VERSION = '0.20.0';
+const VERSION = '0.21.0.0';
 const $ = id => document.getElementById(id);
 const norm = s => (s || '').replace(/[أإآ]/g, 'ا').replace(/[ىئ]/g, 'ي').replace(/ؤ/g, 'و').replace(/ة/g, 'ه');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -719,12 +719,13 @@ $('dNext').onclick = () => {
   history.back();
 };
 $('dStay').onclick = () => { $('dDone').close(); showVerses(); };
+function glossHTML(v) { return v.gloss && v.gloss.length ? `<div class="gloss"><b>من مختار الصحاح للرازي</b>${v.gloss.map(g => `<div><span class="gw">${esc(g.w)}</span> (مادة ${esc(g.root)}): ${esc(g.t)}</div>`).join('')}</div>` : ''; }
 function verseMeta(v) { return [v.poet, v.era && v.era !== 'مجهول' ? 'العصر ' + v.era : '', v.theme ? 'في ' + v.theme : ''].filter(Boolean).map(esc).join(' · '); }
 function fullVerses() {
-  return W.map((w, i) => `<li><span class="verse">${verseHTML(w, true)}</span><div class="s">${verseMeta(w.verse)}</div>${w.verse.meaning ? `<div class="mean">${esc(w.verse.meaning)}</div>` : ''}<button class="say" data-say="${i}" type="button">▷ استمع</button></li>`).join('');
+  return W.map((w, i) => `<li><span class="verse">${verseHTML(w, true)}</span><div class="s">${verseMeta(w.verse)}</div>${w.verse.meaning ? `<div class="mean">${esc(w.verse.meaning)}</div>` : ''}${glossHTML(w.verse)}<button class="say" data-say="${i}" type="button">▷ استمع</button></li>`).join('');
 }
 function showVerses() {
-  $('vList').innerHTML = W.map((w, i) => { const ok = S.done || solved(w); return `<li><b>${w.n} ${w.dir === 'A' ? '←' : '↓'}</b> <span class="verse">${verseHTML(w, ok)}</span><div class="s">${ok ? verseMeta(w.verse) : esc(w.verse.poet)}</div>${ok && w.verse.meaning ? `<div class="mean">${esc(w.verse.meaning)}</div>` : ''}<div class="src">${esc(w.verse.source)}</div>${ok ? `<button class="say" data-say="${i}" type="button">▷ استمع</button>` : ''}</li>`; }).join('');
+  $('vList').innerHTML = W.map((w, i) => { const ok = S.done || solved(w); return `<li><b>${w.n} ${w.dir === 'A' ? '←' : '↓'}</b> <span class="verse">${verseHTML(w, ok)}</span><div class="s">${ok ? verseMeta(w.verse) : esc(w.verse.poet)}</div>${ok && w.verse.meaning ? `<div class="mean">${esc(w.verse.meaning)}</div>` : ''}${ok ? glossHTML(w.verse) : ''}<div class="src">${esc(w.verse.source)}</div>${ok ? `<button class="say" data-say="${i}" type="button">▷ استمع</button>` : ''}</li>`; }).join('');
   $('dVerses').showModal();
 }
 // الإلقاء: بصوت الجهاز (قراءة آلية، لا إلقاء شاعر)
